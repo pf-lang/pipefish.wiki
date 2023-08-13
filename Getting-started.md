@@ -1,5 +1,3 @@
-# Getting started
-
 This page will explain how to install Charm and how to get the most out of using it.
 
 ## Installing and running Charm
@@ -146,7 +144,7 @@ So if you also have autosave turned on in your editor, changes in your code will
 
 ```
 #0 → greet
-What's your name? Horace                                                                                                                            
+What's your name? Horace
 Goodbye Horace!
 #0 → 
 ```
