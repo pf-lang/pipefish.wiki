@@ -72,6 +72,8 @@ A "slice" can be taken out of a string: `"Charm"[1::4]` evaluates to `"har"`
 
 Note that the slice is from-including up-to-and-not-including, as is everything else in Charm.
 
+## Compound types
+
 #### `pair`
 
 The `pair` type is formed using the `::` infix, e.g. `42 :: "foo"`, or `"walrus" :: true`.
