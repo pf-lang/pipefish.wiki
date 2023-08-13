@@ -6,7 +6,7 @@ Unlike most dynamic languages, Charm takes a hardline attitude to comparison. Th
 
 ## Simple types
 
-### `int`
+#### `int`
 
 The `int` type contains whole numbers which may be either positive or negative.
 
@@ -22,7 +22,7 @@ There are also the comparison operators `<`, `>`, `<=` and `>=`, which work as y
 
 And of course there are the `==` and `!=` operators, but as these are defined for nearly every type we will take their existence for granted from now on.
 
-### `float64`
+#### `float64`
 
 The `float64` type contains decimal numbers: `6.5`, `-9.33`, `3.141592`, etc.
 
@@ -30,7 +30,7 @@ Its operations are `+`, `-`, `*`, `/`, `<`, `>`, `<=` and `>=` all of which work
 
 Mixing the arithmetic of integers and floating-point numbers will result in an error. We will see how to avoid this in the section on type conversion.
 
-### `bool`
+#### `bool`
 
 The `bool` type consists of the boolean constants `true` and `false`. Its operations are `and`, `or`, and `not`:
 
@@ -46,9 +46,9 @@ Whew!
 
 We will have a lot more to say about this in later pages.
 
-### `string`
+#### `string`
 
-A `string` is a sequence of "runes": letters, numbers, or anything else that your computer can use as a symbol.
+A string is a sequence of "runes": letters, numbers, or anything else that your computer can use as a symbol.
 
 There are two kinds of string literals. Double quotes, `"like this"`, represent escaped strings with the following escape codes:
 
@@ -71,6 +71,10 @@ The runes in a string can be indexed, starting at `0`: i.e. `"Charm"[0]` is `"C"
 A "slice" can be taken out of a string: `"Charm"[1::4]` evaluates to `"har"`
 
 Note that the slice is from-including up-to-and-not-including, as is everything else in Charm.
+
+#### `null`
+
+The `null` type contains one element, `NULL`, and has no operations defined on it except the default `==` and `!=`. (Which are not particular useful, because `NULL` is always equal to itself.)
 
 ## Compound types
 
