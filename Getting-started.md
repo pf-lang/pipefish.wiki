@@ -90,10 +90,10 @@ As we've seen, `hub run "<filename>"` will initialize a service from the given s
 If you want to name the service yourself, do `hub run "<filename>" as "<service name>"`. E.g:
 
 ```
-#0 → hub run "examples/first.ch" as "First"                                                                                                            
+#0 → hub run "examples/first.ch" as "First"
 Starting script 'examples/first.ch' as service 'First'.
-First → greet                                                                                                                                          
-What's your name? Theophania                                                                                                                           
+First → greet
+What's your name? Theophania
 Hello Theophania!                                                                                                                                      First → 
 ```
 
