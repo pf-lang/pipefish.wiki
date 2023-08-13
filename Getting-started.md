@@ -30,7 +30,7 @@ This is a REPL. Even though no service is running, it will still evaluate expres
 
 We have supplied Charm with a VSCode extension which highlights Charm code and takes care of indentation for you. You can add this to VSCode by copying the `charm-highlighter` folder of the distribution to your `<user home>/.vscode/extensions` folder. If VSCode is already running, it may be necessary to restart it.
 
-We intend to add support for other editors, but until I do, the best way to code in Charm is to edit your scripts in VSCode while running Charm in a terminal in the bottom panel.
+We intend to add support for other editors, but until then, the best way to code in Charm is to edit your scripts in VSCode while running Charm in a terminal in the bottom panel.
 
 If you are using VSCode for the first time, note that it ships with autosave turned off. We recommend that you turn it on.
 
@@ -85,13 +85,11 @@ The hub is itself a Charm service, but equipped with a few superpowers that make
 
 Since the hub has so many uses, it has a section to itself in this wiki. However, to get you started here are some useful instructions:
 
-#### `hub run "<filename>"`
+#### run
 
-As we've seen, this will initialize a service from the given script. The hub will supply a name for the service from the series `#0`, `#1`, `#2` ...
+As we've seen, `hub run "<filename>"` will initialize a service from the given script. The hub will supply a name for the service from the series `#0`, `#1`, `#2` ...
 
-#### `hub run "<filename>" as "<service name>"`
-
-This starts up the given file as a service with the given name. E.g:
+If you want to name the service yourself, do `hub run "<filename>" as "<service name>"`. E.g:
 
 ```
 #0 → hub run "examples/first.ch" as "First"                                                                                                            
@@ -116,9 +114,9 @@ The hub is running the following services:
 First → 
 ```
 
-#### `hub switch "<service name>"`
+#### hub switch
 
-This changes the "current service" (the one you're talking to) to the service named. As you'll have seen, the name of the service shows up in the prompt.
+`hub switch "<service name>"` changes the "current service" (the one you're talking to) to the service named. As you'll have noticed, the name of the current service shows up in the prompt.
 
 ```
 First → hub switch "#0"
@@ -126,14 +124,12 @@ ok
 #0 →      
 ```
 
-#### `hub halt "<service name>"`
+#### hub halt
 
-This halts the given service.
+`hub halt "<service name>"` halts the named service.
 
 ```
 #0 → hub halt "First"
-ok
-#0 → hub halt "#0"
 ok
 →
 ```
@@ -146,12 +142,13 @@ This shuts down Charm, but remembers every service you had running at shutdown w
 
 By default, Charm has hotcoding turned on. That is, when you talk to a Charm service, if its source code has been changed since last you interacted with it, the service will automatically be re-initialized with the new code.
 
-So if you also have autosave turned on in your editor, changes in your code will propagate through to the service without you needing to do anything. Try it out! If you're still running the service from the previous page, change `Hello` to `Goodbye` in the script, then in the REPL we get:
+So if you also have autosave turned on in your editor, changes in your code will propagate through to the service without you needing to do anything. Try it out! If you're still running the service from the previous section, change `Hello` to `Goodbye` in the script, and then in the REPL we get:
 
 ```
-#0 → greet                                                                                                                                             
+#0 → greet
 What's your name? Horace                                                                                                                            
-Goodbye Horace!                                                                                                                                       #0 → 
+Goodbye Horace!
+#0 → 
 ```
 
 Hotcoding can be turned on and off with `hub hot on` and `hub hot off`.
