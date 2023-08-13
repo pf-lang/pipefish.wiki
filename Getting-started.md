@@ -83,7 +83,7 @@ The hub is itself a Charm service, but equipped with a few superpowers that make
 
 Since the hub has so many uses, it has a section to itself in this wiki. However, to get you started here are some useful instructions:
 
-#### run
+**hub run**
 
 As we've seen, `hub run "<filename>"` will initialize a service from the given script. The hub will supply a name for the service from the series `#0`, `#1`, `#2` ...
 
@@ -97,7 +97,7 @@ What's your name? Theophania
 Hello Theophania!                                                                                                                                      First → 
 ```
 
-#### `hub services`
+**hub services**
 
 Starting up one service doesn't stop the other services from running. `hub services` provides you with a list of all the ones that are.
 
@@ -112,7 +112,7 @@ The hub is running the following services:
 First → 
 ```
 
-#### hub switch
+**hub switch**
 
 `hub switch "<service name>"` changes the "current service" (the one you're talking to) to the service named. As you'll have noticed, the name of the current service shows up in the prompt.
 
@@ -122,7 +122,7 @@ ok
 #0 →      
 ```
 
-#### hub halt
+**hub halt**
 
 `hub halt "<service name>"` halts the named service.
 
@@ -132,7 +132,7 @@ ok
 →
 ```
 
-#### `hub quit`
+**hub quit**
 
 This shuts down Charm, but remembers every service you had running at shutdown which you gave a specific name to (by using `hub run ... as`) and starts them up again when you restart Charm.
 
