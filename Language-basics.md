@@ -52,7 +52,7 @@ Commands can call functions: functions can't call commands.
 
 ## Headwords
 
-We have met two "headwords" so far: `def` and `cmd`. The meaning of a headword is "everything after this until the next headword or the end of file is a declaration of type <headword>". So after `cmd`, Charm expects you to be declaring commands. After `def` you can define functions, constants, and types. After `var` you can define variables, as discussed in the next section.
+We have met two "headwords" so far: `def` and `cmd`. The meaning of a headword is "everything after this until the next headword or the end of file is a <headword> declaration". So after `cmd`, Charm expects you to be declaring commands. After `def` you can define functions, constants, and types. After `var` you can define variables, as discussed in the next section.
 
 ## Constants and variables
 
