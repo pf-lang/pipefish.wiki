@@ -1,7 +1,7 @@
 * [Home](https://github.com/tim-hardcastle/Charm/wiki)
 * [Getting started](https://github.com/tim-hardcastle/Charm/wiki/Getting-started)
 * [Language basics](https://github.com/tim-hardcastle/Charm/wiki/Language-basics)
-* The type system
+* [The type system](https://github.com/tim-hardcastle/Charm/wiki/The-type-system)
     * [Simple types](https://github.com/tim-hardcastle/Charm/wiki/Simple-types)
     * [Container types](https://github.com/tim-hardcastle/Charm/wiki/Container-types)
     * [Structs](https://github.com/tim-hardcastle/Charm/wiki/Structs)
