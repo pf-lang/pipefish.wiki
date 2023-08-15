@@ -1,3 +1,5 @@
+## 🧿 **Charm**
+
 * [Home](https://github.com/tim-hardcastle/Charm/wiki)
 * [Getting started](https://github.com/tim-hardcastle/Charm/wiki/Getting-started)
 * [Language basics](https://github.com/tim-hardcastle/Charm/wiki/Language-basics)
