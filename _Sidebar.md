@@ -9,4 +9,4 @@
     * [Structs](https://github.com/tim-hardcastle/Charm/wiki/Structs)
     * [Enums](https://github.com/tim-hardcastle/Charm/wiki/Enums)
     * [Abstract types](https://github.com/tim-hardcastle/Charm/wiki/Abstract-types)
-  
+    * [Type system diagram](https://github.com/tim-hardcastle/Charm/wiki/Type-system-diagram)
