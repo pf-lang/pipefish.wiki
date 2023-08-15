@@ -130,7 +130,7 @@ ok
 ```
 #0 → hub halt "First"
 ok
-→
+#0 →
 ```
 
 **hub quit**
