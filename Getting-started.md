@@ -135,7 +135,7 @@ ok
 
 **hub quit**
 
-This shuts down Charm, but remembers every service you had running at shutdown which you gave a specific name to (by using `hub run ... as`) and starts them up again when you restart Charm.
+This shuts down Charm, but remembers every service you had running at shutdown which you gave a specific name to (by using `hub run "<filename>" as "<service name>"`) and starts them up again when you restart Charm.
 
 ## Hotcoding
 
