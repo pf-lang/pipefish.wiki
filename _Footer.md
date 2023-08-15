@@ -1,1 +1,1 @@
-🧿 Charm is distributed under the MIT license. Please steal my code and ideas.
+<p align="center">🧿 Charm is distributed under the MIT license. Please steal my code and ideas.</p>
