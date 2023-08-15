@@ -151,3 +151,5 @@ Goodbye Horace!
 ```
 
 Hotcoding can be turned on and off with `hub hot on` and `hub hot off`.
+
+Between the REPL and hotcoding, it is very easy to just casually mess around with Charm and we recommend that you do so as you follow through this manual.
