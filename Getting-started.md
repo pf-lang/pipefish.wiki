@@ -75,9 +75,9 @@ Hello Marmaduke!
 
 ## Introducing the hub
 
-To run our first example script, we told the REPL `hub run "examples/first.ch"`. That is we ran the script by telling "the hub" to run the script for us.
+To run our first example script, we told the REPL `hub run "examples/first.ch"`. That is we ran the script by telling the hub to run the script for us.
 
-But what is the hub? It's your new best friend. It allows you to start services and stop them. It helps you write and run tests, it explains error messages for you and traces runtime errors, it lets you turn hotcoding on and off, it supplies you with documentation, and if you like it will also turn into a server and perform role-based access management for you. In short it lets you create, manage, and deploy your scripts and services. It is called "the hub" because it can run several services at once and allow them to interact with one another.
+But what is "the hub"? If you're coding in Charm, it's your new best friend. It allows you to start services and stop them. It helps you write and run tests, it explains error messages for you and traces runtime errors, it lets you turn hotcoding on and off, it supplies you with documentation, and if you like it will also turn into a server and perform role-based access management for you. In short it lets you create, manage, and deploy your scripts and services. It is called "the hub" because it can run several services at once and allow them to interact with one another.
 
 The hub is itself a Charm service, but equipped with a few superpowers that makes it the boss of all the other services. However it has the same syntax and semantics as a Charm service, because it is one.
 
