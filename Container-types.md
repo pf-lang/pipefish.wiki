@@ -72,7 +72,7 @@ As with all languages that implement tuples, this type is the Cinderella of the 
 
 ## `with`
 
-In Charm, all values are immutable. You cannot change the nth item of a list or tuple, or add a key to a map or change the value of an existing key. Instead, you can ask Charm for a copy of the list/map/tuple with an element or elements changed. Let's demonstrate in the REPL.
+In Charm, all values are immutable. You cannot change the nth item of a list or tuple, or add a key to a map or change the value associated with an existing key. Instead, you can ask Charm for a copy of the list/map/tuple with an element or elements changed. Let's demonstrate in the REPL.
 
 ```
 → ["a", "b", "c", ["d", "e"]] with 1::"x"         
