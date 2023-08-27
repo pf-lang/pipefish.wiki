@@ -10,3 +10,5 @@
     * [Enums](https://github.com/tim-hardcastle/Charm/wiki/Enums)
     * [Abstract types](https://github.com/tim-hardcastle/Charm/wiki/Abstract-types)
     * [Type system diagram](https://github.com/tim-hardcastle/Charm/wiki/Type-system-diagram)
+* Functional Charm
+    * [Introducing functions](https://github.com/tim-hardcastle/Charm/wiki/Introducing-functions)
