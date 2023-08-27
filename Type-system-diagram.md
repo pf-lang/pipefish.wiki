@@ -9,7 +9,7 @@ graph TD;
     single-->float64;
     single-->bool;
     single-->string;
-    string-->V[_varchar_];
+    string-->V[varchar];
     single-->struct;
     single-->error;
     single-->list;
