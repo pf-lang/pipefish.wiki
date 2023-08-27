@@ -14,7 +14,7 @@ The `%` is a remainder operator, e.g. `5 % 2` is `1`. Note that it will return n
 
 There are also the comparison operators `<`, `>`, `<=` and `>=`, which work as you would expect them to.
 
-And of course there are the `==` and `!=` operators, but as these are defined for nearly every type we will take their existence for granted from now on. The exact semantics of these operators will be discussed later.
+And of course there are the `==` and `!=` operators, as discussed [here](https://github.com/tim-hardcastle/Charm/wiki/The-type-system#note-on-equality-and-comparison), but as these are defined for nearly every type we will take their existence for granted from now on.
 
 ## `float64`
 
