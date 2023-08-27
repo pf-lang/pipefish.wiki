@@ -8,7 +8,7 @@ So if for example `x` is a variable of type `int?`, this means that it can conta
 
 As the previous example hints, every one of the types we've met so far (except `null` itself) has an abstract "nullable twin", written `<typename>?`, which can contain either the type or `null`: so for example `int?` contains either `int` or `null`. Of course this works for user-defined types too.
 
-**NOTE** that you can't compare a non-null value with `NULL`, because you can't compare things of different types. So if you want to know if a nullable parameter/variable/field `foo` is equal to `NULL`, you must use the conditional expression `foo in null` to explicitly test its type membership.
+**NOTE** that you can't compare a non-null value with `NULL`, because [you can't compare values of different types](https://github.com/tim-hardcastle/Charm/wiki/The-type-system#note-on-equality-and-comparison). So if you want to know if a nullable parameter/variable/field `foo` is equal to `NULL`, you must use the conditional expression `foo in null` to explicitly test its type membership.
 
 ## Other sum types
 
