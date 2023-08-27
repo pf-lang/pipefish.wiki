@@ -10,3 +10,11 @@ There are a number of interesting proposals for adding to the type system, but i
 * [Enums](https://github.com/tim-hardcastle/Charm/wiki/Enums)
 * [Abstract types](https://github.com/tim-hardcastle/Charm/wiki/Abstract-types)
 * [Type system diagram](https://github.com/tim-hardcastle/Charm/wiki/Type-system-diagram)
+
+## Note on equality and comparison
+
+The comparison operators `==` and `!=` are automatically implemented for every Charm type except `func` and `error`.
+
+All comparison in Charm is by-value: structs with identical fields are equal, lists with the same elements are equal, etc.
+
+It is an error to compare to elements of different types. `"walrus" == 42` gives an error and not `false`.
