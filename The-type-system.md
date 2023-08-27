@@ -9,3 +9,4 @@ There are a number of interesting proposals for adding to the type system, but i
 * [Structs](https://github.com/tim-hardcastle/Charm/wiki/Structs)
 * [Enums](https://github.com/tim-hardcastle/Charm/wiki/Enums)
 * [Abstract types](https://github.com/tim-hardcastle/Charm/wiki/Abstract-types)
+* [Type system diagram](https://github.com/tim-hardcastle/Charm/wiki/Type-system-diagram)
