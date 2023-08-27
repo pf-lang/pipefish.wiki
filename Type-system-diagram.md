@@ -9,9 +9,9 @@ graph TD;
     single-->float64;
     single-->bool;
     single-->string;
-    string.-->V1[varchar(n)]
+    string-->V1[varchar(n)]
     V1-->V2[varchar(n - 1)]
-    V2.-->V3[varchar(0)]
+    V2-->V3[varchar(0)]
     single-->struct;
     single-->error;
     single-->list;
