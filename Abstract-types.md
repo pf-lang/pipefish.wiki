@@ -2,7 +2,7 @@ In this page we will review the concept of "abstract types".
 
 The essential point to remember is this. A concrete type is something a Charm value can have. An abstract type is a filter on what a variable can contain, or the parameter of a function, or the field of a struct.
 
-So if for example `x` is a variable of type `int?`, this means that it can contain a value of type `int` or of type `null`. It cannot contain a value of type `int?`: there are no `values` of type `int?`.
+So if for example `x` is a variable of type `int?`, this means that it can contain a value of type `int` or of type `null`. It cannot contain a value of type `int?`: there are no *values* of type `int?`.
 
 ## Nullable twins
 
