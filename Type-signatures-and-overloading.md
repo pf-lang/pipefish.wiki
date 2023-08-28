@@ -32,7 +32,7 @@ conditionallyInvert(x float64, c bool) -> float64 :
 
 ## Overloading
 
-We can overload functions on the types of their calling parameters. An example is given in `examples/overloading.ch":
+We can overload functions on the types of their calling parameters. An example is given in `examples/overloading.ch`:
 
 ```
 def
@@ -52,7 +52,7 @@ twice(t tuple) :
 	t, t
 ```
 
-Functions with more specific type signatures (lover down in the [type system diagram[(https://github.com/tim-hardcastle/Charm/wiki/Type-system-diagram)) take precedence over less specific signatures. So if we pass a `bool`, we expect this to be handled by the third of the functions above, not the fourth or the fifth. We can demonstrate this, as usual, in the REPL:
+Functions with more specific type signatures (lower down in the [type system diagram](https://github.com/tim-hardcastle/Charm/wiki/Type-system-diagram)) take precedence over less specific signatures. So if we pass a `bool`, we expect this to be handled by the third of the functions above, not the fourth or the fifth. We can demonstrate this, as usual, in the REPL:
 
 ```
 → hub run "examples/overloading.ch" as "OverL"
