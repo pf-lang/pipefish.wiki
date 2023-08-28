@@ -16,7 +16,7 @@ parity(x) :
 swap(x, y) : y, x
 ```
 
-## Basic syntax: defining functions.
+## Basic syntax: defining functions
 
 Functions are defined in the `def` section of the script.
 
