@@ -58,7 +58,8 @@ Functions with more specific type signatures (lower down in the [type system dia
 → hub run "examples/overloading.ch" as "OverL"
 Starting script 'examples/overloading.ch' as service 'OverL'.
 OverL → twice "hello"
-hello, hello                                                                                                                                                    OverL → twice 3 
+hello, hello
+OverL → twice 3 
 6
 OverL → twice true 
 That's as true as things get!
@@ -66,7 +67,7 @@ OverL → twice NULL
 
 [0] Runtime error: I don't know how to double that!
 
-OverL → twice 3, 4                                                                                                                                              
+OverL → twice 3, 4
 3, 4, 3, 4
 OverL →   
 ```
@@ -98,12 +99,15 @@ string(m Money) :
 If we run this in the REPL it works as you would hope.
 
 ```
-→ hub run "examples/money.ch" as "Money"                                                                                                                        
+→ hub run "examples/money.ch" as "Money"
 Starting script 'examples/money.ch' as service 'Money'.
-Money → string ONE_DOLLAR                                                                                                                                       
-$1.00                                                                                                                                                           Money → string TREE_FIDDY 
-$3.50                                                                                                                                                           Money → string (ONE_DOLLAR + TREE_FIDDY) 
-$4.50                                                                                                                                                           Money → 
+Money → string ONE_DOLLAR
+$1.00
+Money → string TREE_FIDDY 
+$3.50
+Money → string (ONE_DOLLAR + TREE_FIDDY) 
+$4.50
+Money → 
 ```
 
 As with all the flexibility in Charm, this should be used with caution. You could, just the same way, overload the `+` operator so that it adds integers to strings like it was JavaScript. But there is a reason why this was left out of the language in the first place.
