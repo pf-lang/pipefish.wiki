@@ -26,16 +26,19 @@ If we demonstrate this in the REPL, it does what you'd think it would do:
 → hub run "examples/fancy.ch" as "Fancy"
 Starting script 'examples/fancy.ch' as service 'Fancy'.
 Fancy → 4 squared
-16                                                                                                                                                              Fancy → 6 times 7
-42                                                                                                                                                              Fancy → 7 divides 8
-false                                                                                                                                                           Fancy → 6 is even 
+16
+Fancy → 6 times 7
+42
+Fancy → 7 divides 8
+false
+Fancy → 6 is even 
 true
 Fancy → 6 is even and 7 divides 8 
 false
 Fancy → say "hello" nicely 
 *~*hello*~*
 Fancy → divide 12 by 4 
-3   
+3
 Fancy →  
 ```
 
