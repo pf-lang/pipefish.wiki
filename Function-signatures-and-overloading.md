@@ -1,4 +1,4 @@
-## Type signatures
+## Function signatures
 
 So far we haven't given types to the parameters of our functions. But we can if we want to! For example this function is constrained only to accept strings:
 
