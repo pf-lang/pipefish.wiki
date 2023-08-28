@@ -13,3 +13,4 @@
 * Functional Charm
     * [Introducing functions](https://github.com/tim-hardcastle/Charm/wiki/Introducing-functions)
     * [Infixes, postfixes, etc](https://github.com/tim-hardcastle/Charm/wiki/Infixes,-postfixes,-etc)
+    * [Function signatures and overloading](https://github.com/tim-hardcastle/Charm/wiki/Function-signatures-and-overloading)
