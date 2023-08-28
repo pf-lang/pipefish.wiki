@@ -12,3 +12,4 @@
     * [Type system diagram](https://github.com/tim-hardcastle/Charm/wiki/Type-system-diagram)
 * Functional Charm
     * [Introducing functions](https://github.com/tim-hardcastle/Charm/wiki/Introducing-functions)
+    * [Infixes, postfixes, etc](https://github.com/tim-hardcastle/Charm/wiki/Infixes,-postfixes,-etc)
