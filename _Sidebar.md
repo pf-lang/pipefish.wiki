@@ -15,4 +15,5 @@
     * [Infixes, postfixes, etc](https://github.com/tim-hardcastle/Charm/wiki/Infixes,-postfixes,-etc)
     * [Function signatures and overloading](https://github.com/tim-hardcastle/Charm/wiki/Function-signatures-and-overloading)
     * [Local constants and inner functions](https://github.com/tim-hardcastle/Charm/wiki/Local-constants-and-inner-functions)
+    * [First-class functions, lambdas, closures](https://github.com/tim-hardcastle/Charm/wiki/First%E2%80%90class-functions,-lambdas,-closures)
     * [Functions and tuples](https://github.com/tim-hardcastle/Charm/wiki/Functions-and-tuples)
