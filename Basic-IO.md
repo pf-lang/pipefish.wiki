@@ -27,5 +27,5 @@ Apart from the commands for handling SQL and micro services, the following comma
 * `put (<int>) into RandomSeed()` seeds the random number generator.
 * `put (<string>) into File(<filename>)` puts the given string into the file, creating it if it doesn't exist.
 * `post (<tuple>) to Terminal()` posts the values given to the terminal.
-* `post (<tuple>) to Outpus()` posts the values given to the current output. The difference between this and the previous case are explained later. For now we recommend that you use `Output()` rather than `Terminal()`.
+* `post (<tuple>) to Output()` posts the values given to the current output. The difference between this and the previous case are explained later. For now we recommend that you use `Output()` rather than `Terminal()`.
 * `delete File(<filename>)` deletes the given file.
