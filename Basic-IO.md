@@ -4,7 +4,7 @@ It does this in ways that are entirely extensible and customizable: you can use 
 
 ## `get`
 
-`get` commands typically take the form `get <variable name> from <source>`.
+`get` commands perform input. They typically take the form `get <variable name> from <source>`.
 
 * `get x from File(<string>)` sets `x` equal to the contents of the given file.
 * `get x from File(<string>, <type>)` sets `x` equal to the contents of the given file as a string if the type is `string`, and broken into a list of strings at the newlines of the file if the type is `list`.
