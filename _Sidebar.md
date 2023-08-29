@@ -21,4 +21,4 @@
     * [Functions and tuples](https://github.com/tim-hardcastle/Charm/wiki/Functions-and-tuples)
     * [Error handling](https://github.com/tim-hardcastle/Charm/wiki/Error-handling)
     * [Recursion](https://github.com/tim-hardcastle/Charm/wiki/Recursion)
-* Imperative Charm
+* [Imperative Charm](https://github.com/tim-hardcastle/Charm/wiki/Imperative-Charm)
