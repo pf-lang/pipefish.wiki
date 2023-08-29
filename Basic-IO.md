@@ -4,7 +4,7 @@ It does this in ways that are entirely extensible and customizable: you can use 
 
 ## `get`
 
-`get` commands perform input. They typically take the form `get <variable name> from <source>`.
+`get` commands perform input. They typically take the form `get <variable name> from <source>`. Apart from the commands for handling SQL and micro services, the following commands are available:
 
 * `get x from File(<string>)` sets `x` equal to the contents of the given file.
 * `get x from File(<string>, <type>)` sets `x` equal to the contents of the given file as a string if the type is `string`, and broken into a list of strings at the newlines of the file if the type is `list`.
@@ -16,3 +16,16 @@ It does this in ways that are entirely extensible and customizable: you can use 
 
 ## `put`, `post`, and `delete`
 
+These commands are used to perform output. Their individual meanings are based on HTTP:
+
+* `put` represents output which would have the same effect if you did it several times as if you did it once, such as writing a file to disc.
+* `post` represents output which has a distinct effect each time you do it, such as writing text to the terminal.
+* `delete` is always implemented so that if the thing to be deleted already doesn't exist, this is counted as a success rather than an error.
+
+Apart from the commands for handling SQL and micro services, the following commands are available:
+
+* `put (<int>) into RandomSeed()` seeds the random number generator.
+* `put (<string>) into File(<filename>)` puts the given string into the file, creating it if it doesn't exist.
+* `post (<tuple>) to Terminal()` posts the values given to the terminal.
+* `post (<tuple>) to Outpus()` posts the values given to the current output. The difference between this and the previous case are explained later. For now we recommend that you use `Output()` rather than `Terminal()`.
+* `delete File(<filename>)` deletes the given file.
