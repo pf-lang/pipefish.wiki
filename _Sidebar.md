@@ -1,20 +1,5 @@
 ## 🧿 **Charm**
 
-* [Home](https://github.com/tim-hardcastle/Charm/wiki)
-* [Getting started](https://github.com/tim-hardcastle/Charm/wiki/Getting-started)
-* [Language basics](https://github.com/tim-hardcastle/Charm/wiki/Language-basics)
-* [The type system](https://github.com/tim-hardcastle/Charm/wiki/The-type-system)
-    * [Simple types](https://github.com/tim-hardcastle/Charm/wiki/Simple-types)
-    * [Container types](https://github.com/tim-hardcastle/Charm/wiki/Container-types)
-    * [Structs](https://github.com/tim-hardcastle/Charm/wiki/Structs)
-    * [Enums](https://github.com/tim-hardcastle/Charm/wiki/Enums)
-    * [Abstract types](https://github.com/tim-hardcastle/Charm/wiki/Abstract-types)
-    * [Type system diagram](https://github.com/tim-hardcastle/Charm/wiki/Type-system-diagram)
-    * [Type conversion and reflection](https://github.com/tim-hardcastle/Charm/wiki/Type-conversion-and-reflection)
-* [Functional Charm](https://github.com/tim-hardcastle/Charm/wiki/Functional-Charm)
-    ## 🧿 **Charm**
-
-* [Home](https://github.com/tim-hardcastle/Charm/wiki)
 * [Getting started](https://github.com/tim-hardcastle/Charm/wiki/Getting-started)
 * [Language basics](https://github.com/tim-hardcastle/Charm/wiki/Language-basics)
 * [The type system](https://github.com/tim-hardcastle/Charm/wiki/The-type-system)
