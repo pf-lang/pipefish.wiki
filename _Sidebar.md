@@ -16,4 +16,5 @@
     * [Function signatures and overloading](https://github.com/tim-hardcastle/Charm/wiki/Function-signatures-and-overloading)
     * [Local constants and inner functions](https://github.com/tim-hardcastle/Charm/wiki/Local-constants-and-inner-functions)
     * [First-class functions, lambdas, closures](https://github.com/tim-hardcastle/Charm/wiki/First%E2%80%90class-functions,-lambdas,-closures)
+    * [Iterators and piping](https://github.com/tim-hardcastle/Charm/wiki/Iterators-and-piping)
     * [Functions and tuples](https://github.com/tim-hardcastle/Charm/wiki/Functions-and-tuples)
