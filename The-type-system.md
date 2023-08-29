@@ -10,6 +10,7 @@ There are a number of interesting proposals for adding to the type system, but i
 * [Enums](https://github.com/tim-hardcastle/Charm/wiki/Enums)
 * [Abstract types](https://github.com/tim-hardcastle/Charm/wiki/Abstract-types)
 * [Type system diagram](https://github.com/tim-hardcastle/Charm/wiki/Type-system-diagram)
+* [Type conversion and reflection](https://github.com/tim-hardcastle/Charm/wiki/Type-conversion-and-reflection)
 
 ## Note on equality and comparison
 
