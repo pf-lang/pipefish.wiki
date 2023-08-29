@@ -10,6 +10,7 @@
     * [Enums](https://github.com/tim-hardcastle/Charm/wiki/Enums)
     * [Abstract types](https://github.com/tim-hardcastle/Charm/wiki/Abstract-types)
     * [Type system diagram](https://github.com/tim-hardcastle/Charm/wiki/Type-system-diagram)
+    * [Type conversion and reflection](https://github.com/tim-hardcastle/Charm/wiki/Type-conversion-and-reflection)
 * Functional Charm
     * [Introducing functions](https://github.com/tim-hardcastle/Charm/wiki/Introducing-functions)
     * [Infixes, postfixes, etc](https://github.com/tim-hardcastle/Charm/wiki/Infixes,-postfixes,-etc)
