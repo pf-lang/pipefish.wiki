@@ -59,4 +59,4 @@ Things to note:
 
 * Charm values are inserted into SQL code using `|` as a delimiter. This doesn't just allow you to pass variables, you can also use Charm expressions.
 
-* `|<TypeName>| converts the name of a struct type to a SQL table definition. (This is why we have abstract types of the form `varchar(n)`, so that we can have datatypes that correspond exactly to SQL datatypes.)
+* `|<TypeName>|` converts the name of a struct type to a SQL table definition. (This is why we have abstract types of the form `varchar(n)`, so that we can have datatypes that correspond exactly to SQL datatypes.)
