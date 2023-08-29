@@ -23,3 +23,4 @@
     * [Recursion](https://github.com/tim-hardcastle/Charm/wiki/Recursion)
 * [Imperative Charm](https://github.com/tim-hardcastle/Charm/wiki/Imperative-Charm)
     * [Global variables and encapsulation](https://github.com/tim-hardcastle/Charm/wiki/Global-variables-and-encapsulation)
+    * [Basic IO](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO)
