@@ -14,13 +14,13 @@ This makes functions in Charm at once peculiarly simple and peculiarly powerful 
 
 The following pages tell you pretty much everything about functions in Charm except for how to use macros, which is in the section on Advanced Charm.
 
-    * [Introducing functions](https://github.com/tim-hardcastle/Charm/wiki/Introducing-functions)
-    * [Infixes, postfixes, etc](https://github.com/tim-hardcastle/Charm/wiki/Infixes,-postfixes,-etc)
-    * [Function signatures and overloading](https://github.com/tim-hardcastle/Charm/wiki/Function-signatures-and-overloading)
-    * [Local constants and inner functions](https://github.com/tim-hardcastle/Charm/wiki/Local-constants-and-inner-functions)
-    * [First-class functions, lambdas, closures](https://github.com/tim-hardcastle/Charm/wiki/First%E2%80%90class-functions,-lambdas,-closures)
-    * [Iterators and piping](https://github.com/tim-hardcastle/Charm/wiki/Iterators-and-piping)
-    * [Unsatisfied conditionals](https://github.com/tim-hardcastle/Charm/wiki/Unsatisfied-conditionals)
-    * [Functions and tuples](https://github.com/tim-hardcastle/Charm/wiki/Functions-and-tuples)
-    * [Error handling](https://github.com/tim-hardcastle/Charm/wiki/Error-handling)
-    * [Recursion](https://github.com/tim-hardcastle/Charm/wiki/Recursion)
+* [Introducing functions](https://github.com/tim-hardcastle/Charm/wiki/Introducing-functions)
+* [Infixes, postfixes, etc](https://github.com/tim-hardcastle/Charm/wiki/Infixes,-postfixes,-etc)
+* [Function signatures and overloading](https://github.com/tim-hardcastle/Charm/wiki/Function-signatures-and-overloading)
+* [Local constants and inner functions](https://github.com/tim-hardcastle/Charm/wiki/Local-constants-and-inner-functions)
+* [First-class functions, lambdas, closures](https://github.com/tim-hardcastle/Charm/wiki/First%E2%80%90class-functions,-lambdas,-closures)
+* [Iterators and piping](https://github.com/tim-hardcastle/Charm/wiki/Iterators-and-piping)
+* [Unsatisfied conditionals](https://github.com/tim-hardcastle/Charm/wiki/Unsatisfied-conditionals)
+* [Functions and tuples](https://github.com/tim-hardcastle/Charm/wiki/Functions-and-tuples)
+* [Error handling](https://github.com/tim-hardcastle/Charm/wiki/Error-handling)
+* [Recursion](https://github.com/tim-hardcastle/Charm/wiki/Recursion)
