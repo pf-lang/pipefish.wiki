@@ -12,7 +12,7 @@ It does this in ways that are entirely extensible and customizable: you can use 
 * `get x from Input(<string>)` sets `x` equal to the response we get when prompting the end-user with the given string.
 * `get x from Random(<integer>)` sets `x` equal to a random integer less than the supplied integer.
 * `get x from Random(<list>)` sets `x` equal to  a random element of the list.
-* `get x from UnixClock(<TimeUnit>) sets `x` equal to the Unix epoch in the given unit, where `TimeUnit` is an enum with values `SECONDS`, `MILLISECONDS`, and `NANOSECONDS`.
+* `get x from UnixClock(<TimeUnit>)` sets `x` equal to the Unix epoch in the given unit, where `TimeUnit` is an enum with values `SECONDS`, `MILLISECONDS`, and `NANOSECONDS`.
 
 ## `put`, `post`, and `delete`
 
