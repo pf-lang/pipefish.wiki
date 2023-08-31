@@ -25,3 +25,4 @@
     * [Global variables and encapsulation](https://github.com/tim-hardcastle/Charm/wiki/Global-variables-and-encapsulation)
     * [Basic IO](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO)
     * [SQL interop](https://github.com/tim-hardcastle/Charm/wiki/SQL-interop)
+    * [Microservices](https://github.com/tim-hardcastle/Charm/wiki/Microservices)
