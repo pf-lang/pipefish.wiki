@@ -68,7 +68,9 @@ Some things to note:
 
 In the page on Basic IO, we noted that you could output either to `Terminal` or to `Output`, and promised to explain the difference later. Now is the time.
 
-Sending a value to `Terminal` prints a string representation of the value directly to the terminal that the hub is running on. Sending it to `Output` sends the value to whoever's asking, whether it's you in the REPL, another Charm service, a desktop Charm client, or whatever.
+Sending a value to `Terminal` prints a string representation of the value directly to the terminal that the hub is running on. Sending it to `Output` sends the value to whoever or whatever is making the request, whether it's you in the REPL, another Charm service, a desktop Charm client, or whatever.
+
+At present the string representation sent to the Terminal is in the form of a Charm literal, e.g. `"Hello world!"` is displayed as `"Hello world!"` and not `Hello world!` as it would appear in the REPL.
 
 One other difference is that when Charm is asked to do something it always sends *something* to `Output`. If it sends nothing else, it sends what is internally called a `Successful Object` but which you will have met as the little green `ok` that you get as a result when you ask Charm to do something and there is no other output.
 
