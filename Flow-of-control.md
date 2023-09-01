@@ -28,7 +28,7 @@ check :
         post "6 is odd" to Output()
 ```
 
-It is recommended that every conditional block should end with an `else` clause. First, for consistency and second because when one conditional block follows on another like this, Charm identifies the end of the first conditional block with this `else` clause.
+It is recommended that every conditional block should end with an `else` clause. First, for consistency and second because when one conditional block follows on another like this, Charm identifies the end of the first conditional block with the `else` clause.
 
 ## `ok`
 
