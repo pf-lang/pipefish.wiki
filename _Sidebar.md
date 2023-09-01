@@ -24,5 +24,6 @@
 * [Imperative Charm](https://github.com/tim-hardcastle/Charm/wiki/Imperative-Charm)
     * [Global variables and encapsulation](https://github.com/tim-hardcastle/Charm/wiki/Global-variables-and-encapsulation)
     * [Basic IO](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO)
+    * [Flow of control](https://github.com/tim-hardcastle/Charm/wiki/Flow-of-control)
     * [SQL interop](https://github.com/tim-hardcastle/Charm/wiki/SQL-interop)
     * [Microservices](https://github.com/tim-hardcastle/Charm/wiki/Microservices)
