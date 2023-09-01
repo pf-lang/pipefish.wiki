@@ -1,4 +1,4 @@
-Charm commands have flow of control in a way that Charm functions don't and can't. This is demonstrated in the file `examples/flow.ch`.
+Charm commands have flow of control in a way that Charm _functions_ don't and can't. This is demonstrated in the file `examples/flow.ch`.
 
 Let's look at the commands in it one at a time.
 
