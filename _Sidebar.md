@@ -28,3 +28,4 @@
     * [Imperative error-handling](https://github.com/tim-hardcastle/Charm/wiki/Imperative-error-handling)
     * [SQL interop](https://github.com/tim-hardcastle/Charm/wiki/SQL-interop)
     * [Microservices](https://github.com/tim-hardcastle/Charm/wiki/Microservices)
+* [Advanced Charm](https://github.com/tim-hardcastle/Charm/wiki/Advanced-Charm)
