@@ -2,12 +2,6 @@ Charm is implemented in Go, and so has features for interoperating with Go that 
 
 The basic idea is that you can write the signature of a function in Charm, and then use the `gocode` keyword to write the body of the function/command in Go. The same keyword allows you to import a Go library. An example is given in `examples/go.ch`; the rest of this page will consist mainly of talking through it a bit at a time.
 
-
-
-
-
-
-
 ## A basic function with a Golang body.
 
 Let's ignore the part about imports for now and look at the first function in the def section:
@@ -59,4 +53,4 @@ head (L list raw) : gocode {
 }
 ```
 
-*NOTE* that you should _not_ use this feature until Charm's `object` module has a stable API. This is not yet the case.
+**Note** that you should _not_ use this feature until Charm's `object` module has a stable API. This is not yet the case.
