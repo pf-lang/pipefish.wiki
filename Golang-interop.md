@@ -4,7 +4,7 @@ The basic idea is that you can write the signature of a function in Charm, and t
 
 ## A basic function with a Golang body.
 
-Let's ignore the part about imports for now and look at the first function in the def section:
+Let's ignore the part about imports for now and look at the first function in the `def` section:
 
 ```
 def
