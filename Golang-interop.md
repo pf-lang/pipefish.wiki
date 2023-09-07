@@ -18,7 +18,7 @@ This has its signature written in Charm, but its body written in Go.
 
 Such a function needs to have the types of its parameters specified. If `string` was left out of the example above, it wouldn't work. Go is a static language: it needs to know what type it's getting.
 
-There is no need to specify return values.
+There is no need to specify return types.
 
 ## Importing from Go
 
