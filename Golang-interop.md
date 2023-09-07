@@ -14,6 +14,8 @@ fancy (s string) : gocode {
 }
 ```
 
+This has its signature written in Charm, but its body written in Go.
+
 Such a function needs to have the types of its parameters specified. If `string` was left out of the example above, it wouldn't work. Go is a static language: it needs to know what type it's getting.
 
 There is no need to specify return values.
@@ -36,8 +38,6 @@ contains(haystack, needle string) : gocode {
     return strings.Contains(haystack, needle)
 }
 ```
-
-This performs as you would hope and returns `true` if the haystack contains the needle and `false` otherwise.
 
 ## `raw`
 
