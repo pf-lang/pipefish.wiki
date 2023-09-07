@@ -29,3 +29,4 @@
     * [SQL interop](https://github.com/tim-hardcastle/Charm/wiki/SQL-interop)
     * [Microservices](https://github.com/tim-hardcastle/Charm/wiki/Microservices)
 * [Advanced Charm](https://github.com/tim-hardcastle/Charm/wiki/Advanced-Charm)
+    * [Golang interop](https://github.com/tim-hardcastle/Charm/wiki/Golang-interop)
