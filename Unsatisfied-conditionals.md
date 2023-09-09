@@ -16,9 +16,11 @@ isEven(x int) :
         "odd"
 ```
 
-... or you do *not* know that your conditional is exhaustive, in which case you should write an `else` statement returning a specialized error explaining where your particular function has gone off the rails. Leaving the `else` statement off and leaving it to Charm to return a generic error is usually bad Charm.
+... or you do *not* know that your conditional is exhaustive, in which case you should write an `else` statement returning a specialized error explaining where your particular function has gone off the rails. Leaving the `else` statement off and relying on Charm to return a generic error is usually bad Charm.
 
 ## Unsatisfied conditionals
+
+We should now think about what exactly happens if you leave the `else` block off.
 
 An example script has been provided in `examples/unsat.ch`. Here's the first function in the script.
 
