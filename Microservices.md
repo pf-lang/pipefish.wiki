@@ -60,7 +60,7 @@ Some things to note:
 
 * What the calling service gets with a `get` command is whatever the called service posts to `Output`.
 
-* If the called service posts nothing to Output (except `ok`, as explained below) then you should use `post`, `put`, or `delete`. As usual it is up to you to make sure that the name of the command reflects the semantics.
+* If the called service posts nothing to `Output` (except `ok`, as explained below) then you should use `post`, `put`, or `delete`. As usual it is up to you to make sure that the name of the command reflects the semantics.
 
 * You are only allowed to call commands, not functions. This is because any two services which wanted to have a function in common could and should put it in a common library.
 
