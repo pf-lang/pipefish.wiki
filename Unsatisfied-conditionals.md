@@ -2,6 +2,24 @@ In this page we will discuss why most conditional statements should end with an 
 
 This allows some useful idioms which are, so far as I know, unique to Charm.
 
+## Why conditionals should usually end with `else`
+
+There are two possibilities. Either you know for certain that the various possibilities in your conditional are exhaustive, in which case you might as well exploit that fact:
+
+```
+def
+
+isEven(x int) :
+    x % 2 == 0 :
+        "even"
+    else : 
+        "odd"
+```
+
+... or you do *not* know that your conditional is exhaustive, in which case you should write an `else` statement returning a specialized error explaining where your particular function has gone off the rails. Leaving the `else` statement off and leaving it to Charm to return a generic error is bad Charm.
+
+Except when it's good Charm, as in the case explained below.
+
 ## Unsatisfied conditionals
 
 An example script has been provided in `examples/unsat.ch`. Here's the first function in the script.
