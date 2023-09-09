@@ -6,7 +6,7 @@ The purpose of the tuple type is to be completely invisible and something that y
 
 ## Tuples as function arguments
 
-When passed to a function, tuples split up into their component pieces.
+When passed to a function, tuples split up into their component parts.
 
 If this wasn't true, it wouldn't be possible to pass multiple values to a function at all! Consider the following function, one of several example functions defined in `examples/tuples.ch`
 
