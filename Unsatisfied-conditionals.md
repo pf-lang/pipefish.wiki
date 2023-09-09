@@ -14,7 +14,7 @@ isEven(x int) :
         "even"
 ```
 
-Let's poke it functions in the REPL and see what they do.
+Let's play with this function in the REPL and see what it does.
 
 ```
 → hub run "examples/unsat.ch" as "Unsat"                       
