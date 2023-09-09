@@ -2,6 +2,8 @@
 
 The tuple holds a special place in the type system. As we have seen, it is constructed simply by concatenating values with commas: `1, true, "walrus"` is a tuple. We can surround it with parentheses: `(1, true, "walrus")`, or we can emphasize the fact that it is a tuple with the `tuple` keyword and call it `tuple(1, true "walrus")`, but these all refer to the same thing.
 
+The purpose of the tuple type is to be completely invisible and something that you can completely take for granted. Nonetheless, we should still look at why it exists and how it works.
+
 ## Tuples as function arguments
 
 When passed to a function, tuples split up into their component pieces.
