@@ -50,7 +50,7 @@ But there are things you can do to stop errors from propagating.
 - You can assign it to a local constant. (Of course this means you’d be assigning the valid data to the same constant if there was any, so you still have to do something with it.)
 - (Not implemented yet.) You can index it by its fields, e.g. message and line number.
 
-Let’s have a look at `examples/error.ch`. This shows four possible implementations of a true `mod` function to supplement the `%` operator.
+Let’s have a look at `examples/error.ch`. This shows four possible implementations of a true `mod` function (where the result is never negative) to supplement the `%` operator.
 
 ```
 def
