@@ -16,9 +16,7 @@ isEven(x int) :
         "odd"
 ```
 
-... or you do *not* know that your conditional is exhaustive, in which case you should write an `else` statement returning a specialized error explaining where your particular function has gone off the rails. Leaving the `else` statement off and leaving it to Charm to return a generic error is bad Charm.
-
-Except when it's good Charm, as in the cases explained [further down this page](https://github.com/tim-hardcastle/Charm/wiki/Unsatisfied-conditionals#flow-of-control).
+... or you do *not* know that your conditional is exhaustive, in which case you should write an `else` statement returning a specialized error explaining where your particular function has gone off the rails. Leaving the `else` statement off and leaving it to Charm to return a generic error is usually bad Charm.
 
 ## Unsatisfied conditionals
 
