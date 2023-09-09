@@ -95,6 +95,4 @@ given :
 
 The way errors work has one consequence you might not guess, which we should point out as a potential hazard. The rule that a function or operator applied to an error yields that same error applies also to the `,` operator, the comma.
 
-This means that even in a function which normally returns multiple return values, you can’t return an error and another data object.
-
-If you try to do multiple assignment to local constants, and you assign an error to them, this is legal, and the same error will be assigned to all of them: `x, y = error "just the one"` is legal and meaningful in the `given` block of a function.
+This means that even in a function which normally returns multiple return values, you can’t return an error and another value.
