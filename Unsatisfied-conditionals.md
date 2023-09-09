@@ -55,7 +55,7 @@ safeAdd(a int?, b int?) :
         a + b
 ```
 
-The `safeNull` function will return `NULL` if one of its parameters is `NULL`. Otherwise its conditional will be unsatisfied, and so when called from `safeAdd` with two integer parameters, it will simply pass flow of control back to `safeAdd` which will perform the addition.
+The `safeNull` function will return `NULL` if one of its parameters is `NULL`. Otherwise its conditional will be unsatisfied, and so when called from `safeAdd` with two integer parameters, it will simply pass flow of control back to `safeAdd`, which will perform the addition.
 
 ``` 
 Unsat → safeAdd(NULL, 7) 
