@@ -74,7 +74,7 @@ classify (i int) :
         "zero"
     else :
         i > -10 : "small negative number"
-        else: "big negative number"
+        else : "big negative number"
 ```
 
 Usually a conditional should have an `else` as the final condition, but there is one case in which it is useful to omit it, which we will discuss later.
