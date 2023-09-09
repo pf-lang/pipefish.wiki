@@ -22,7 +22,7 @@ There is no way to stop a tuple from deconstructing itself like this. If you wan
 
 You can, however, gather up any number of arguments into a single tuple parameter by giving the type of that parameter as `tuple`.
 
-(Recall in the following example that you use `arity` and not `len` to get the length of a tuple.)
+(Recall in the following example that you use `arity` and not `len` to get the number of elements in a tuple.)
 
 ```
 rotateLeft(t tuple) : 
