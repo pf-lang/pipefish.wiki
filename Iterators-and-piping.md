@@ -42,7 +42,7 @@ This is not an iterator, but has so much in common with the remaining entries on
 
 The `->` operator takes a value, on the left, and insets it into a function, on the right. So for example `5 -> triangularNumber` is just the same as `triangularNumber 5`.
 
-This is useful because it allows us to talk about operations on data from left to right. An expression like "hElLo wOrlD" -> toLowerCase -> reverse -> capitalizeInitials -> reverse` is easier to read, and for you to evaluate as `"hellO worlD"`, than if it was written as `reverse capitalizeInitials reverse toLowerCase "hellO worlD"`.
+This is useful because it allows us to talk about operations on data from left to right. An expression like `"hElLo wOrlD" -> toLowerCase -> reverse -> capitalizeInitials -> reverse` is easier to read, and for you to evaluate as `"hellO worlD"`, than if it was written as `reverse capitalizeInitials reverse toLowerCase "hellO worlD"`.
 
 Instead of a function, we can write an expression which uses the word `that`: for example `3 -> that + 5 -> that * that` will evaluate to 64.
 
