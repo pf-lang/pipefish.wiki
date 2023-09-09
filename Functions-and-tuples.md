@@ -8,7 +8,7 @@ The purpose of the tuple type is to be completely invisible and something that y
 
 When passed to a function, tuples split up into their component pieces.
 
-If this wasn't true, it wouldn't be possible to pass multiple values to a function at all! Consider the following function, one several example functions defined in `examples/tuples.ch`
+If this wasn't true, it wouldn't be possible to pass multiple values to a function at all! Consider the following function, one of several example functions defined in `examples/tuples.ch`
 
 ```
 swap (x, y) : y, x
