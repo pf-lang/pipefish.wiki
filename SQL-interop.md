@@ -29,7 +29,7 @@ Having done that, the hub assumes by default that a service trying to talk to SQ
 
 ## SQL interop
 
-An example is given in `examples/sql.ch`. The following definitions and commands are only excepts from that file, which you should look at in full.
+An example is given in `examples/sql.ch`. The following definitions and commands are only excerpts from that file, which you should look at in full.
 
 ```
 def
