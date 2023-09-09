@@ -6,7 +6,7 @@ The tuple holds a special place in the type system. As we have seen, it is const
 
 When passed to a function, tuples split up into their component pieces.
 
-If this wasn't true, it wouldn't be possible to pass multiple values to a function at all! Consider the following function, one of a number defined in `examples/tuples.ch`
+If this wasn't true, it wouldn't be possible to pass multiple values to a function at all! Consider the following function, one several example functions defined in `examples/tuples.ch`
 
 ```
 swap (x, y) : y, x
