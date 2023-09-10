@@ -22,7 +22,7 @@ These commands are used to perform output. Their individual meanings are based o
 * `post` represents output which has a distinct effect each time you do it, such as writing text to the terminal.
 * `delete` is always implemented so that if the thing to be deleted already doesn't exist, this is counted as a success rather than an error.
 
-Apart from the commands for handling SQL and micro services, the following commands are available:
+Apart from the commands for handling SQL and microservices, the following commands are available:
 
 * `put (<int>) into RandomSeed()` seeds the random number generator.
 * `put (<string>) into File(<filename>)` puts the given string into the file, creating it if it doesn't exist.
