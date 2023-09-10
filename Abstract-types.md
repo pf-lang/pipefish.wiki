@@ -12,7 +12,7 @@ As the previous example hints, every one of the types we've met so far (except `
 
 ## Other sum types
 
-The abstract type `single` contains all types that aren't `tuple`, including, please note, all other container types.
+The abstract type `single` contains all types that aren't `tuple`, including, please note, all other container types. `single` means _anything_ that isn't a tuple, including pairs and sets and list.
 
 `struct` contains all structs, `enum` contains all enums, `field` contains all field names of structs, and `label` contains `enum` and `field`.
 
