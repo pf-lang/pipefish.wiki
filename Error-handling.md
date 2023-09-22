@@ -1,5 +1,3 @@
-## Error handling
-
 A runtime error is a first-class object. When a function/operation returns an error, it literally returns an error:
 
 ```
