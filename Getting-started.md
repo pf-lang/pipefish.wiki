@@ -2,13 +2,13 @@ This page will explain how to install Charm and how to get the most out of using
 
 ## Installing and running Charm
 
-To install Charm, download and unzip [the Charm repository](https://github.com/tim-hardcastle/Charm), then [install Go](https://go.dev/doc/install), and then in your terminal go into the main `Charm` folder and `go build`. You now have a working copy of Charm which can be run with `.\charm`.
+To install Charm, download and unzip [the Charm repository](https://github.com/tim-hardcastle/Charm), then [install Go](https://go.dev/doc/install), and then in your terminal go into the main `Charm` folder and `go build`. You now have a working copy of Charm which can be run with `.\charm`; the first time you do this it will take a seond or two to build some auxiliary files.
 
-If you do so, you will see something like this in your terminal:
+And then you will see something like this in your terminal:
 
 ```
   ╔═══════════♥═══════════╗
-  ║  Charm version 0.4.0  ║
+  ║  Charm version 0.4.x  ║
   ╚═══════════♥═══════════╝
 
 → 
