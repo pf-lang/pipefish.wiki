@@ -41,7 +41,7 @@ cmd
 
 greet :
     get name from Input("What's your name? ")
-    post "Hello " + name + "!" to Output()
+    post "Hello " + name + "!"
 
 def
 
