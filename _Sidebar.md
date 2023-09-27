@@ -1,6 +1,10 @@
 ## 🧿 **Charm**
 
 * [Getting started](https://github.com/tim-hardcastle/Charm/wiki/Getting-started)
+    * [Installing and using Charm](https://github.com/tim-hardcastle/Charm/wiki/Installing-and-using-Charm)
+    * [A first script](https://github.com/tim-hardcastle/Charm/wiki/A-first-script)
+    * [Introducing the hub](https://github.com/tim-hardcastle/Charm/wiki/Introducing-the-hub)
+    * [Hotcoding](https://github.com/tim-hardcastle/Charm/wiki/Hotcoding)
 * [Language basics](https://github.com/tim-hardcastle/Charm/wiki/Language-basics)
 * [The type system](https://github.com/tim-hardcastle/Charm/wiki/The-type-system)
     * [Simple types](https://github.com/tim-hardcastle/Charm/wiki/Simple-types)
