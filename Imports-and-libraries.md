@@ -30,5 +30,5 @@ For now I have attached three libraries to this distribution: `strings`, `math`,
 The following pages are in this section:
 
 * [The strings library](https://github.com/tim-hardcastle/Charm/wiki/The-strings-library)
-* [The strings library](https://github.com/tim-hardcastle/Charm/wiki/The-math-library)
-* [The strings library](https://github.com/tim-hardcastle/Charm/wiki/The-fmt-library)
+* [The math library](https://github.com/tim-hardcastle/Charm/wiki/The-math-library)
+* [The fmt library](https://github.com/tim-hardcastle/Charm/wiki/The-fmt-library)
