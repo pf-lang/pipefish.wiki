@@ -1,4 +1,4 @@
-Here is a diagram of the type system. It contains a few types we haven't met yet, such as `code` and `func`.
+Here is a diagram of the type system. It contains a few types we haven't met yet, such as `func`.
 
 It does *not* show the nullable twin of each standard type, because that would complicate the diagram to little purpose.
 
@@ -19,7 +19,6 @@ graph TD;
     single-->M[map];
     single-->func;
     single-->type;
-    single-->code;
     single-->error;
     struct-->X[user-defined structs];
     label-->enum;
