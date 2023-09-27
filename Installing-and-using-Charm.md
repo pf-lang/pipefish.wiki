@@ -26,6 +26,6 @@ This is a REPL. Even though no service is running, it will still evaluate expres
 
 We have supplied Charm with a VSCode extension which highlights Charm code and takes care of indentation for you. You can add this to VSCode by copying the `charm-highlighter` folder of the distribution to your `<user home>/.vscode/extensions` folder. If VSCode is already running, it may be necessary to restart it.
 
-We intend to add support for other editors, but until then, the best way to code in Charm is to edit your scripts in VSCode while running Charm in a terminal in the bottom panel.
+We intend to add support for other editors, but until then, the best way to code in Charm is probably to edit your scripts in VSCode while running Charm in a terminal in the bottom panel; your tastes may of course differ.
 
 If you are using VSCode for the first time, note that it ships with autosave turned off. We recommend that you turn it on.
