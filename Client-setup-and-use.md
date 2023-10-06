@@ -1,6 +1,6 @@
 ## The client
 
-To talk to Charm in its role as a server, I have supplied a little desktop client called HubTalk. Buils it using `go build` in the root folder, like you built Charm, and then run the executable with `./hubtalk`.
+To talk to Charm in its role as a server, I have supplied a little desktop client called HubTalk. Build it using `go build` in the root folder, like you built Charm, and then run the executable with `./hubtalk`.
 
 ```
  ╔═══════════♥═══════════╗
