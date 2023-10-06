@@ -38,18 +38,18 @@ This halts the given service. (If this is the service you're using, you will fin
 
 This shuts down Charm, but remembers every service you had running at shutdown which you gave a specific name to (by using `hub run ... as`) and starts them up again when you restart Charm.
 
-#### hub hot on
+#### `hub hot on`
 
 This turns [hotcoding](https://github.com/tim-hardcastle/Charm/wiki/Hotcoding) on.
 
-#### hub hot off
+#### `hub hot off`
 
 This turns [hotcoding](https://github.com/tim-hardcastle/Charm/wiki/Hotcoding) off.
 
-#### hub rerun
+#### `hub rerun`
 
 This reruns the last thing you ran. Like `hub reset` (below) it is therefore useful only if you have hotcoding turned off.
 
-#### hub reset
+#### `hub reset`
 
 This reruns the current service. Like `hub reset` (below) it is therefore useful only if you have hotcoding turned off.
