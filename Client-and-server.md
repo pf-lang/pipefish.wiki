@@ -1,0 +1,1 @@
+In this section we will discuss how to set the Charm up as a server, who to interact with this as an end-user; and how to interact with it as an administrator.
