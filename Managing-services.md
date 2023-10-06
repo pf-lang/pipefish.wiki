@@ -52,4 +52,6 @@ This reruns the last thing you ran. Like `hub reset` (below) it is therefore use
 
 #### `hub reset`
 
-This reruns the current service. Like `hub reset` (below) it is therefore useful only if you have hotcoding turned off.
+This reruns the current service. Like `hub reset` (above) it is therefore useful only if you have hotcoding turned off.
+
+These two commands should be rationalized into one sensible one.
