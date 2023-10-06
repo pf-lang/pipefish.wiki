@@ -2,7 +2,7 @@ In this section of the wiki we will look at how to use the Charm to start and st
 
 The following pages are in this section:
 
-    * [The hub: managing services]()
-    * [The hub: dealing with errors]()
-    * [Logging]()
-    * [The hub: making tests]()
+* [The hub: managing services]()
+* [The hub: dealing with errors]()
+* [Logging]()
+* [The hub: making tests]()
