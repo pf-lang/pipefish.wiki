@@ -1,4 +1,4 @@
-One of the problems with pure functions is seeing what's going on inside them. Fortunately it's only the tiniest blemish on the purity of our functions if we do just that. Logging/instumentation markup is provided by the `\\` operator, as demostrated in `examples/logging.ch`:
+One of the problems with pure functions is seeing what's going on inside them. Fortunately it's only the tiniest blemish on the purity of our functions if we do just that. Logging/instumentation markup is provided by the `\\` operator, as demonstrated in `examples/logging.ch`:
 
 ### Basic logging
 
@@ -75,7 +75,7 @@ Log at line 17:
 #0 →   
 ```
 
-The logging can be tweaked by setting [service variables](#service-variables):
+The logging can be tweaked by setting service variables:
 
 ```
 #0 → $logTime = true                                                                                                                          
