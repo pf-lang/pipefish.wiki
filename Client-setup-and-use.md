@@ -1,4 +1,23 @@
-To talk to Charm in its role as a server, I have supplied a little desktop client called HubTalk.
+To talk to Charm in its role as a server, I have supplied a little desktop client called HubTalk. Buils it using `go build` in the root folder, like you built Charm, and then run the executable with `./hubtalk`.
+
+```
+ ╔═══════════♥═══════════╗
+ ║  HubTalk version 0.1  ║
+ ╚═══════════♥═══════════╝
+ht → 
+```
+
+At this point until you connect to a hub there are only two available commands, `ht quit`, which does exactly what you think it does, and `ht config` which sets up the connection to the hub:
+
+``
+ht → ht config
+Host: http://localhost:3333/foo
+Username: tihardc
+Password: ▪▪▪▪▪▪▪▪▪
+ok
+ht → 
+```
+
 
 The end-users of an administered hub have only a few ways to interact with it. Obviously they aren't allowed to start and stop services, which is reserved for the admins. But they can register and log in and out of the hub. Here are the extra hub commands they have access to.
 
