@@ -15,7 +15,7 @@ When you start using Charm, hotcoding is turned on. That is, when you change the
 
 #### `hub run(filename string)`
 
-If you omit the name of the service, and just do `hub run(filename string)`, then the hub will supply a name for the from the series `#0`, `#1`, `#2` ...
+If you omit the name of the service, and just do `hub run(filename string)`, then the hub will supply a name for the service from the series `#0`, `#1`, `#2` ...
 
 ```
 → hub run "examples/bar.ch"
