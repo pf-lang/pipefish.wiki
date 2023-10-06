@@ -1,4 +1,8 @@
-Charm is meant to be a simple language. But you can to some advanced things in it to extend the language
+Charm is meant to be a simple language. But you can do some advanced things in it to extend it as needed.
 
-* **Golang interop**. Since Charm is written in Go, you can write a function with a Charm signature but a Golang body and have this work.
-* **Language embedding**. In earlier sections of this wiki we have seen how to interact with SQL and with other Charm services. The underlying syntax of this is extensible to other languages and databases.
+* [Reference variables](https://github.com/tim-hardcastle/Charm/wiki/Reference-variables) : in Imperative Charm, you can't return a value, but you can pass a variable to be operated on.
+* [SQL interop](https://github.com/tim-hardcastle/Charm/wiki/SQL-interop) : built-in interop with everyone's favorite relational database.
+* [Microservices](https://github.com/tim-hardcastle/Charm/wiki/Microservices) : learn how your services can interact with one another.
+* [Golang interop](https://github.com/tim-hardcastle/Charm/wiki/Golang-interop) : built-in Golang interop.
+* [Roll your own IO](https://github.com/tim-hardcastle/Charm/wiki/Roll-your-own-IO) : a combination of the preceding feature help you to write your own IO commands.
+* [Snippets](https://github.com/tim-hardcastle/Charm/wiki/Snippets) : embed the language of your choice.
