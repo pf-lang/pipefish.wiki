@@ -23,4 +23,4 @@ A function *computes things*. It returns a result dependent on the arguments it 
 
 Commands can call functions: functions can't call commands.
 
-This distinction are fundamental to Charm; in fact pretty much true that Charm was written to show what happens if we draw the distinction and rigorously maintain it.
+This distinctions are fundamental to Charm.
