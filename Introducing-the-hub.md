@@ -4,7 +4,7 @@ But what is "the hub"? If you're coding in Charm, it's your new best friend. It 
 
 The hub is itself a Charm service, but equipped with a few superpowers that makes it the boss of all the other services. However it has the same syntax and semantics as a Charm service, because it is one.
 
-Since the hub has so many uses, it has a section to itself in this wiki. However, to get you started here are some useful instructions:
+Since the hub has so many uses, it has two sections to itself at the end of this wiki. However, to get you started here are some useful instructions:
 
 **hub run**
 
