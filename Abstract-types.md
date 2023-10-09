@@ -27,7 +27,7 @@ In functions and struct definitions, obviously you can just use an abstract type
 ```
 def
 
-Person = struct(name string, age int, nameOfCat string?)
+Penguin = struct(name string, numberOfChicks int?, favoriteFood string?)
 
 nullToZero(i int?) : 
     i in null : 0
