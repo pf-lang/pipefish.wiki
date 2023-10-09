@@ -40,9 +40,9 @@ To widen or narrow a variable type you put the name of the concrete type after t
 ```
 var
 
-x int? = 42
-y int? = NULL
+couldBeInt int? = 42
+couldBeBool bool? = NULL
 shortString varchar(10) = "walrus"
 ```
 
-If you don't do that, then the variable is automatically given the concrete type of the thing assigned to it. So for example if above we had just written `y = NULL`, then the variable `y` would be given the type `null` and could never contain anything but `NULL`.
+If you don't do that, then the variable is automatically given the concrete type of the thing assigned to it. So for example if above we had just written `couldBeBool = NULL`, then the variable `couldBeBool` could *not* in fact be `bool`: it would be given the type `null` and could never contain anything but `NULL`.
