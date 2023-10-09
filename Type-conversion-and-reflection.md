@@ -6,7 +6,7 @@ Usually they have the same name as the type they convert to:
 
 `eval` converts a string representing a Charm expression into the value it would evaluate to, e.g. `eval "2 + 2"` is `4`.
 
-`float64` converts ints to float64s by truncation, or converts strings to float64s if they have the right format.
+`float64` converts ints to float64s, or converts strings to float64s if they have the right format.
 
 `int` converts float64s to integers by truncation, or converts strings to ints if they have the right format.
 
