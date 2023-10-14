@@ -1,6 +1,6 @@
-You have already met reference variables as an end-user. When in a command you issue an instruction like `get data from File("filename")`, then 'data' is not playing the ordinary role of a parameter in a command, to be evaluated and then passed. Instead, the variable 'data' itself is being passed. The signature of the command is `get (x ref) from (file File)`, where the `ref` in the signature tells Charm to take the variable itself, and not its value, as its argument.
+You have already met reference variables as an end-user. When in a command you issue an instruction like `get data from File("filename")`, then `data` is not playing the ordinary role of a parameter in a command, to be evaluated and then passed. Instead, the variable `data` itself is being passed. The signature of the command is `get (x ref) from (file File)`, where the `ref` in the signature tells Charm to take the variable itself, and not its value, as its argument.
 
-We'll look at what's happening there in more detail later on, but for now let's have some simple examples as found in the first few lines of `examples/ref.ch`:
+Let's have some simple examples as found in the first few lines of `examples/ref.ch`:
 
 ```
 var
@@ -42,4 +42,4 @@ doThing(x ref) :
     post x
 ```
 
-Only commands have reference variables; functions don't because the only reason you would want to pass a reference variable instead of its value is so you could mutate it: but functions have no way of mutating anything, so a `ref` in a function definition would be at best superfluous.
+Only commands have reference variables; functions don't because the only reason you would want to pass a reference variable instead of its value is so you could mutate it: but functions have no way of mutating anything, so a `ref` in a function definition would be superfluous and misleading.
