@@ -26,7 +26,7 @@ Apart from the commands for handling SQL and microservices, the following comman
 
 * `post (<tuple>) to Output()` posts the values given to the current output.
 * `post (<tuple>)` posts to `Output()` by default.
-* `post (<tuple>) to Terminal()` posts the values given to the terminal. For now you may see little difference between that and `post (<tuple>)`, but the difference will become apparent later.
+* `post (<tuple>) to Terminal()` posts the values given to the terminal. For now you may see little difference between that and `post (<tuple>)`, but the difference will become apparent [later](https://github.com/tim-hardcastle/Charm/wiki/Microservices#output-versus-terminal).
 * `put (<int>) into RandomSeed()` seeds the random number generator.
 * `put (<string>) into File(<filename>)` puts the given string into the file, creating it if it doesn't exist.
 * `delete File (<filename>)` deletes the given file.
