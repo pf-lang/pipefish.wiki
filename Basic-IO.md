@@ -16,7 +16,7 @@ It does this in ways that are entirely extensible and customizable: you can use 
 
 ## `put`, `post`, and `delete`
 
-These commands are used to perform output. Their individual meanings are based on HTTP:
+These commands are used to perform output. Their meanings are based on HTTP:
 
 * `put` represents output which would have the same effect if you did it several times as if you did it once, such as writing a file to disc.
 * `post` represents output which has a distinct effect each time you do it, such as writing text to the terminal.
@@ -24,9 +24,9 @@ These commands are used to perform output. Their individual meanings are based o
 
 Apart from the commands for handling SQL and microservices, the following commands are available:
 
+* `post (<tuple>) to Output()` posts the values given to the current output.
+* `post (<tuple>)` posts to `Output()` by default.
+* `post (<tuple>) to Terminal()` posts the values given to the terminal. For now you may see little difference between that and `post (<tuple>)`, but the difference will become apparent later.
 * `put (<int>) into RandomSeed()` seeds the random number generator.
 * `put (<string>) into File(<filename>)` puts the given string into the file, creating it if it doesn't exist.
-* `post (<tuple>) to Terminal()` posts the values given to the terminal.
-* `post (<tuple>) to Output()` posts the values given to the current output. The difference between this and the previous case are explained later. For now we recommend that you use `Output()` rather than `Terminal().
-* `post (<tuple>)` posts to `Output()`, it's what we've been using so far in this manual to print things out.
 * `delete File(<filename>)` deletes the given file.
