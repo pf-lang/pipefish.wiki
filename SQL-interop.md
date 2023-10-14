@@ -55,7 +55,7 @@ show (name string) :
 
 Things to note:
 
-* As with other forms of IO, as discussed on the previous page, we overload the `get`, `put`, `post` and `delete` commands. Note that Charm has no way of checking whether you are in fact putting, posting, or deleting, and which of these terms to use is up to your judgement, just as when you use the same terms in HTTP. `get`, on the other hand, is compulsory if you want to get a value back.
+* As with [other forms of IO](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO), we overload the `get`, `put`, `post` and `delete` commands. Note that Charm has no way of checking whether you are in fact putting, posting, or deleting; and so which of these terms to use is up to your judgement, just as when you use the same terms in HTTP. `get`, on the other hand, is compulsory if you want to get a value back.
 
 * Charm values are inserted into SQL code using `|` as a delimiter. This doesn't just allow you to pass variables, you can also use Charm expressions.
 
