@@ -29,4 +29,4 @@ Apart from the commands for handling SQL and microservices, the following comman
 * `post (<tuple>) to Terminal()` posts the values given to the terminal. For now you may see little difference between that and `post (<tuple>)`, but the difference will become apparent later.
 * `put (<int>) into RandomSeed()` seeds the random number generator.
 * `put (<string>) into File(<filename>)` puts the given string into the file, creating it if it doesn't exist.
-* `delete File(<filename>)` deletes the given file.
+* `delete File (<filename>)` deletes the given file.
