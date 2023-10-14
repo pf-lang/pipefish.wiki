@@ -68,7 +68,7 @@ Some things to note:
 
 ## `Output` versus `Terminal`
 
-In the page on Basic IO, we noted that you could output either to `Terminal` or to `Output`, and promised to explain the difference later. Now is the time.
+In [the page on Basic IO](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO), we noted that you could output either to `Terminal` or to `Output`, and promised to explain the difference later. Now is the time.
 
 Sending a value to `Terminal` prints a string representation of the value directly to the terminal that the hub is running on. Sending it to `Output` sends the value to whoever or whatever is making the request, whether it's you in the REPL, another Charm service, a desktop Charm client, or whatever.
 
@@ -76,4 +76,4 @@ At present the string representation sent to the Terminal is in the form of a Ch
 
 One other difference is that when Charm is asked to do something it always sends *something* to `Output`. If it sends nothing else, it sends what is internally called a `Successful Object` but which you will have met as the little green `ok` that you get as a result when you ask Charm to do something and there is no other output.
 
-So when talking to another service, a command that explicitly posts something to `Output` must be accessed by `get`, and a command that posts an `ok` to `Output` by default must be accessed by `put`, `post`, or `delete`. A command that conditionally does one or the other _will_ break either way of accessing it. Don't do that.
+So when talking to another service, a command that posts an `ok` to `Output` must be accessed by `put`, `post`, or `delete`, and a command that posts an actual value to `Output()` must be accessed by `get`. A command that conditionally does one or the other _will_ break either way of accessing it. Don't do that.
