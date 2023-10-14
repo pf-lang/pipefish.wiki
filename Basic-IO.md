@@ -28,5 +28,5 @@ Apart from the commands for handling SQL and microservices, the following comman
 * `put (<string>) into File(<filename>)` puts the given string into the file, creating it if it doesn't exist.
 * `post (<tuple>) to Terminal()` posts the values given to the terminal.
 * `post (<tuple>) to Output()` posts the values given to the current output. The difference between this and the previous case are explained later. For now we recommend that you use `Output()` rather than `Terminal().
-* `post (<tuple>) posts to `Output()`, it's what we've been using so far in this manual to print things out.
+* `post (<tuple>)` posts to `Output()`, it's what we've been using so far in this manual to print things out.
 * `delete File(<filename>)` deletes the given file.
