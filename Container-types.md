@@ -36,7 +36,7 @@ Also, like strings, lists can be added together:
 
 ## `set`
 
-The `set` type is an unordered, unindexed collection of values: `{1, 2, 3}` or `{42, "walrus"}`. The empty set is denoted by `{}`.
+The `set` type is an unordered, unindexed collection of values: ` set (1, 2, 3)` or `set (42, "walrus")`. The empty set is denoted by `set ()`.
 
 Since a set is unordered, it cannot be indexed or sliced. `len` and `in` work as for lists, as does addition.
 
@@ -64,7 +64,7 @@ The `tuple` type is an ordered, indexable, unnestable collection of values. It i
 
 By "unnestable", we mean that for example `((1, (2, 3)), ((4)))` is the same as `1, 2, 3, 4`. 
 
-The `+` operator is not implemented for the `tuple` type, since the fact that tuples are unnestable means that they can be concatenated simply with commas.
+The `+` operator is not implemented for the `tuple` type, since the fact that tuples are unnestable means that they can just be joined together with commas.
 
 The index and slice operators work for tuples just as for lists, but the length of a tuple is gotten with `arity` and *not* with `len`.
 
