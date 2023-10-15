@@ -66,4 +66,4 @@ Note that the slice is from-including up-to-and-not-including, as is everything 
 
 ## `null`
 
-The `null` type contains one element, `NULL`, and has no operations defined on it except the default `==` and `!=`. (Which are not particular useful, because `NULL` is always equal to itself.) We'll see what it's good for later: in the meantime it definitely belongs on this page because it is indeed a simple type.
+The `null` type contains one element, `NULL`, and has no operations defined on it except the default operations `==` and `!=`. (Which are not particular useful, because `NULL` is always equal to itself.) We'll see what it's good for later: in the meantime it definitely belongs on this page because it is indeed a simple type.
