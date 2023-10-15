@@ -38,5 +38,5 @@ dividePotentialNulls(a, b int?) :
     try :
         post a / b to Output()
     else :
-        error "You tried to divide by zero"
+        error "tried to divide by zero"
 ```
