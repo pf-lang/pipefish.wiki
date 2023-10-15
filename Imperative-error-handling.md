@@ -29,7 +29,7 @@ tryWithCapture :
 
 ## `try` as a conditional
 
-`try` works in other ways like an ordinary conditional. For example, it doesn't have to be the first condition in its block:
+In other respects `try` works like an ordinary condition. For example, it doesn't have to be the first condition in its block:
 
 ```
 dividePotentialNulls(a, b int?) :
