@@ -14,7 +14,7 @@ tryWithoutCapture :
 
 ## `try` with capture
 
-If `try` is followed by the name of a variable, and an error is returned, then an error will be assigned to that variable.
+If `try` is followed by the name of a variable, and an error value is returned, then the error will be assigned to that variable.
 
 ```
 tryWithCapture :
