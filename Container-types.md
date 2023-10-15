@@ -4,7 +4,7 @@ In this page we will discuss the predefined compound types, `pair`, `list`, `set
 
 The `pair` type is formed using the `::` infix, e.g. `42 :: "foo"`, or `"walrus" :: true`.
 
-Unlike in some other languages, it is not intended that you use this to construct list-like structures out of the `pair` type. Rather it exists to represent things that naturally come in pairs, in particular key-value pairs in maps, field-value pairs in structs, and upper and lower limits of numeric ranges.
+Unlike in some other languages, it is not intended that you use this to construct list-like structures out of the `pair` type. Rather it exists to represent things that naturally come in pairs, in particular key-value pairs in maps, field-value pairs in structs, and lower and upper limits of numeric ranges.
 
 Besides the `::` operator that creates it, the only operation defined on a pair is indexing, the left element having index `0` and the right element having index `1`: e.g. `("walrus"::true)[0]` evaluates to `"walrus"`.
 
