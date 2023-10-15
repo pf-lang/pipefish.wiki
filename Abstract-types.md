@@ -22,7 +22,7 @@ The abstract types above are supertypes of concrete types. `varchar` by contrast
 
 ## Using abstract types
 
-In functions and struct definitions, obviously you can just use an abstract type as you would use a concrete one.
+In functions and struct definitions, you can just use an abstract type as you would use a concrete one.
 
 ```
 def
