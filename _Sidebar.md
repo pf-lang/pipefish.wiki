@@ -38,7 +38,7 @@
     * [Flow of control](https://github.com/tim-hardcastle/Charm/wiki/Flow-of-control)
     * [Imperative error-handling](https://github.com/tim-hardcastle/Charm/wiki/Imperative-error-handling)
 * [Advanced Charm](https://github.com/tim-hardcastle/Charm/wiki/Advanced-Charm)
-    * [Reference variables](https://github.com/tim-hardcastle/Charm/wiki/Reference-variables)
+    * [Reference parameters](https://github.com/tim-hardcastle/Charm/wiki/Reference-parameters)
     * [SQL interop](https://github.com/tim-hardcastle/Charm/wiki/SQL-interop)
     * [Microservices](https://github.com/tim-hardcastle/Charm/wiki/Microservices)
     * [Golang interop](https://github.com/tim-hardcastle/Charm/wiki/Golang-interop)
