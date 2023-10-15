@@ -42,7 +42,7 @@ Since a set is unordered, it cannot be indexed or sliced. `len` and `in` work as
 
 ## `map`
 
-A map is a collection of key-value pairs which can be indexed by the keys. Its literals are formed by `map` followed by a tuple of key-value pairs, e.g: `map "foo" :: "bar", 42 :: "walrus"`.
+A map is a collection of key-value pairs which can be indexed by the keys. Its literals are formed by `map` followed by a tuple of key-value pairs, e.g: `map "foo"::"bar", 42::"walrus"`.
 
 Indexing is done as usual with square brackets:
 
