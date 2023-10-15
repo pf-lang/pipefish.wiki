@@ -98,7 +98,8 @@ The `without` operator for maps returns a copy of the map with the given key or 
 → map(1::"a", 2::"b", 3::"c") without 2 
 map (1 :: a, 3 :: c)
 → map(1::"a", 2::"b", 3::"c") without 1, 3 
-map (2 :: b)                                                                                                                                                  →
+map (2 :: b)
+→
 ```
 
 An error is returned if the keys aren't in the map.
