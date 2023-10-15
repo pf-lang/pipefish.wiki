@@ -35,7 +35,7 @@ nullToZero(i int?) :
 ```
 
 
-To widen or narrow a variable type you put the name of the concrete type after the name of the variable when declaring it. Note that this syntax copies function / struct declarations: the syntax is `<name> <type>`.
+To widen or narrow a variable type you put the name of the concrete type after the name of the variable when declaring it. Note that this syntax is just like function / struct declarations: the syntax is `<name> <type>`.
 
 ```
 var
