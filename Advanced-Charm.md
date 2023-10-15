@@ -1,6 +1,6 @@
 Charm is meant to be a simple language. But you can do some advanced things in it to extend it as needed.
 
-* [Reference variables](https://github.com/tim-hardcastle/Charm/wiki/Reference-variables) : in Imperative Charm, you can't return a value, but you can pass a variable to be operated on.
+* [Reference parameters](https://github.com/tim-hardcastle/Charm/wiki/Reference-parameters) : in Imperative Charm, you can't return a value, but you can pass a variable to be operated on.
 * [SQL interop](https://github.com/tim-hardcastle/Charm/wiki/SQL-interop) : built-in interop with everyone's favorite relational database.
 * [Microservices](https://github.com/tim-hardcastle/Charm/wiki/Microservices) : learn how your services can interact with one another.
 * [Golang interop](https://github.com/tim-hardcastle/Charm/wiki/Golang-interop) : built-in Golang interop.
