@@ -25,7 +25,7 @@ tryWithCapture :
         post "Error message was: " + e[errorMessage] to Output()
 ```
 
-**Note** that the error can only be assigned to a local variable: it is never possible to assign an error value to a global variable.
+**Note** that the error can only be assigned to a local variable: it is never possible to assign an error value to a global variable by tis or any other means.
 
 ## `try` as a conditional
 
