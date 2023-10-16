@@ -2,7 +2,7 @@ Charm commands don't return values. But everything can return an error! The way 
 
 ## `try`
 
-The `try` keyword acts as a conditional that succeeds if an error is not returned:
+The `try` keyword acts as a condition that succeeds if an error is not returned:
 
 ```
 tryWithoutCapture :
@@ -25,7 +25,7 @@ tryWithCapture :
         post "Error message was: " + e[errorMessage] to Output()
 ```
 
-**Note** that the error can only be assigned to a local variable: it is never possible to assign an error value to a global variable by tis or any other means.
+**Note** that the error can only be assigned to a local variable: it is never possible to assign an error value to a global variable by this or any other means.
 
 ## `try` as a conditional
 
