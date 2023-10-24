@@ -48,7 +48,7 @@ rotate(d Direction, t tuple) :
 
 But if you put the parameters the other way round (i.e. `rotate(t tuple, d Direction)`) then Charm would throw an error when you tried to call it with `rotate 1, 2, 3, LEFT` because all four elements would be absorbed by the tuple.
 
-To get round this, if we wanted to, we could define for example a function `rotate(t tuple) by (d Direction)`, thus removing the concatenating comma. This is particularly useful if you want a function with more than one tuple parameter.
+To get round this, if we wanted to, we could define for example a function `rotate(t tuple) to (d Direction)`, thus removing the concatenating comma. This is particularly useful if you want a function with more than one tuple parameter.
 
 ## Tuples as function return values
 
