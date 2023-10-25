@@ -86,6 +86,4 @@ whale
 Glob → 
 ```
 
-## An explanation
-
 If you're used to other languages, it may seem very strange that the lowest level at which you meet encapsulation in Charm is the global variables of a service. And yet at any lower level (i.e. Functional Charm) all values are immutable and nothing needs to be encapsulated. An entire Charm service with its mutable variables is therefore the _lowest_ level in the language at which we encounter mutable state in need of protection.
