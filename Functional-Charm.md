@@ -8,7 +8,7 @@ Another way of looking at this is to say that in principle every pure function c
 
 It follows that the _only_ thing a Charm function can do is return a value, and that the body of a Charm function is just one big (or tiny) expression to be evaluated. If you want to do messy things like performing IO and mutating variables, you need to use, not a function, but a command, as will be explained in the section on Imperative Charm. This makes functions in Charm at once peculiarly simple and peculiarly powerful in ways that you may not quite be able to imagine if you aren't used to programming with pure functions.
 
-The following pages tell you pretty much everything about functions in Charm except for how to use macros, which is in the section on Advanced Charm.
+The following pages tell you pretty much everything about functions in Charm.
 
 * [Introducing functions](https://github.com/tim-hardcastle/Charm/wiki/Introducing-functions)
 * [Infixes, postfixes, etc](https://github.com/tim-hardcastle/Charm/wiki/Infixes,-postfixes,-etc)
