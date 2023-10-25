@@ -40,7 +40,7 @@ makeBarDoTheThing(s) :
     post Bar --- doTheThing |s|
 ```
 
-Note the word `contacts`. This is a headword, as defined in the Language Basics section of this manual. What it does is declare that the service expects to be able to talk to another service called `Bar`.
+Note the word `contacts`. This is a headword, as defined [earlier](https://github.com/tim-hardcastle/Charm/wiki/Comments,-continuations,-and-headwords#headwords). What it does is declare that the service expects to be able to talk to another service called `Bar`.
 
 So if we try it out in the REPL:
 
@@ -64,7 +64,7 @@ Some things to note:
 
 * You are only allowed to call commands, not functions. This is because any two services which wanted to have a function in common could and should put it in a common library.
 
-* When it comes to calling commands, the calling service has exactly the same access rights to the called service as would someone talking to the REPL of the called service. What is private from the REPL is private from another service, and vice-versa.
+* When it comes to calling commands, the calling service has exactly the same access rights to the called service as would a human user talking to the REPL of the called service. What is private from the REPL is private from another service, and vice-versa.
 
 ## `Output` versus `Terminal`
 
