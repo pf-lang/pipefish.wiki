@@ -17,7 +17,7 @@ setAnimal(s string) :
 
 getAnimal :
     global animal
-    post animal to Output()
+    post animal
 ```
 
 This does what you think it would do, as we can demonstrate in the REPL:
