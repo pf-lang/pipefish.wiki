@@ -63,7 +63,7 @@ setAnimal(s string) :
 
 getAnimal :
     global animal
-    post animal to Output()
+    post animal
 ```
 
 And now we can access the variable only through the commands:
