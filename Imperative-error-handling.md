@@ -7,9 +7,9 @@ The `try` keyword acts as a condition that succeeds if an error is not returned:
 ```
 tryWithoutCapture :
     try :
-        get x from MadeUpThing()
+        get x from File("non-existent file")
     else :
-        post "Well, that didn't work." to Output()
+        post "Well, that didn't work."
 ```
 
 ## `try` with capture
@@ -19,10 +19,9 @@ If `try` is followed by the name of a variable, and an error value is returned, 
 ```
 tryWithCapture :
     try e :
-        get x from MadeUpThing()
+        get x from File("non-existent file")
     else :
-        post "Well, that didn't work." to Output()
-        post "Error message was: " + e[errorMessage] to Output()
+        post "Well, that didn't work. Error was: " + e[errorMessage]
 ```
 
 **Note** that the error can only be assigned to a local variable: it is never possible to assign an error value to a global variable by this or any other means.
