@@ -11,14 +11,14 @@ Person = struct(name string, age int)
 Cat = struct(name string, nobelPrizes int, pink bool)
 CatOwner = struct(name string, pet Cat)
 
-CAT_DEFAULTS = nobelPrizes :: 0, pink :: false
+CAT_DEFAULTS = nobelPrizes::0, pink::false
 
 var
 
 doug = Person "Douglas", 42
-joe = Person with name :: "Joseph", age :: 22
-tom = Person with age :: 49, name :: "Thomas"
-myCat = Cat with name :: "Felix", CAT_DEFAULTS
+joe = Person with name::"Joseph", age::22
+tom = Person with age::49, name::"Thomas"
+myCat = Cat with name::"Felix", CAT_DEFAULTS
 me = CatOwner("Tim", myCat)
 myField = name
 ```
@@ -33,9 +33,9 @@ Let's demonstrate in the REPL that it does what you think it would do.
 → hub run "examples/struct.ch" as "Struct" 
 Starting script 'examples/struct.ch' as service 'Struct'.
 Struct → doug
-Person with (name :: Douglas, age :: 42)
+Person with (name::Douglas, age::42)
 Struct → me                             
-CatOwner with (name :: Tim, pet :: Cat with (name :: Felix, nobelPrizes :: 0, pink :: false))
+CatOwner with (name::Tim, pet::Cat with (name::Felix, nobelPrizes::0, pink::false))
 Struct →   
 ```
 
@@ -59,10 +59,10 @@ In common with the `list`, `map`, and `tuple` types, we can use the `with` keywo
 
 ```
 Struct → doug with age::43 
-Person with (name :: Douglas, age :: 43)
+Person with (name::Douglas, age::43)
 Struct → me with [pet, pink]::true
-CatOwner with (name :: Tim, pet :: Cat with (name :: Felix, nobelPrizes :: 0, pink :: true))
+CatOwner with (name::Tim, pet::Cat with (name::Felix, nobelPrizes::0, pink::true))
 Struct → joe with name::"Josephine", age::23                                                
-Person with (name :: Josephine, age :: 23)
+Person with (name::Josephine, age::23)
 Struct →   
 ```
