@@ -8,7 +8,7 @@ Returns true if a match is found.
 
 * `find(pattern, text string) -> string`
 
-Returns the fist matching string.
+Returns the first matching string.
 
 * `findAll(pattern, text string) -> list`
 
