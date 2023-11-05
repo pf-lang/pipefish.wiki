@@ -31,7 +31,7 @@ Besides `world`, this version of Charm comes with four standard libraries: `stri
 
 The following pages are in this section:
 
-* [The strings library](https://github.com/tim-hardcastle/Charm/wiki/The-strings-library)
-* [The math library](https://github.com/tim-hardcastle/Charm/wiki/The-math-library)
-* [The fmt library](https://github.com/tim-hardcastle/Charm/wiki/The-fmt-library)
-* [The regexp library](https://github.com/tim-hardcastle/Charm/wiki/The-regexp-library)
+* [The `strings` library](https://github.com/tim-hardcastle/Charm/wiki/The-strings-library)
+* [The `math` library](https://github.com/tim-hardcastle/Charm/wiki/The-math-library)
+* [The `fmt` library](https://github.com/tim-hardcastle/Charm/wiki/The-fmt-library)
+* [The `regexp` library](https://github.com/tim-hardcastle/Charm/wiki/The-regexp-library)
