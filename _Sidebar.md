@@ -51,7 +51,7 @@
     * [Dealing with errors](https://github.com/tim-hardcastle/Charm/wiki/Dealing-with-errors)
     * [Logging](https://github.com/tim-hardcastle/Charm/wiki/Logging)
     * [Making tests](https://github.com/tim-hardcastle/Charm/wiki/Making-tests)
-* [Managing a Charm hub](https://github.com/tim-hardcastle/Charm/wiki/Client-and-server)
+* [Client and server](https://github.com/tim-hardcastle/Charm/wiki/Client-and-server)
     * [Admin setup](https://github.com/tim-hardcastle/Charm/wiki/Admin-setup)
     * [Client setup and use](https://github.com/tim-hardcastle/Charm/wiki/Client-setup-and-use)
     * [Access management](https://github.com/tim-hardcastle/Charm/wiki/Access-management)
