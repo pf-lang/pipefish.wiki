@@ -5,3 +5,11 @@ It could almost be said that Charm is two languages, Functional Charm and Impera
 Imperative Charm is there to move and mutate data. It can get data from disc, a database, the system clock, a random number generator, an HTTP query, whatever. (These capabilities are extensible so "whatever" should be taken literally.) In the same way it can write to disc or to a database, seed the random number generator, etc. It can also read and change the global variables of the service. What it cannot do (let's repeat this) is return values. When you want a computation done, you have to turn this over to a function.
 
 This means that between them Imperative Charm and Functional Charm can do pretty much anything you want to do. But since commands can call functions, whereas functions can't call commands, this means that if you want your service to perform IO at all, the _only_ way to program in Charm is to put a thin shell of Imperative Charm, performing IO, around business logic expressed in pure Functional Charm.
+
+This section of the manual contains the following pages:
+
+* [Global variables and encapsulation](https://github.com/tim-hardcastle/Charm/wiki/Global-variables-and-encapsulation)
+* [Basic IO](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO)
+* [Flow of control](https://github.com/tim-hardcastle/Charm/wiki/Flow-of-control)
+* [The init and main commands](https://github.com/tim-hardcastle/Charm/wiki/The-init-and-main-commands)
+* [Imperative error-handling](https://github.com/tim-hardcastle/Charm/wiki/Imperative-error-handling)
