@@ -32,6 +32,7 @@
     * [The strings library](https://github.com/tim-hardcastle/Charm/wiki/The-strings-library)
     * [The math library](https://github.com/tim-hardcastle/Charm/wiki/The-math-library)
     * [The fmt library](https://github.com/tim-hardcastle/Charm/wiki/The-fmt-library)
+    * [The regexp library](https://github.com/tim-hardcastle/Charm/wiki/The-regexp-library)
 * [Imperative Charm](https://github.com/tim-hardcastle/Charm/wiki/Imperative-Charm)
     * [Global variables and encapsulation](https://github.com/tim-hardcastle/Charm/wiki/Global-variables-and-encapsulation)
     * [Basic IO](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO)
