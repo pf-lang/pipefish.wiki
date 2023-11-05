@@ -2,7 +2,7 @@
 
 Imports are introduced by the `import` headword.
 
-A line in the `import` section can only have tow forms: either simply a path to a library, expressed as a string:
+A line in the `import` section can only have two forms: either simply a path to a library, expressed as a string:
 
 ```
 import
@@ -25,10 +25,13 @@ import
 
 Producing the standard libraries is a matter of wrapping Charm functions around Go functions, and so can be done easily and even automatically. This also means that the kind people at Google have already tested, optimized, and documented the library functions for me, my role consisting of (a) theft (b) giving them `camelCase` names.
 
-For now I have attached three libraries to this distribution: `strings`, `math`, and `fmt`. There are some slight differences between Charm and Go. (a) Some of the `strings` functions haven't been implemented because, shamefully, I haven't implemented a Charm equivalent to Go's `rune` type yet. (b) Because Charm can overload functions, it has been possible to reduce the number of `math` functions somewhat. (c) None of the effectful functions are included in the `fmt` library.
+[A `world` library for doing basic IO](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO) is imported into every script as standard.
+
+Besides `world`, this version of Charm comes with four standard libraries: `strings`, `math`, `fmt`, and `regexp`, imported as in the examples above.
 
 The following pages are in this section:
 
 * [The strings library](https://github.com/tim-hardcastle/Charm/wiki/The-strings-library)
 * [The math library](https://github.com/tim-hardcastle/Charm/wiki/The-math-library)
 * [The fmt library](https://github.com/tim-hardcastle/Charm/wiki/The-fmt-library)
+* [The regexp library](https://github.com/tim-hardcastle/Charm/wiki/The-regexp-library)
