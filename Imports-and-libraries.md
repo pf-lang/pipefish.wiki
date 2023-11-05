@@ -25,9 +25,9 @@ import
 
 Producing the standard libraries is a matter of wrapping Charm functions around Go functions, and so can be done easily and even automatically. This also means that the kind people at Google have already tested, optimized, and documented the library functions for me, my role consisting of (a) theft (b) giving them `camelCase` names.
 
-[A `world` library for doing basic IO](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO) is imported into every script as standard.
+[A `world` library](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO) for performing basic IO is imported into every script automatically.
 
-Besides `world`, this version of Charm comes with four standard libraries: `strings`, `math`, `fmt`, and `regexp`, imported as in the examples above.
+Besides `world`, this version of Charm comes with four importable libraries: `strings`, `math`, `fmt`, and `regexp`, imported as in the examples above.
 
 The following pages are in this section:
 
