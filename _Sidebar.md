@@ -36,6 +36,7 @@
     * [Global variables and encapsulation](https://github.com/tim-hardcastle/Charm/wiki/Global-variables-and-encapsulation)
     * [Basic IO](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO)
     * [Flow of control](https://github.com/tim-hardcastle/Charm/wiki/Flow-of-control)
+    * [The init and main commands](https://github.com/tim-hardcastle/Charm/wiki/The-init-and-main-commands)
     * [Imperative error-handling](https://github.com/tim-hardcastle/Charm/wiki/Imperative-error-handling)
 * [Advanced Charm](https://github.com/tim-hardcastle/Charm/wiki/Advanced-Charm)
     * [Reference parameters](https://github.com/tim-hardcastle/Charm/wiki/Reference-parameters)
