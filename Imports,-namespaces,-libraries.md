@@ -1,3 +1,5 @@
+In the section we look at the way that imports and modules work in Charm, and 
+
 ## Imports
 
 Imports are introduced by the `import` headword.
