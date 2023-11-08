@@ -85,5 +85,3 @@ A contact of a service is, by definition, another service running on the hub. An
 So a service communicates with its contacts by means of `put` and `post` and `get` commands, whereas it accesses its imported modules by namespacing, e.g. `strings.toUpper("hello")`.
 
 When Service A launches service B as a contact, this does not imply that service B will automatically be shut down when service A shuts down. This must be done explicitly. Imported modules, by contrast, are *inside* the service that imports them, and so are shut down and rebuilt along with the service.
-
-When you're hotcoding, if service A has service B as a contact, if you change the code of service B then querying it with service A will not cause it to automatically rebuild. Imported modules, by contrast, rebuild in such cases.
