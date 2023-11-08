@@ -77,3 +77,13 @@ At present the string representation sent to `Terminal` is in the form of a Char
 One other difference is that when Charm is asked to do something it always sends *something* to `Output`. If it sends nothing else, it sends what is internally called a `Successful Object` but which you will have met as the little green `ok` that you get as a result when you ask Charm to do something and there is no other output.
 
 So when talking to another service, a command that posts an `ok` to `Output` must be accessed by `put`, `post`, or `delete`, and a command that posts an actual value to `Output()` must be accessed by `get`. A command that conditionally does one or the other _will_ break either way of accessing it. Don't do that.
+
+## Comparison of imports and microservices
+
+A contact of a service is, by definition, another service running on the hub. An imported module of a service is inside of that service.
+
+So a service communicates with its contacts by means of `put` and `post` and `get` commands, whereas it accesses its imported modules by namespacing, e.g. `strings.toUpper("hello")`.
+
+When Service A launches service B as a contact, this does not imply that service B will automatically be shut down when service A shuts down. This must be done explicitly. Imported modules, by contrast, are *inside* the service that imports them, and so are shut down and rebuilt along with the service.
+
+When you're hotcoding, if service A has service B as a contact, if you change the code of service B then querying it with service A will not cause it to automatically rebuild. Imported modules, by contrast, rebuild in such cases.
