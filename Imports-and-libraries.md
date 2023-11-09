@@ -27,7 +27,9 @@ Use of `NULL` as a namespace means that the imported file isn't put into a separ
 
 ## Imports as modules
 
-An imported script can just be a static library. However, if it has a `var` section then the variables will be initialized; and if the script has an `init` command (as discussed [later in the manual](https://github.com/tim-hardcastle/Charm/wiki/The-init-and-main-commands), it will be executed.
+An imported script can just be a static library. However, if it has a `var` section then the variables will be initialized; and if the script has an `init` command (as discussed [later in the manual](https://github.com/tim-hardcastle/Charm/wiki/The-init-and-main-commands)), it will be executed.
+
+Namespaces can be chained: if your script imports `foo` which imports `bar` which has a function `zort`, then your script can call `foo.bar.zort`. 
 
 ## Standard libraries
 
