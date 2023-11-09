@@ -14,18 +14,20 @@ import
 
 In this case the functions in the library will be in the `strings` namespace, e.g. `strings.toUpperCase`.
 
-Alternatively, it can be a pair consisting of the path and a preferred namespace:
+Alternatively, it can be a pair consisting of a preferred namespace and the path:
 
 ```
 import
 
-"lib/math.ch"::"mathlib" // Has namespace 'mathlib'.
-"lib/fmt.ch"::""         // Has no separate namespace.
+mathlib::"lib/math.ch" // Has namespace 'mathlib'.
+NULL::"lib/fmt.ch"      // Has no separate namespace.
 ```
+
+Use of `NULL` as a namespace means that the imported file isn't put into a separate namespace.
 
 ## Libraries
 
-Producing the standard libraries is a matter of wrapping Charm functions around Go functions, and so can be done easily and even automatically. This also means that the kind people at Google have already tested, optimized, and documented the library functions for me, my role consisting of (a) theft (b) giving them `camelCase` names.
+Producing the standard libraries is a matter of wrapping Charm functions around Go functions, and so can be done easily and even automatically; and the developers at Google have already tested, optimized, and documented the library functions for us.
 
 [A `world` library](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO) for performing basic IO, file handling, and [SQL interop](https://github.com/tim-hardcastle/Charm/wiki/SQL-interop), is imported into every script automatically.
 
