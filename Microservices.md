@@ -66,6 +66,8 @@ Some things to note:
 
 * When it comes to calling commands, the calling service has exactly the same access rights to the called service as would a human user talking to the REPL of the called service. What is private from the REPL is private from another service, and vice-versa.
 
+* If hotcoding is turned on, then a contact of your service is rebuilt if its source code has been changed.
+
 ## `Output` versus `Terminal`
 
 In [the page on Basic IO](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO), we noted that you could output either to `Terminal` or to `Output`, and promised to explain the difference later. Now is the time.
