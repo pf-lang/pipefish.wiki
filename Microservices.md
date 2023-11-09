@@ -28,7 +28,7 @@ Now let's take a look at `examples/foo.ch`:
 ```
 contacts
 
-Bar
+Bar::"examples/bar.ch"
 
 cmd
 
@@ -80,7 +80,7 @@ So when talking to another service, a command that posts an `ok` to `Output` mus
 
 ## Comparison of imports and microservices
 
-A contact of a service is, by definition, another service running on the hub. An imported module of a service is inside of that service.
+A contact of a service is, by definition, another service running on the hub. Whereas an imported module of a service is *inside of* that service.
 
 So a service communicates with its contacts by means of `put` and `post` and `get` commands, whereas it accesses its imported modules by namespacing, e.g. `strings.toUpper("hello")`.
 
