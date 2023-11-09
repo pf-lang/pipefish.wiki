@@ -1,4 +1,4 @@
-In the section we look at the way that imports and modules work in Charm, and 
+In the section we look at the way that imports and modules work in Charm.
 
 ## Imports
 
@@ -25,7 +25,11 @@ NULL::"lib/fmt.ch"      // Has no separate namespace.
 
 Use of `NULL` as a namespace means that the imported file isn't put into a separate namespace.
 
-## Libraries
+## Imports as modules
+
+An imported script can just be a static library. However, if it has a `var` section then the variables will be initialized; and if the script has an `init` command (as discussed [later in the manual](https://github.com/tim-hardcastle/Charm/wiki/The-init-and-main-commands), it will be executed.
+
+## Standard libraries
 
 Producing the standard libraries is a matter of wrapping Charm functions around Go functions, and so can be done easily and even automatically; and the developers at Google have already tested, optimized, and documented the library functions for us.
 
@@ -35,7 +39,7 @@ Besides `world`, this version of Charm comes with four importable libraries: `st
 
 The following pages are in this section:
 
-* [The `strings` library](https://github.com/tim-hardcastle/Charm/wiki/The-strings-library)
-* [The `math` library](https://github.com/tim-hardcastle/Charm/wiki/The-math-library)
 * [The `fmt` library](https://github.com/tim-hardcastle/Charm/wiki/The-fmt-library)
+* [The `math` library](https://github.com/tim-hardcastle/Charm/wiki/The-math-library)
 * [The `regexp` library](https://github.com/tim-hardcastle/Charm/wiki/The-regexp-library)
+* [The `strings` library](https://github.com/tim-hardcastle/Charm/wiki/The-strings-library)
