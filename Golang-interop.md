@@ -2,7 +2,7 @@ Charm is implemented in Go, and so has features for interoperating with Go that 
 
 The basic idea is that you can write the signature of a function in Charm, and then use the `gocode` keyword to write the body of the function/command in Go. The same keyword allows you to import a Go library. An example is given in `examples/go.ch`; the rest of this page will consist mainly of talking through it a bit at a time.
 
-## A basic function with a Golang body.
+## A Charm function with a Golang body.
 
 Let's ignore the part about imports for now and look at the first function in the `def` section:
 
@@ -19,6 +19,18 @@ This has its signature written in Charm, but its body written in Go.
 Such a function needs to have the types of its parameters specified. If `string` was left out of the example above, it wouldn't work. Go is a static language: it needs to know what type it's getting.
 
 There is no need to specify return types. What the function returns is a Charm value, and Charm is a dynamic language.
+
+## Pure Go functions
+
+In addition, you may want to write helper functions that are entirely in Go. You can do this by writing a block beginning with `gocode` and delimited by braces:
+
+```
+gocode {
+    func double(x int) int {
+        return 2 * x
+    }
+}
+```
 
 ## Importing from Go
 
