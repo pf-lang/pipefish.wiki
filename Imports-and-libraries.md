@@ -44,5 +44,6 @@ The following pages are in this section:
 * [The `fmt` library](https://github.com/tim-hardcastle/Charm/wiki/The-fmt-library)
 * [The `math` library](https://github.com/tim-hardcastle/Charm/wiki/The-math-library)
 * [The `regexp` library](https://github.com/tim-hardcastle/Charm/wiki/The-regexp-library)
+* [The `path` library](https://github.com/tim-hardcastle/Charm/wiki/The-path-library)
 * [The `strings` library](https://github.com/tim-hardcastle/Charm/wiki/The-strings-library)
 * [The `time` library](https://github.com/tim-hardcastle/Charm/wiki/The-time-library)
