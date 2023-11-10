@@ -34,6 +34,8 @@ Also, like strings, lists can be added together:
 → 
 ```
 
+A builtin `sum` function will add up the contents of a list: `sum[5, 6, 7]` evaluates to `18`.
+
 ## `set`
 
 The `set` type is an unordered, unindexed collection of values: ` set (1, 2, 3)` or `set (42, "walrus")`. The empty set is denoted by `set ()`.
