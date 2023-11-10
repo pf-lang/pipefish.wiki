@@ -37,13 +37,13 @@ Producing the standard libraries is a matter of wrapping Charm functions around 
 
 [A `world` library](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO) for performing basic IO, file handling, and [SQL interop](https://github.com/tim-hardcastle/Charm/wiki/SQL-interop), is imported into every script automatically.
 
-Besides `world`, this version of Charm comes with four importable libraries: `strings`, `math`, `fmt`, and `regexp`, imported as in the examples above.
+Besides `world`, this version of Charm comes with six importable libraries: `fmt`, `math`, `path`, `regexp`, `strings`, and `time`, imported as in the examples above.
 
 The following pages are in this section:
 
 * [The `fmt` library](https://github.com/tim-hardcastle/Charm/wiki/The-fmt-library)
 * [The `math` library](https://github.com/tim-hardcastle/Charm/wiki/The-math-library)
-* [The `regexp` library](https://github.com/tim-hardcastle/Charm/wiki/The-regexp-library)
 * [The `path` library](https://github.com/tim-hardcastle/Charm/wiki/The-path-library)
+* [The `regexp` library](https://github.com/tim-hardcastle/Charm/wiki/The-regexp-library)
 * [The `strings` library](https://github.com/tim-hardcastle/Charm/wiki/The-strings-library)
 * [The `time` library](https://github.com/tim-hardcastle/Charm/wiki/The-time-library)
