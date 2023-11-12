@@ -28,7 +28,8 @@ Log at line 4:
     Checks if x is even.
 Log at line 5:
     Returns 8.
-8                                                                                                                                           #0 → foo 9 
+8 
+#0 → foo 9 
 Log at line 3:
     'foo' called.
 Log at line 4:
