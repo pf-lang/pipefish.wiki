@@ -19,9 +19,9 @@ given :             \\
 Run it in the REPL ...
 
 ```
-LOG → hub run "examples/log.ch"                                                                                                             
+LOG → hub run "examples/log.ch"       
 Starting script 'examples/log.ch' as service '#0'.
-#0 → foo 8                                                                                                                                  
+#0 → foo 8  
 Log at line 3:
     'foo' called.
 Log at line 4:
@@ -43,7 +43,8 @@ Log at line 10:
     Calculates '2 * n' = 18.
 Log at line 11:
     Lazy assignment to two.
-18                                                                                                                                          #0 → 
+18     
+#0 → 
 ```
 
 Note that a log statement is executed if the line it is adjoined to is executed. In particular, in a line of the form `<condition> : <return value> \\ <log statement>`, the logging will take place whether or not the condition is met. If you want to avoid that, then you can of course write:
@@ -87,7 +88,8 @@ Log at line 19:
     Called 'twice' with 'n' = 9.
 Log at line 20:
     Returning 'two * n' = 18.
-18                                                                                                                                          #0 →  
+18 
+#0 →  
 ```
 ## `$logTime` and `$logPath`
 
@@ -95,9 +97,12 @@ The formatting and output destination of the logging can be chosen by setting se
 
 ```
 #0 → $logTime = true  
-ok                                                                                                                                          #0 → $logPath = "./rsc/test.log" 
-ok                                                                                                                                          #0 → foo 4 
-4                                                                                                                                           #0 → os cat ./rsc/test.log  
+ok 
+#0 → $logPath = "./rsc/test.log" 
+ok 
+#0 → foo 4 
+4 
+#0 → os cat ./rsc/test.log  
 Log at line 3 @ 2023-11-11 21:31:55.685226 -0800 PST:
     'foo' called.
 Log at line 4 @ 2023-11-11 21:31:55.687571 -0800 PST:
