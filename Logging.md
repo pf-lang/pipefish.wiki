@@ -1,44 +1,49 @@
-One of the problems with pure functions is seeing what's going on inside them. Fortunately it's only the tiniest blemish on the purity of our functions if we do just that. Logging/instumentation markup is provided by the `\\` operator, as demonstrated in `examples/logging.ch`:
+One of the problems with pure functions is seeing what's going on inside them. Fortunately it's only the tiniest blemish on the purity of our functions if we do just that. Logging/instrumentation markup is provided by the `\\` operator, as demonstrated in `examples/log.ch`:
 
-### Basic logging
+### Manual logging
+
+Let's look at the first function in `examples/log.ch`.
 
 ```
-def
-    
-foo(x, y) :                  \\ "Called with parameters", x, y
-    x % 2 == 0:              \\ "Testing if x is even."
-        x                    \\ "x is even. Returning", x
-    else :                   \\ "Else branch taken"
-        3 * y                \\ "Returning", 3 * y
-    
-zort(x, y) :                 \\ 
-    x % 2 == 0 and y > 7:    \\ 
-        x                    \\ 
-    else :                   \\
-        x < y : 42           \\
-        else : x + y         \\ 
+foo(x) :            \\ 'foo' called.
+    x % 2 == 0  :   \\ Checks if x is even. 
+        x           \\ Returns |x|.
+    else :          \\ Else branch taken.
+        twice x     \\ Returns ||twice x||.
+given :             \\
+    twice(n) :      \\ 'twice' called.
+        two * n     \\ Calculates ||2 * n||.
+    two = 2         \\ Lazy assignment to two.
 ```
 
 Run it in the REPL ...
 
 ```
-→ hub run "examples/logging.ch"     
-Starting script 'examples/logging.ch' as service '#0'.
-#0 → foo 1, 2   
+LOG → hub run "examples/log.ch"                                                                                                             
+Starting script 'examples/log.ch' as service '#0'.
+#0 → foo 8                                                                                                                                  
+Log at line 3:
+    'foo' called.
+Log at line 4:
+    Checks if x is even.
+Log at line 5:
+    Returns 8.
+8                                                                                                                                           #0 → foo 9 
+Log at line 3:
+    'foo' called.
+Log at line 4:
+    Checks if x is even.
 Log at line 6:
-    Called with parameters x = 1; y = 2
-    
+    Else branch taken.
 Log at line 7:
-    Testing if x is even. 
-    
+    Returns 'twice x' = 18.
 Log at line 9:
-    Else branch taken 
-    
+    'twice' called.
 Log at line 10:
-    Returning (3 * y) = 6
-    
-6  
-#0 →
+    Calculates '2 * n' = 18.
+Log at line 11:
+    Lazy assignment to two.
+18                                                                                                                                          #0 → 
 ```
 
 Note that a log statement is executed if the line it is adjoined to is executed. In particular, in a line of the form `<condition> : <return value> \\ <log statement>`, the logging will take place whether or not the condition is met. If you want to avoid that, then you can of course write:
@@ -48,74 +53,56 @@ Note that a log statement is executed if the line it is adjoined to is executed.
     <return value> \\ <log statement>
 ```
 
-It is a syntax error to adjoin a logging statement to a line saying only `given :` because there is no meaningful interpretation of what that should do. Logging statements attached to inner functions will execute when they are called as with normal functions.
+You can adjoin a logging statement to a line saying only `given :` but this will never happen because there is no sense in which the `given` keyword is ever executed / evaluated. Logging statements attached to inner functions will execute when they are called as with normal functions. Logging statements attached to local constants will be executed when the assigned value is actually evaluated, which happens at need.
 
 ### Autologging
 
-The sort of things you might want to log at each line could be inferred for you, so if you leave the logging statement empty, as in the function `zort`, Charm will take a stab at doing that:
+If you leave the logging statement empty, as in the otherwise identical function `bar` ...
 
 ```
-#0 → zort 2, 2 
-Log at line 12:
-    Function called.
-    
+bar(x) :            \\ 
+    x % 2 == 0  :   \\ 
+        x           \\ 
+    else :          \\ 
+        twice x     \\ 
+given :             \\
+    twice(n) :      \\ 
+        two * n     \\ 
+    two = 2         \\ 
+```
+
+... then Charm will infer what should be logged, as shown in the REPL:
+
+```
+#0 → bar 9 
 Log at line 13:
-    (x % 2) is 0, but y is 2, so the condition fails.
-    
-Log at line 15:
-    The 'else' branch is taken.
-    
+    Called 'bar' with 'x' = 9.
+Log at line 14:
+    (x % 2) is 1, so the condition fails.
 Log at line 16:
-    x and y are both 2, so the condition fails.
-    
+    The 'else' branch is taken.
 Log at line 17:
-    The 'else' branch is taken. Returning (x + y) = 4.
-    
-4  
+    Returning 'twice x' = 18.
+Log at line 19:
+    Called 'twice' with 'n' = 9.
+Log at line 20:
+    Returning 'two * n' = 18.
+18                                                                                                                                          #0 →  
+```
+## `$logTime` and `$logPath`
+
+The formatting and output destination of the logging can be chosen by setting service variables, as shown in the REPL:
+
+```
+#0 → $logTime = true  
+ok                                                                                                                                          #0 → $logPath = "./rsc/test.log" 
+ok                                                                                                                                          #0 → foo 4 
+4                                                                                                                                           #0 → os cat ./rsc/test.log  
+Log at line 3 @ 2023-11-11 21:31:55.685226 -0800 PST:
+    'foo' called.
+Log at line 4 @ 2023-11-11 21:31:55.687571 -0800 PST:
+    Checks if x is even.
+Log at line 5 @ 2023-11-11 21:31:55.687868 -0800 PST:
+    Returns 4.
 #0 →   
 ```
-
-The logging can be tweaked by setting service variables:
-
-```
-#0 → $logTime = true                                                                                                                          
-ok 
-#0 → $logPath = "./rsc/test.log" 
-ok
-#0 → zort 3, 5 
-42
-#0 → os cat ./rsc/test.log 
-Log at line 12 @ 2022-12-19 05:02:46.134767 -0800 PST:
-    Function called.
-    
-Log at line 13 @ 2022-12-19 05:02:46.13737 -0800 PST:
-    (x % 2) is 1, so the condition fails.
-    
-Log at line 15 @ 2022-12-19 05:02:46.137498 -0800 PST:
-    The 'else' branch is taken.
-    
-Log at line 16 @ 2022-12-19 05:02:46.137561 -0800 PST:
-    x is 3 and y is 5, so the condition is met. Returning 42.
-    
-#0 →
-```
-
-### Conditional logging
-
-It is desirable to be able to turn logging on and off. A log statement of the form `\\ <condition> : <logging statement>` won't log anything if the condition isn't met. For example:
-
-```
-def
-
-log = true
-simonSaysLog = true
-
-classify(n):
-    n == 0 :
-        "n is zero"                 \\ log : "Zero branch"
-    n > 0 :
-        n < 10 : "n is small"       \\ log or simonSaysLog : "Positive branch"
-        n > 100 : "n is large"
-        else : "n is medium"
-    else:
-        "n is negative"             \\ log : "Negative branch"
