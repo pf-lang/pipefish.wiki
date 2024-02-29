@@ -6,5 +6,5 @@ The `path` library wraps around [Go's standard `path` library](https://pkg.go.de
 * `ext(p string) -> string`
 * `isAbs(p string) -> bool`
 * `join(t tuple) -> string`
-* `ma.pf(pattern, name string) -> bool`
+* `match(pattern, name string) -> bool`
 * `split(p string) -> list`

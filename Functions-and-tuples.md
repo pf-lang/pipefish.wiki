@@ -8,7 +8,7 @@ The purpose of the tuple type is to be completely invisible and something that y
 
 When passed to a function, tuples split up into their component parts.
 
-If this wasn't true, it wouldn't be possible to pass multiple values to a function at all! Consider the following function, one of several example functions defined in `examples/tuples.pf`
+If this wasn't true, it wouldn't be possible to pass multiple values to a function at all! Consider the following function, one of several example functions defined in `examples/tuples.ch`
 
 ```
 swap (x, y) : y, x
@@ -46,7 +46,7 @@ rotate(d Direction, t tuple) :
         rotateLeft t
 ```
 
-But if you put the parameters the other way round (i.e. `rotate(t tuple, d Direction)`) then Pipefish would throw an error when you tried to call it with `rotate 1, 2, 3, LEFT` because all four elements would be absorbed by the tuple.
+But if you put the parameters the other way round (i.e. `rotate(t tuple, d Direction)`) then Charm would throw an error when you tried to call it with `rotate 1, 2, 3, LEFT` because all four elements would be absorbed by the tuple.
 
 To get round this, if we wanted to, we could define for example a function `rotate(t tuple) to (d Direction)`, thus removing the concatenating comma. This is particularly useful if you want a function with more than one tuple parameter.
 
@@ -54,7 +54,7 @@ To get round this, if we wanted to, we could define for example a function `rota
 
 Again, the very definition of a tuple means that if you return more than one value from a function, you are in fact *still* returning one value, namely one tuple! You can't prevent that from happening either.
 
-But when you put that together with the way tuples deconstruct themselves when passed to a function, you find that 99% of the time the net result is that you don't have to think about tuples or know that they exist. For example, if you run `examples/tuples.pf`, you will find that it will interpret an expression like `rotateLeft ((swap 1, 2) , (swap 3, 4))` correctly without you having to remember that tuples are a type. This is why tuples are like that.
+But when you put that together with the way tuples deconstruct themselves when passed to a function, you find that 99% of the time the net result is that you don't have to think about tuples or know that they exist. For example, if you run `examples/tuples.ch`, you will find that it will interpret an expression like `rotateLeft ((swap 1, 2) , (swap 3, 4))` correctly without you having to remember that tuples are a type. This is why tuples are like that.
 
 The one case where you *do* have to remember that tuples are a type is when you've written a function to return multiple values and then you find a circumstance where you want to call the function but then consume just one or two of those values rather than all of them. At this point it's useful to remember that your multiple return values are in fact a tuple, and to start indexing and slicing it.
 

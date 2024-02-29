@@ -42,4 +42,4 @@ This gives us functions with the following signatures (all `duration` parameters
 *  `weekday(t Time) -> Weekday`
 *  `yearDay(t Time) -> int`
 
-You may be wondering how you get the present time. That's in the automatically-imported, null-namespaced `world` library (see the page on [Basic IO](https://github.com/tim-hardcastle/Pipefish/wiki/Basic-IO) for more details). As getting the time is impure, you can only do it in the command section of your script, using `get <variable name> from Clock()`.
+You may be wondering how you get the present time. That's in the automatically-imported, null-namespaced `world` library (see the page on [Basic IO](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO) for more details). As getting the time is impure, you can only do it in the command section of your script, using `get <variable name> from Clock()`.

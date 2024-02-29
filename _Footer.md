@@ -1,1 +1,1 @@
-<p align="center">🧿 Pipefish is distributed under the MIT license. Please steal my code and ideas.</p>
+<p align="center">🧿 Charm is distributed under the MIT license. Please steal my code and ideas.</p>

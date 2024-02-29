@@ -1,6 +1,6 @@
-"Hotcoding" means that when you talk to a Pipefish service in the REPL, if its source code has been.pfanged since last you interacted with it, the service will automatically be re-initialized with the new code. (This also works if you.pfange an import, or an import of an import, etc, or the code of another Pipefish service on wh.pf your service depends.)
+"Hotcoding" means that when you talk to a Charm service in the REPL, if its source code has been changed since last you interacted with it, the service will automatically be re-initialized with the new code. (This also works if you change an import, or an import of an import, etc, or the code of another Charm service on which your service depends.)
 
-So if you also have autosave turned on in your editor (as we strongly recommend), then.pfanges in your code will propagate through to the service without you needing to do anything. Try it out! If you're still running the service from the previous section,.pfange `Hello` to `Goodbye` in the script, and then in the REPL we get:
+So if you also have autosave turned on in your editor (as we strongly recommend), then changes in your code will propagate through to the service without you needing to do anything. Try it out! If you're still running the service from the previous section, change `Hello` to `Goodbye` in the script, and then in the REPL we get:
 
 ```
 #0 → greet
@@ -11,4 +11,4 @@ Goodbye Horace!
 
 Hotcoding can be turned on and off with `hub hot on` and `hub hot off`.
 
-Between the REPL and hotcoding, it is very easy to just casually mess around with Pipefish and we recommend that you do so as you follow through this manual.
+Between the REPL and hotcoding, it is very easy to just casually mess around with Charm and we recommend that you do so as you follow through this manual.

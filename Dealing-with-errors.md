@@ -12,9 +12,9 @@ This gives the course a runtime error took as it passed up the stack. Unlike `wh
 
 #### `hub values`
 
-When a runtime error is the result of a type misma.pf, the initial error report will give the expected and actual types, but won't give the actual value or values passed because this might be a firehose of information. This allows you to see the values should you wish.
+When a runtime error is the result of a type mismatch, the initial error report will give the expected and actual types, but won't give the actual value or values passed because this might be a firehose of information. This allows you to see the values should you wish.
 
-When s.pf values are available, the initial error report will contain a note to that effect, and `hub values` will show the values involved. As with `hub trace`, there is no need to specify an error number because only one runtime error can happen at a time.
+When such values are available, the initial error report will contain a note to that effect, and `hub values` will show the values involved. As with `hub trace`, there is no need to specify an error number because only one runtime error can happen at a time.
 
 #### `hub errors`
 
@@ -22,7 +22,7 @@ Repeats the list of the last set of errors thrown, to save you from having to sc
 
 #### `hub help (topic string)`
 
-Gives helpful information on the topic. (Although at present the help topics are insufficient in number and idiosyncratically.pfosen.)
+Gives helpful information on the topic. (Although at present the help topics are insufficient in number and idiosyncratically chosen.)
 
 #### `hub help`
 

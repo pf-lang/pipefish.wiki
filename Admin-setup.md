@@ -12,4 +12,4 @@ This will ask you for your details (username, password, email, etc) so that it c
 
 Having completed the previous step you could leave it as it is and you'd have an administered server running on your desktop. It could certainly serve multiple users, but only if they take it in turns to log on, because they'd have to share the one keyboard.
 
-`hub listen` supplies the final step by telling the hub wh.pf path and port to get its information from. At this point anyone who wants to talk to it, including you, will have to use a client s.pf as HubTalk. (Or, strictly speaking, you could use `curl` and roll your own JSON, but life is short and you have other things to do.)
+`hub listen` supplies the final step by telling the hub which path and port to get its information from. At this point anyone who wants to talk to it, including you, will have to use a client such as HubTalk. (Or, strictly speaking, you could use `curl` and roll your own JSON, but life is short and you have other things to do.)

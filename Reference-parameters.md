@@ -1,6 +1,6 @@
-You have already met reference parameters as an end-user. When in a command you issue an instruction like `get data from File("filename")`, then `data` is not playing the ordinary role of a parameter in a command, to be evaluated and then passed. Instead, the variable `data` itself is being passed. The signature of the command is `get (x ref) from (file File)`, where the `ref` in the signature tells Pipefish to take the variable itself, and not its value, as its argument.
+You have already met reference parameters as an end-user. When in a command you issue an instruction like `get data from File("filename")`, then `data` is not playing the ordinary role of a parameter in a command, to be evaluated and then passed. Instead, the variable `data` itself is being passed. The signature of the command is `get (x ref) from (file File)`, where the `ref` in the signature tells Charm to take the variable itself, and not its value, as its argument.
 
-Let's have some simple examples as found in the first few lines of `examples/ref.pf`:
+Let's have some simple examples as found in the first few lines of `examples/ref.ch`:
 
 ```
 var
@@ -19,8 +19,8 @@ zero (x ref) :
 If we try it out in the REPL:
 
 ```
-→ hub run "examples/ref.pf" as "REF"                                                
-Starting script 'examples/ref.pf' as service 'REF'.
+→ hub run "examples/ref.ch" as "REF"                                                
+Starting script 'examples/ref.ch' as service 'REF'.
 REF → z
 42
 REF → zero z 
@@ -33,7 +33,7 @@ REF → z
 1 
 ```
 
-People experienced with this sort of idiom might ask how, if we wanted to, we would _prevent_ the `x`s in the example commands from dereferencing themselves. You can't: why would you ever want to? The only case in wh.pf they don't is when the reference parameter is passed to another command wh.pf is expecting a reference, as shown here.
+People experienced with this sort of idiom might ask how, if we wanted to, we would _prevent_ the `x`s in the example commands from dereferencing themselves. You can't: why would you ever want to? The only case in which they don't is when the reference parameter is passed to another command which is expecting a reference, as shown here.
 
 ```
 doThing(x ref) :

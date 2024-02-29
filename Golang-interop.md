@@ -1,8 +1,8 @@
-Pipefish is implemented in Go, and so has features for interoperating with Go that are different from the more generic ways in wh.pf you can interoperate with other languages.
+Charm is implemented in Go, and so has features for interoperating with Go that are different from the more generic ways in which you can interoperate with other languages.
 
-The basic idea is that you can write the signature of a function in Pipefish, and then use the `gocode` keyword to write the body of the function/command in Go. The same keyword allows you to import a Go library. An example is given in `examples/go.pf`; the rest of this page will consist mainly of talking through it a bit at a time.
+The basic idea is that you can write the signature of a function in Charm, and then use the `gocode` keyword to write the body of the function/command in Go. The same keyword allows you to import a Go library. An example is given in `examples/go.ch`; the rest of this page will consist mainly of talking through it a bit at a time.
 
-## A Pipefish function with a Golang body.
+## A Charm function with a Golang body.
 
 Let's ignore the part about imports for now and look at the first function in the `def` section:
 
@@ -14,11 +14,11 @@ fancy (s string) : gocode {
 }
 ```
 
-This has its signature written in Pipefish, but its body written in Go.
+This has its signature written in Charm, but its body written in Go.
 
-S.pf a function needs to have the types of its parameters specified. If `string` was left out of the example above, it wouldn't work. Go is a static language: it needs to know what type it's getting.
+Such a function needs to have the types of its parameters specified. If `string` was left out of the example above, it wouldn't work. Go is a static language: it needs to know what type it's getting.
 
-There is no need to specify return types. What the function returns is a Pipefish value, and Pipefish is a dynamic language.
+There is no need to specify return types. What the function returns is a Charm value, and Charm is a dynamic language.
 
 ## Pure Go functions
 
@@ -43,7 +43,7 @@ gocode "errors"
 gocode "strings"
 ```
 
-Importing `strings` allows us to write the second example function in `examples/go.pf`: 
+Importing `strings` allows us to write the second example function in `examples/go.ch`: 
 
 ```
 contains(haystack, needle string) : gocode {
@@ -53,7 +53,7 @@ contains(haystack, needle string) : gocode {
 
 ## `raw`
 
-Because Pipefish is implemented in Go, you can use the `raw` suffix to pass to the Go routine Pipefish's internal representation of the value in question. The Go code has access to Pipefish's `object` module and so you can write things like this:
+Because Charm is implemented in Go, you can use the `raw` suffix to pass to the Go routine Charm's internal representation of the value in question. The Go code has access to Charm's `object` module and so you can write things like this:
 
 ```
 head (L list raw) : gocode {
@@ -65,4 +65,4 @@ head (L list raw) : gocode {
 }
 ```
 
-**Note** that you should _not_ use this feature until Pipefish's `object` module has a stable API. This is not yet the case.
+**Note** that you should _not_ use this feature until Charm's `object` module has a stable API. This is not yet the case.

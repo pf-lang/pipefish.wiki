@@ -1,14 +1,14 @@
-One of the problems with pure functions is seeing what's going on inside them. Fortunately it's only the tiniest blemish on the purity of our functions if we do just that. Logging/instrumentation markup is provided by the `\\` operator, as demonstrated in `examples/log.pf`:
+One of the problems with pure functions is seeing what's going on inside them. Fortunately it's only the tiniest blemish on the purity of our functions if we do just that. Logging/instrumentation markup is provided by the `\\` operator, as demonstrated in `examples/log.ch`:
 
 ### Manual logging
 
-Let's look at the first function in `examples/log.pf`.
+Let's look at the first function in `examples/log.ch`.
 
 ```
 foo(x) :            \\ 'foo' called.
     x % 2 == 0  :   \\ Checks if x is even. 
         x           \\ Returns |x|.
-    else :          \\ Else bra.pf taken.
+    else :          \\ Else branch taken.
         twice x     \\ Returns ||twice x||.
 given :             \\
     twice(n) :      \\ 'twice' called.
@@ -19,8 +19,8 @@ given :             \\
 Run it in the REPL ...
 
 ```
-LOG → hub run "examples/log.pf"       
-Starting script 'examples/log.pf' as service '#0'.
+LOG → hub run "examples/log.ch"       
+Starting script 'examples/log.ch' as service '#0'.
 #0 → foo 8  
 Log at line 3:
     'foo' called.
@@ -35,7 +35,7 @@ Log at line 3:
 Log at line 4:
     Checks if x is even.
 Log at line 6:
-    Else bra.pf taken.
+    Else branch taken.
 Log at line 7:
     Returns 'twice x' = 18.
 Log at line 9:
@@ -55,7 +55,7 @@ Note that a log statement is executed if the line it is adjoined to is executed.
     <return value> \\ <log statement>
 ```
 
-You can adjoin a logging statement to a line saying only `given :` but this will never happen because there is no sense in wh.pf the `given` keyword is ever executed / evaluated. Logging statements att.pfed to inner functions will execute when they are called as with normal functions. Logging statements att.pfed to local constants will be executed when the assigned value is actually evaluated, wh.pf happens at need.
+You can adjoin a logging statement to a line saying only `given :` but this will never happen because there is no sense in which the `given` keyword is ever executed / evaluated. Logging statements attached to inner functions will execute when they are called as with normal functions. Logging statements attached to local constants will be executed when the assigned value is actually evaluated, which happens at need.
 
 ### Autologging
 
@@ -73,7 +73,7 @@ given :             \\
     two = 2         \\ 
 ```
 
-... then Pipefish will infer what should be logged, as shown in the REPL:
+... then Charm will infer what should be logged, as shown in the REPL:
 
 ```
 #0 → bar 9 
@@ -82,7 +82,7 @@ Log at line 13:
 Log at line 14:
     (x % 2) is 1, so the condition fails.
 Log at line 16:
-    The 'else' bra.pf is taken.
+    The 'else' branch is taken.
 Log at line 17:
     Returning 'twice x' = 18.
 Log at line 19:
@@ -94,7 +94,7 @@ Log at line 20:
 ```
 ## `$logTime` and `$logPath`
 
-The formatting and output destination of the logging can be.pfosen by setting service variables, as shown in the REPL:
+The formatting and output destination of the logging can be chosen by setting service variables, as shown in the REPL:
 
 ```
 #0 → $logTime = true  

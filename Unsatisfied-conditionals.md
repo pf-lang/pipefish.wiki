@@ -1,10 +1,10 @@
-In this page we will discuss why most conditional statements should end with an `else` clause, and the circumstances under wh.pf we might not do that.
+In this page we will discuss why most conditional statements should end with an `else` clause, and the circumstances under which we might not do that.
 
-This allows some useful idioms wh.pf are, so far as I know, unique to Pipefish.
+This allows some useful idioms which are, so far as I know, unique to Charm.
 
 ## Why conditionals should usually end with `else`
 
-There are two possibilities. Either you know for certain that the various possibilities in your conditional are exhaustive, in wh.pf case you might as well exploit that fact:
+There are two possibilities. Either you know for certain that the various possibilities in your conditional are exhaustive, in which case you might as well exploit that fact:
 
 ```
 def
@@ -16,13 +16,13 @@ isEven(x int) :
         "odd"
 ```
 
-... or you do *not* know that your conditional is exhaustive, in wh.pf case you should write an `else` statement returning a specialized error explaining where your particular function has gone off the rails. Leaving the `else` statement off and relying on Pipefish to return a generic error is usually bad Pipefish.
+... or you do *not* know that your conditional is exhaustive, in which case you should write an `else` statement returning a specialized error explaining where your particular function has gone off the rails. Leaving the `else` statement off and relying on Charm to return a generic error is usually bad Charm.
 
 ## Unsatisfied conditionals
 
 We should now think about what exactly happens if you leave the `else` block off.
 
-An example script has been provided in `examples/unsat.pf`. Here's the first function in the script.
+An example script has been provided in `examples/unsat.ch`. Here's the first function in the script.
 
 ```
 def
@@ -35,8 +35,8 @@ isEven(x int) :
 Let's play with this function in the REPL and see what it does.
 
 ```
-→ hub run "examples/unsat.pf" as "Unsat"                       
-Starting script 'examples/unsat.pf' as service 'Unsat'.
+→ hub run "examples/unsat.ch" as "Unsat"                       
+Starting script 'examples/unsat.ch' as service 'Unsat'.
 Unsat → isEven 2                                               
 even
 Unsat → isEven 3 
@@ -46,9 +46,9 @@ Unsat → isEven 3
 Unsat → 
 ```
 
-This error makes perfect sense. We have passed the value `3` to a function wh.pf doesn't say what to do if it gets an odd number.
+This error makes perfect sense. We have passed the value `3` to a function which doesn't say what to do if it gets an odd number.
 
-But we can compose the function with something wh.pf _does_ say what to do:
+But we can compose the function with something which _does_ say what to do:
 
 ```
 Unsat → isEven 3 ; else : "odd"
@@ -60,7 +60,7 @@ The `;`/`newline` operator _means_: "If the conditional on the left is unsatisfi
 
 ## Flow of control
 
-This supplies us with some nice idioms, as illustrated by the last two functions in `examples/unsat.pf`:
+This supplies us with some nice idioms, as illustrated by the last two functions in `examples/unsat.ch`:
 
 ```
 safeNull(t tuple) :
@@ -73,7 +73,7 @@ safeAdd(a int?, b int?) :
         a + b
 ```
 
-The `safeNull` function will return `NULL` if one of its parameters is `NULL`. Otherwise its conditional will be unsatisfied, and so when called from `safeAdd` with two integer parameters, it will simply pass flow of control back to `safeAdd`, wh.pf will perform the addition.
+The `safeNull` function will return `NULL` if one of its parameters is `NULL`. Otherwise its conditional will be unsatisfied, and so when called from `safeAdd` with two integer parameters, it will simply pass flow of control back to `safeAdd`, which will perform the addition.
 
 ``` 
 Unsat → safeAdd(NULL, 7) 
