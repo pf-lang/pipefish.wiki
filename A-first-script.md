@@ -1,4 +1,4 @@
-Let's look at an example script. You can find this in the `examples` folder of Charm as `first.ch`. It has a command `greet`, for greeting people, and a function `factorial`, for finding factorials. If you can read any code in any language, you will find that you can also read this.
+Let's look at an example script. You can find this in the `examples` folder of Pipefish as `first.pf`. It has a command `greet`, for greeting people, and a function `factorial`, for finding factorials. If you can read any code in any language, you will find that you can also read this.
 
 ```
 cmd
@@ -15,15 +15,15 @@ factorial(n) :
     else : error "can't take the factorial of a negative number"
 ```
 
-We can tell Charm to run it in the REPL:
+We can tell Pipefish to run it in the REPL:
 
 ```
-→ hub run "examples/first.ch"
-Starting script 'examples/first.ch' as service '#0'.
+→ hub run "examples/first.pf"
+Starting script 'examples/first.pf' as service '#0'.
 #0 →  
 ```
 
-Because this particular script doesn't have a `main` command, it doesn't actually *do* anything on initialization. Instead it supplies us with a service (automatically named `#0` since we didn't name it ourselves) which knows the definitions of `greet` and `factorial`:
+Because this particular script doesn't have a `main` command, it doesn't actually *do* anything on initialization. Instead it supplies us with a service (automatically named `#0` since we didn't name it ourselves) wh.pf knows the definitions of `greet` and `factorial`:
 
 ```
 #0 → greet

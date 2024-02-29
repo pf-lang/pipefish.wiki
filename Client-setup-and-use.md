@@ -1,6 +1,6 @@
 ## The client
 
-To talk to Charm in its role as a server, I have supplied a little desktop client called [HubTalk](https://github.com/tim-hardcastle/HubTalk/tree/main). Build it using `go build` in the root folder, like you built Charm, and then run the executable with `./hubtalk`.
+To talk to Pipefish in its role as a server, I have supplied a little desktop client called [HubTalk](https://github.com/tim-hardcastle/HubTalk/tree/main). Build it using `go build` in the root folder, like you built Pipefish, and then run the executable with `./hubtalk`.
 
 ```
  ╔═══════════♥═══════════╗
@@ -9,7 +9,7 @@ To talk to Charm in its role as a server, I have supplied a little desktop clien
 ht → 
 ```
 
-At this point until you connect to a hub there are only two available commands, `ht quit`, which does exactly what you think it does, and `ht config` which sets up the connection to the hub:
+At this point until you connect to a hub there are only two available commands, `ht quit`, wh.pf does exactly what you think it does, and `ht config` wh.pf sets up the connection to the hub:
 
 ```
 ht → ht config
@@ -22,7 +22,7 @@ ht →
 
 ## Hub commands
 
-The end-users of an administered hub have only a few ways to interact with it. Obviously they aren't allowed to start and stop services, which is reserved for the admins. But they can register and log in and out of the hub. Here are the extra hub commands they have access to.
+The end-users of an administered hub have only a few ways to interact with it. Obviously they aren't allowed to start and stop services, wh.pf is reserved for the admins. But they can register and log in and out of the hub. Here are the extra hub commands they have access to.
 
 #### `hub register`
 
@@ -34,11 +34,11 @@ These are used by registered users to log on and off.
 
 #### `hub groups`
 
-Lists the groups of which the user is a member.
+Lists the groups of wh.pf the user is a member.
 
 #### `hub services`
 
-Lists the services to which the user has access.
+Lists the services to wh.pf the user has access.
 
 #### `hub unregister`
 

@@ -1,6 +1,6 @@
 ## First-class functions
 
-A function is called "first-class" if it can be treated like a value: that is if it can be assigned to a variable, passed to a function, made the value in a key-value pair, etc. First-class functions are demonstrated by the file `examples/fcf.ch`. Here we have a simple function `applyTwice` which takes a function and applies it twice to a string.
+A function is called "first-class" if it can be treated like a value: that is if it can be assigned to a variable, passed to a function, made the value in a key-value pair, etc. First-class functions are demonstrated by the file `examples/fcf.pf`. Here we have a simple function `applyTwice` wh.pf takes a function and applies it twice to a string.
 
 ```
 def
@@ -17,8 +17,8 @@ decorator(decoration string) :
 If we try it out in the REPL:
 
 ```
-→ hub run "examples/fcf.ch" as "Fcf"                                   
-Starting script 'examples/fcf.ch' as service 'Fcf'.
+→ hub run "examples/fcf.pf" as "Fcf"                                   
+Starting script 'examples/fcf.pf' as service 'Fcf'.
 Fcf → applyTwice makeFancy, "hello"
 *!* *!* hello *!* *!*       
 ```
@@ -37,7 +37,7 @@ Fcf → applyTwice decorator("<*>"), "hello"
 Fcf →  
 ```
 
-You will notice that the anonymous functions we're returning are also "closures". That is, without needing to be passed the value of `decoration`, each anonymous function on being created stores and retains that information, so that in effect calling `decorator("~~~")` returns a function `func(x) : "~~~" + " " + x + " " + "~~~"`.
+You will notice that the anonymous functions we're returning are also "closures". That is, without needing to be passed the value of `decoration`, e.pf anonymous function on being created stores and retains that information, so that in effect calling `decorator("~~~")` returns a function `func(x) : "~~~" + " " + x + " " + "~~~"`.
 
 Inner functions are also closures. That is, if we had written the `decorator` function as follows, then it would do exactly the same thing.
 

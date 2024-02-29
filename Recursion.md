@@ -1,6 +1,6 @@
-The iterators in Charm should keep you from having to use recursion unless it is really necessary.
+The iterators in Pipefish should keep you from having to use recursion unless it is really necessary.
 
-But when you do want to, you can. The file `examples/recursion.ch` contains a recursive factorial function and a recursive Fibonacci function:
+But when you do want to, you can. The file `examples/recursion.pf` contains a recursive factorial function and a recursive Fibonacci function:
 
 ```
 def

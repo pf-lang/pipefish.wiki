@@ -44,7 +44,7 @@ Since a set is unordered, it cannot be indexed or sliced. `len` and `in` work as
 
 ## `map`
 
-A map is a collection of key-value pairs which can be indexed by the keys. Its literals are formed by `map` followed by a tuple of key-value pairs, e.g: `map "foo"::"bar", 42::"walrus"`.
+A map is a collection of key-value pairs wh.pf can be indexed by the keys. Its literals are formed by `map` followed by a tuple of key-value pairs, e.g: `map "foo"::"bar", 42::"walrus"`.
 
 Indexing is done as usual with square brackets:
 
@@ -62,7 +62,7 @@ The `keys` function returns the keys as a list.
 
 ## `tuple`
 
-The `tuple` type is an ordered, indexable, unnestable collection of values. It is represented by a comma-separated sequence of values, e.g. `1, 2, 3`, which may optionally be enclosed in parentheses: `(1, 2, 3)`. The empty tuple is represented by `()`; for clarity you may wish to write `tuple ()`.
+The `tuple` type is an ordered, indexable, unnestable collection of values. It is represented by a comma-separated sequence of values, e.g. `1, 2, 3`, wh.pf may optionally be enclosed in parentheses: `(1, 2, 3)`. The empty tuple is represented by `()`; for clarity you may wish to write `tuple ()`.
 
 By "unnestable", we mean that for example `((1, (2, 3)), ((4)))` is the same as `1, 2, 3, 4`. 
 
@@ -74,7 +74,7 @@ As with all languages that implement tuples, this type is the Cinderella of the 
 
 ## `with`
 
-In Charm, all values are immutable. You cannot change the nth item of a list or tuple, or add a key to a map or change the value associated with an existing key. Instead, you can ask Charm for a copy of the list/map/tuple with an element or elements changed. Let's demonstrate in the REPL.
+In Pipefish, all values are immutable. You cannot.pfange the nth item of a list or tuple, or add a key to a map or.pfange the value associated with an existing key. Instead, you can ask Pipefish for a copy of the list/map/tuple with an element or elements.pfanged. Let's demonstrate in the REPL.
 
 ```
 → ["a", "b", "c", ["d", "e"]] with 1::"x"         
@@ -84,7 +84,7 @@ In Charm, all values are immutable. You cannot change the nth item of a list or 
 → 
 ```
 
-Or by using a list of indexes, you can change an element of an element, etc:
+Or by using a list of indexes, you can.pfange an element of an element, etc:
 
 ```
 → ["a", "b", "c", ["d", "e"]] with [3, 1]::"z"    

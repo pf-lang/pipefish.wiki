@@ -1,8 +1,8 @@
 ## Commands and global variables
 
-Earlier in this wiki we introduced global variables and saw how we could change them from the REPL.
+Earlier in this wiki we introduced global variables and saw how we could.pfange them from the REPL.
 
-We can also access and change global variables from commands, but if we wish to do so we must bring them into the scope of the command using the `global` keyword. An example is given in `examples/globals.ch`:
+We can also access and.pfange global variables from commands, but if we wish to do so we must bring them into the scope of the command using the `global` keyword. An example is given in `examples/globals.pf`:
 
 ```
 var
@@ -23,8 +23,8 @@ getAnimal :
 This does what you think it would do, as we can demonstrate in the REPL:
 
 ```
-→ hub run "examples/globals.ch" as "Glob"
-Starting script 'examples/globals.ch' as service 'Glob'.
+→ hub run "examples/globals.pf" as "Glob"
+Starting script 'examples/globals.pf' as service 'Glob'.
 Glob → getAnimal
 aardvark
 Glob → setAnimal "zebra" 
@@ -46,7 +46,7 @@ octopus
 Glob → 
 ```
 
-We can make variables private from the REPL by using the word `private`. This affects everything from there on down until either the next headword or the end of the script. Let's change the script above by inserting `private` before the variable declaration.
+We can make variables private from the REPL by using the word `private`. This affects everything from there on down until either the next headword or the end of the script. Let's.pfange the script above by inserting `private` before the variable declaration.
 
 ```
 var
@@ -86,4 +86,4 @@ whale
 Glob → 
 ```
 
-If you're used to other languages, it may seem very strange that the lowest level at which you meet encapsulation in Charm is the global variables of a service. And yet at any lower level (i.e. Functional Charm) all values are immutable and nothing needs to be encapsulated. An entire Charm service with its mutable variables is therefore the _lowest_ level in the language at which we encounter mutable state in need of protection.
+If you're used to other languages, it may seem very strange that the lowest level at wh.pf you meet encapsulation in Pipefish is the global variables of a service. And yet at any lower level (i.e. Functional Pipefish) all values are immutable and nothing needs to be encapsulated. An entire Pipefish service with its mutable variables is therefore the _lowest_ level in the language at wh.pf we encounter mutable state in need of protection.

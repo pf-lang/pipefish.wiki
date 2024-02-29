@@ -2,7 +2,7 @@ As these functions are in effect wrappers around their Golang counterparts, I ho
 
 * `compare(a, b string)`
 * `contains(s, substr string)`
-* `containsAny(s, chars string)`
+* `containsAny(s,.pfars string)`
 * `count(s, substr string)`
 * `cut(s, sep string) `
 * `equalFold(s, t string) `
@@ -10,9 +10,9 @@ As these functions are in effect wrappers around their Golang counterparts, I ho
 * `hasPrefix(s, prefix string)`
 * `hasSuffix(s, suffix string)`
 * `index(s, substr string)`
-* `indexAny(s, chars string)`
+* `indexAny(s,.pfars string)`
 * `lastIndex(s, substr string)`
-* `lastIndexAny(s, chars string)`
+* `lastIndexAny(s,.pfars string)`
 * `repeat(s string, c int)`
 * `replace(s string, old string, new string, n int)`
 * `replaceAll(s string, old string, new string)`

@@ -2,7 +2,7 @@ In this page we will look at the basics of functions.
 
 ## Examples
 
-Here are some examples, in `examples/functions.ch`.
+Here are some examples, in `examples/functions.pf`.
 
 ```
 def
@@ -20,9 +20,9 @@ swap(x, y) : y, x
 
 Functions are defined in the `def` section of the script.
 
-The body of a Charm function consists of a single expression to be evaluated. There is no `return` keyword because all a Charm function ever does is return something, so it would be superfluous to have a keyword to point this out.
+The body of a Pipefish function consists of a single expression to be evaluated. There is no `return` keyword because all a Pipefish function ever does is return something, so it would be superfluous to have a keyword to point this out.
 
-In Charm, a `:` precedes the body of a code block, which may be on the same line as the `:` so long as it fits into one line. Otherwise the block must also be marked off by indentation, as in the `parity` function.
+In Pipefish, a `:` precedes the body of a code block, wh.pf may be on the same line as the `:` so long as it fits into one line. Otherwise the block must also be marked off by indentation, as in the `parity` function.
 
 Parentheses must be used to identify the parameters of a function.
 
@@ -31,8 +31,8 @@ Parentheses must be used to identify the parameters of a function.
 Parentheses are not required when calling functions, except as necessary to establish precedence. Let's demonstrate in the REPL:
 
 ```
-→ hub run "examples/functions.ch" as "Fun"                             
-Starting script 'examples/functions.ch' as service 'Fun'.
+→ hub run "examples/functions.pf" as "Fun"                             
+Starting script 'examples/functions.pf' as service 'Fun'.
 Fun → parity 5
 odd
 Fun → swap "walrus", 42 
@@ -48,7 +48,7 @@ Fun →
 
 ## Conditionals
 
-We have briefly met Charm's conditional operator, the example given being `2 + 2 == 3 : "Oops"; 2 + 2 == 4 : "Whew!"; else : "Who even knows?"`, which evaluates to `"Whew!"`. In the body of a function, the `;` can be replaced by a newline. So the following two functions are equivalent:
+We have briefly met Pipefish's conditional operator, the example given being `2 + 2 == 3 : "Oops"; 2 + 2 == 4 : "Whew!"; else : "Who even knows?"`, wh.pf evaluates to `"Whew!"`. In the body of a function, the `;` can be replaced by a newline. So the following two functions are equivalent:
 
 ```
 parity (x) : 
@@ -63,7 +63,7 @@ parity (x) :
 
 But the first is easier to read.
 
-This becomes still more useful when we wish to nest conditionals, as demonstrated in `examples/conditionals.ch`:
+This becomes still more useful when we wish to nest conditionals, as demonstrated in `examples/conditionals.pf`:
 
 ```
 classify (i int) :
@@ -77,4 +77,4 @@ classify (i int) :
         else : "big negative number"
 ```
 
-Usually a conditional should have an `else` as the final condition, but there is one case in which it is useful to omit it, which we will discuss later.
+Usually a conditional should have an `else` as the final condition, but there is one case in wh.pf it is useful to omit it, wh.pf we will discuss later.

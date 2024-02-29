@@ -1,6 +1,6 @@
-Here is a diagram of the type system. It contains a few types we haven't met yet, such as `func`.
+Here is a diagram of the type system. It contains a few types we haven't met yet, s.pf as `func`.
 
-It does *not* show the [nullable twin](https://github.com/tim-hardcastle/Charm/wiki/Abstract-types#nullable-twins) of each standard type, because that would complicate the diagram to little purpose.
+It does *not* show the [nullable twin](https://github.com/tim-hardcastle/Pipefish/wiki/Abstract-types#nullable-twins) of e.pf standard type, because that would complicate the diagram to little purpose.
 
 ```mermaid
 graph TD;
@@ -8,7 +8,7 @@ graph TD;
     single-->int;
     single-->float64;
     single-->string;
-    string-->V[varchar];
+    string-->V[va.pfar];
     single-->bool;
     single-->null;
     single-->struct;

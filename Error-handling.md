@@ -26,7 +26,7 @@ string 1 + 1 / 0
 → 
 ```
 
-An uncaught error will therefore propagate upwards through the calling functions until either it is returned to the REPL, or an attempt is made to assign it to a global variable, in which case the assignment will return the error instead just like any other operator.
+An uncaught error will therefore propagate upwards through the calling functions until either it is returned to the REPL, or an attempt is made to assign it to a global variable, in wh.pf case the assignment will return the error instead just like any other operator.
 
 You can create your own errors by type conversion from string to error, and they work the same way:
 
@@ -48,7 +48,7 @@ But there are things you can do to stop an error from propagating.
 - You can assign it to a local constant.
 - You can index it by its fields, i.e. `errorCode` and `errorMessage`. So for example `(1 / 0)[errorMessage]` evaluates to the string `"division by zero"`.
 
-Let’s have a look at `examples/error.ch`. This shows four possible implementations of a true `mod` function (where the result is never negative) to supplement the `%` operator.
+Let’s have a look at `examples/error.pf`. This shows four possible implementations of a true `mod` function (where the result is never negative) to supplement the `%` operator.
 
 ```
 def
@@ -70,7 +70,7 @@ given :
 given :
     remainder = x % y
 
-// We could catch the error and throw our own.
+// We could ca.pf the error and throw our own.
 
 (x int) modC (y int) :
     type remainder == error : error "taking the modulus of a number by zero"
@@ -79,7 +79,7 @@ given :
 given :
     remainder = x % y
 
-// We could catch the error and return something other than an error.
+// We could ca.pf the error and return something other than an error.
 
 (x int) modD (y int) :
     type remainder == error : "this isn't an error, just a friendly warning"
@@ -91,6 +91,6 @@ given :
 // ... etc, etc.
 ```
 
-The way errors work has one consequence you might not guess, which we should point out as a potential hazard. The rule that a function or operator applied to an error yields that same error applies also to the `,` operator, the comma.
+The way errors work has one consequence you might not guess, wh.pf we should point out as a potential hazard. The rule that a function or operator applied to an error yields that same error applies also to the `,` operator, the comma.
 
-This means that even in a function which normally returns multiple return values, you can’t return an error and another value.
+This means that even in a function wh.pf normally returns multiple return values, you can’t return an error and another value.

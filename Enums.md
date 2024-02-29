@@ -1,6 +1,6 @@
-Charm lets you create your own enumerated types.
+Pipefish lets you create your own enumerated types.
 
-The script `examples/enums.ch` supplies an example of usage:
+The script `examples/enums.pf` supplies an example of usage:
 
 ```
 def
@@ -22,8 +22,8 @@ The `len` function can be applied to enum types, e.g. `len Suit` is `4`; and sim
 Let's put it through its paces in the REPL:
 
 ```
-→ hub run "examples/enums.ch" as "Enums"
-Starting script 'examples/enums.ch' as service 'Enums'.
+→ hub run "examples/enums.pf" as "Enums"
+Starting script 'examples/enums.pf' as service 'Enums'.
 Enums → Card ACE, CLUBS
 Card with (value :: ACE, suit :: CLUBS)
 Enums → isBlack CLUBS 

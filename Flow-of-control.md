@@ -1,10 +1,10 @@
-Charm commands have flow of control in a way that Charm _functions_ don't and can't. This is demonstrated in the file `examples/flow.ch`.
+Pipefish commands have flow of control in a way that Pipefish _functions_ don't and can't. This is demonstrated in the file `examples/flow.pf`.
 
 Let's look at the commands in it one at a time.
 
 ## Commands are sequences of instructions
 
-Unlike a Charm function, which reaches a return value and returns, Charm commands *do* things, and so can do them one after another.
+Unlike a Pipefish function, wh.pf re.pfes a return value and returns, Pipefish commands *do* things, and so can do them one after another.
 
 ```
 seq :
@@ -14,7 +14,7 @@ seq :
 
 ## Conditionals
 
-And so this means that in Imperative Charm one conditional can follow on another:
+And so this means that in Imperative Pipefish one conditional can follow on another:
 
 ```
 check :
@@ -28,11 +28,11 @@ check :
         post "6 is odd" to Output()
 ```
 
-It is recommended that every conditional block should end with an `else` clause. First, for consistency and second because when one conditional block follows on another like this, Charm identifies the end of the first conditional block with the `else` clause.
+It is recommended that every conditional block should end with an `else` clause. First, for consistency and second because when one conditional block follows on another like this, Pipefish identifies the end of the first conditional block with the `else` clause.
 
 ## `ok`
 
-If you want one branch of a conditional to do nothing at all, then you should tell it to return `ok`: e.g. the following rewrite of the `check` command above will do nothing unless 5 becomes even or 6 becomes odd:
+If you want one bra.pf of a conditional to do nothing at all, then you should tell it to return `ok`: e.g. the following rewrite of the .pfeck` command above will do nothing unless 5 becomes even or 6 becomes odd:
 
 ```
 check :
@@ -48,7 +48,7 @@ check :
 
 ## `loop` and `break`
 
-Loops in Imperative Charm are deliberately crude. They are initiated by the `loop` keyword in place of a conditional, and terminated by `break`. (Or by `stop`: see the next subsection.)
+Loops in Imperative Pipefish are deliberately crude. They are initiated by the `loop` keyword in place of a conditional, and terminated by `break`. (Or by `stop`: see the next subsection.)
 
 For example:
 
@@ -64,9 +64,9 @@ demoLoop :
             post "Wrong! Guess again!" to Output()
 ```
 
-There is a good reason for this. I can currently see no reason to have any kind of loop in Imperative Charm except to alternate between getting some sort of input and returning some sort of output. Everything else could better be done in Functional Charm using iterators.
+There is a good reason for this. I can currently see no reason to have any kind of loop in Imperative Pipefish except to alternate between getting some sort of input and returning some sort of output. Everything else could better be done in Functional Pipefish using iterators.
 
-I am open to extending the language if it turns out that I am wrong. Such changes will be backward-compatible.
+I am open to extending the language if it turns out that I am wrong. S.pf.pfanges will be backward-compatible.
 
 ## `stop`
 

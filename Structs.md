@@ -2,7 +2,7 @@ In this page we will discuss the `struct` type, its constructors, and its operat
 
 ## Defining structs
 
-As an example, consider the file `examples/struct.ch".
+As an example, consider the file `examples/struct.pf".
 
 ```
 def
@@ -30,8 +30,8 @@ User-defined types should be named in `PascalCase`.
 Let's demonstrate in the REPL that it does what you think it would do.
 
 ```
-→ hub run "examples/struct.ch" as "Struct" 
-Starting script 'examples/struct.ch' as service 'Struct'.
+→ hub run "examples/struct.pf" as "Struct" 
+Starting script 'examples/struct.pf' as service 'Struct'.
 Struct → doug
 Person with (name::Douglas, age::42)
 Struct → me                             
@@ -41,7 +41,7 @@ Struct →
 
 ## Indexing structs
 
-Structs are indexed using square brackets, just like everything else in Charm. The fields of structs are first-class objects. Let's demonstrate in the REPL:
+Structs are indexed using square brackets, just like everything else in Pipefish. The fields of structs are first-class objects. Let's demonstrate in the REPL:
 
 ```
 Struct → doug[age]                                                                           
