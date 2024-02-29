@@ -4,13 +4,13 @@ This page lists all the hub commands you need to make and run tests.
 
 This creates a test to let you record your interactions with the REPL: what you type and the service’s responses will be recorded. (There will be a `#snap →` prompt to remind you that this is what you’re doing.) 
 
-While the test is underway, Charm will turn serialization on, so that you can tell the difference between "true" and true; and between four spaces and a tab, etc.
+While the test is underway, Pipefish will turn serialization on, so that you can tell the difference between "true" and true; and between four spaces and a tab, etc.
 
 #### `hub snap (scriptFilename string)`
 
 This supplies you with an unused default name for the test, if you don't supply one.
 
-To finish recording, you tell Charm what to do with the snap, using one of the four following commands:
+To finish recording, you tell Pipefish what to do with the snap, using one of the four following commands:
 
 #### `hub snap good`
 

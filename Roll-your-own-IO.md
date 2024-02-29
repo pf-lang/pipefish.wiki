@@ -1,6 +1,6 @@
 Given the existence of Golang interop and of reference variables, it is possible to write your own `get` and `post` statements to interact with whatever any Golang library can interact with.
 
-In fact, most of Charm's IO is presently implemented that way, in a library called `rsc/charm/world.go` which is automatically imported with every Charm script. So for example to find out if a file exists, we import the Go `os` library ...
+In fact, most of Pipefish's IO is presently implemented that way, in a library called `rsc/charm/world.go` which is automatically imported with every Pipefish script. So for example to find out if a file exists, we import the Go `os` library ...
 
 ```
 import
@@ -8,7 +8,7 @@ import
 gocode "os"
 ```
 
-... and we write a tiny Charm function ...
+... and we write a tiny Pipefish function ...
 
 ```
 get (x ref) from (fileAccess FileExists) :

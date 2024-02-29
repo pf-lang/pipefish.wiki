@@ -1,10 +1,10 @@
-All Charm scripts automatically import a library called `world.ch`. This contains some commands and types that let you perform basic IO.
+All Pipefish scripts automatically import a library called `world.pf`. This contains some commands and types that let you perform basic IO.
 
-It does this in ways that are entirely extensible and customizable: you can use Charm to talk to whatever applications or devices your OS can talk to. We will discuss how to write libraries for such purposes in [the section on Advanced Charm](https://github.com/tim-hardcastle/Charm/wiki/Advanced-Charm). For now, let's look at the contents of the built-in `world` library.
+It does this in ways that are entirely extensible and customizable: you can use Pipefish to talk to whatever applications or devices your OS can talk to. We will discuss how to write libraries for such purposes in [the section on Advanced Pipefish](https://github.com/tim-hardcastle/Pipefish/wiki/Advanced-Pipefish). For now, let's look at the contents of the built-in `world` library.
 
 ## `get`
 
-`get` commands perform input. They typically take the form `get <variable name> from <source>`. Apart from the commands for handling [SQL](https://github.com/tim-hardcastle/Charm/wiki/SQL-interop) and [microservices](https://github.com/tim-hardcastle/Charm/wiki/Microservices), the following commands are available:
+`get` commands perform input. They typically take the form `get <variable name> from <source>`. Apart from the commands for handling [SQL](https://github.com/tim-hardcastle/Pipefish/wiki/SQL-interop) and [microservices](https://github.com/tim-hardcastle/Pipefish/wiki/Microservices), the following commands are available:
 
 * `get x from File(<string>)` sets `x` equal to the contents of the given file.
 * `get x from File(<string>, <type>)` sets `x` equal to the contents of the given file as a string if the type is `string`, and broken into a list of strings at the newlines of the file if the type is `list`.
@@ -22,11 +22,11 @@ These commands are used to perform output. Their meanings are based on HTTP:
 * `post` represents output which has a distinct effect each time you do it, such as writing text to the terminal.
 * `delete` is always implemented so that if the thing to be deleted already doesn't exist, this is counted as a success rather than an error.
 
-Apart from the commands for handling [SQL](https://github.com/tim-hardcastle/Charm/wiki/SQL-interop) and [microservices](https://github.com/tim-hardcastle/Charm/wiki/Microservices), the following commands are available:
+Apart from the commands for handling [SQL](https://github.com/tim-hardcastle/Pipefish/wiki/SQL-interop) and [microservices](https://github.com/tim-hardcastle/Pipefish/wiki/Microservices), the following commands are available:
 
 * `post (<tuple>) to Output()` posts the values given to the current output.
 * `post (<tuple>)` posts to `Output()` by default.
-* `post (<tuple>) to Terminal()` posts the values given to the terminal. For now you may see little difference between that and `post (<tuple>)`, but the difference will become apparent [later](https://github.com/tim-hardcastle/Charm/wiki/Microservices#output-versus-terminal).
+* `post (<tuple>) to Terminal()` posts the values given to the terminal. For now you may see little difference between that and `post (<tuple>)`, but the difference will become apparent [later](https://github.com/tim-hardcastle/Pipefish/wiki/Microservices#output-versus-terminal).
 * `put (<int>) into RandomSeed()` seeds the random number generator.
 * `put (<string>) into File(<filename>)` puts the given string into the file, creating it if it doesn't exist.
 * `delete File (<filename>)` deletes the given file.

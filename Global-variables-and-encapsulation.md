@@ -2,7 +2,7 @@
 
 Earlier in this wiki we introduced global variables and saw how we could change them from the REPL.
 
-We can also access and change global variables from commands, but if we wish to do so we must bring them into the scope of the command using the `global` keyword. An example is given in `examples/globals.ch`:
+We can also access and change global variables from commands, but if we wish to do so we must bring them into the scope of the command using the `global` keyword. An example is given in `examples/globals.pf`:
 
 ```
 var
@@ -23,8 +23,8 @@ getAnimal :
 This does what you think it would do, as we can demonstrate in the REPL:
 
 ```
-→ hub run "examples/globals.ch" as "Glob"
-Starting script 'examples/globals.ch' as service 'Glob'.
+→ hub run "examples/globals.pf" as "Glob"
+Starting script 'examples/globals.pf' as service 'Glob'.
 Glob → getAnimal
 aardvark
 Glob → setAnimal "zebra" 
@@ -86,4 +86,4 @@ whale
 Glob → 
 ```
 
-If you're used to other languages, it may seem very strange that the lowest level at which you meet encapsulation in Charm is the global variables of a service. And yet at any lower level (i.e. Functional Charm) all values are immutable and nothing needs to be encapsulated. An entire Charm service with its mutable variables is therefore the _lowest_ level in the language at which we encounter mutable state in need of protection.
+If you're used to other languages, it may seem very strange that the lowest level at which you meet encapsulation in Pipefish is the global variables of a service. And yet at any lower level (i.e. Functional Pipefish) all values are immutable and nothing needs to be encapsulated. An entire Pipefish service with its mutable variables is therefore the _lowest_ level in the language at which we encounter mutable state in need of protection.

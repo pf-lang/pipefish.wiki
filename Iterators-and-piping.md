@@ -1,4 +1,4 @@
-It isn't possible to have an actual loop in a function. If you did, some value would have to change each time you went round the loop (or it would be an infinite loop) and so the function would no longer be referentially transparent. This may seem like a tough restriction on what you can do with functions, but it is only a technical restriction: Charm provides iterators that do everything you've come to expect from loops.
+It isn't possible to have an actual loop in a function. If you did, some value would have to change each time you went round the loop (or it would be an infinite loop) and so the function would no longer be referentially transparent. This may seem like a tough restriction on what you can do with functions, but it is only a technical restriction: Pipefish provides iterators that do everything you've come to expect from loops.
 
 ## The `while` iterator
 

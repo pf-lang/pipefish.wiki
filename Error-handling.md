@@ -48,7 +48,7 @@ But there are things you can do to stop an error from propagating.
 - You can assign it to a local constant.
 - You can index it by its fields, i.e. `errorCode` and `errorMessage`. So for example `(1 / 0)[errorMessage]` evaluates to the string `"division by zero"`.
 
-Let’s have a look at `examples/error.ch`. This shows four possible implementations of a true `mod` function (where the result is never negative) to supplement the `%` operator.
+Let’s have a look at `examples/error.pf`. This shows four possible implementations of a true `mod` function (where the result is never negative) to supplement the `%` operator.
 
 ```
 def

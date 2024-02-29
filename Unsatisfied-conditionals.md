@@ -1,6 +1,6 @@
 In this page we will discuss why most conditional statements should end with an `else` clause, and the circumstances under which we might not do that.
 
-This allows some useful idioms which are, so far as I know, unique to Charm.
+This allows some useful idioms which are, so far as I know, unique to Pipefish.
 
 ## Why conditionals should usually end with `else`
 
@@ -16,13 +16,13 @@ isEven(x int) :
         "odd"
 ```
 
-... or you do *not* know that your conditional is exhaustive, in which case you should write an `else` statement returning a specialized error explaining where your particular function has gone off the rails. Leaving the `else` statement off and relying on Charm to return a generic error is usually bad Charm.
+... or you do *not* know that your conditional is exhaustive, in which case you should write an `else` statement returning a specialized error explaining where your particular function has gone off the rails. Leaving the `else` statement off and relying on Pipefish to return a generic error is usually bad Pipefish.
 
 ## Unsatisfied conditionals
 
 We should now think about what exactly happens if you leave the `else` block off.
 
-An example script has been provided in `examples/unsat.ch`. Here's the first function in the script.
+An example script has been provided in `examples/unsat.pf`. Here's the first function in the script.
 
 ```
 def
@@ -35,8 +35,8 @@ isEven(x int) :
 Let's play with this function in the REPL and see what it does.
 
 ```
-→ hub run "examples/unsat.ch" as "Unsat"                       
-Starting script 'examples/unsat.ch' as service 'Unsat'.
+→ hub run "examples/unsat.pf" as "Unsat"                       
+Starting script 'examples/unsat.pf' as service 'Unsat'.
 Unsat → isEven 2                                               
 even
 Unsat → isEven 3 
@@ -60,7 +60,7 @@ The `;`/`newline` operator _means_: "If the conditional on the left is unsatisfi
 
 ## Flow of control
 
-This supplies us with some nice idioms, as illustrated by the last two functions in `examples/unsat.ch`:
+This supplies us with some nice idioms, as illustrated by the last two functions in `examples/unsat.pf`:
 
 ```
 safeNull(t tuple) :

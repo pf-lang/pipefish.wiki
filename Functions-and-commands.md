@@ -23,4 +23,4 @@ A function *computes things*. It returns a result dependent on the arguments it 
 
 Commands can call functions: functions can't call commands.
 
-This distinctions are fundamental to Charm.
+This distinctions are fundamental to Pipefish.

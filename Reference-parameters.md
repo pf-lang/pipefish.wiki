@@ -1,6 +1,6 @@
-You have already met reference parameters as an end-user. When in a command you issue an instruction like `get data from File("filename")`, then `data` is not playing the ordinary role of a parameter in a command, to be evaluated and then passed. Instead, the variable `data` itself is being passed. The signature of the command is `get (x ref) from (file File)`, where the `ref` in the signature tells Charm to take the variable itself, and not its value, as its argument.
+You have already met reference parameters as an end-user. When in a command you issue an instruction like `get data from File("filename")`, then `data` is not playing the ordinary role of a parameter in a command, to be evaluated and then passed. Instead, the variable `data` itself is being passed. The signature of the command is `get (x ref) from (file File)`, where the `ref` in the signature tells Pipefish to take the variable itself, and not its value, as its argument.
 
-Let's have some simple examples as found in the first few lines of `examples/ref.ch`:
+Let's have some simple examples as found in the first few lines of `examples/ref.pf`:
 
 ```
 var
@@ -19,8 +19,8 @@ zero (x ref) :
 If we try it out in the REPL:
 
 ```
-→ hub run "examples/ref.ch" as "REF"                                                
-Starting script 'examples/ref.ch' as service 'REF'.
+→ hub run "examples/ref.pf" as "REF"                                                
+Starting script 'examples/ref.pf' as service 'REF'.
 REF → z
 42
 REF → zero z 

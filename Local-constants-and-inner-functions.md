@@ -1,12 +1,12 @@
-Charm functions have no local variables, because if they did they wouldn't be referentially transparent. This isn't a problem, we don't need them!
+Pipefish functions have no local variables, because if they did they wouldn't be referentially transparent. This isn't a problem, we don't need them!
 
 We do, however, need local constants and local functions (usually called "inner functions").
 
-These are defined in a block at the bottom of the function. This is, at least superficially, one of Charm's most distinctive features. The idea behind it is that if you give your local constants and inner functions sufficiently verbose and descriptive names, then people will largely be able to read your code without looking at the definitions, which can serve as footnotes to your code from a human perspective as well as from the point of view of the interpreter.
+These are defined in a block at the bottom of the function. This is, at least superficially, one of Pipefish's most distinctive features. The idea behind it is that if you give your local constants and inner functions sufficiently verbose and descriptive names, then people will largely be able to read your code without looking at the definitions, which can serve as footnotes to your code from a human perspective as well as from the point of view of the interpreter.
 
 ## Local constants
 
-An example is found in `examples/given.ch` : 
+An example is found in `examples/given.pf` : 
 
 ```
 def

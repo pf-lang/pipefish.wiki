@@ -1,6 +1,6 @@
 ## The client
 
-To talk to Charm in its role as a server, I have supplied a little desktop client called [HubTalk](https://github.com/tim-hardcastle/HubTalk/tree/main). Build it using `go build` in the root folder, like you built Charm, and then run the executable with `./hubtalk`.
+To talk to Pipefish in its role as a server, I have supplied a little desktop client called [HubTalk](https://github.com/tim-hardcastle/HubTalk/tree/main). Build it using `go build` in the root folder, like you built Pipefish, and then run the executable with `./hubtalk`.
 
 ```
  ╔═══════════♥═══════════╗

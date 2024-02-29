@@ -1,4 +1,4 @@
-Charm commands don't return values. But everything can return an error! The way Imperative Charm works with this is demonstrated in `examples/try.ch`.
+Pipefish commands don't return values. But everything can return an error! The way Imperative Pipefish works with this is demonstrated in `examples/try.pf`.
 
 ## `try`
 

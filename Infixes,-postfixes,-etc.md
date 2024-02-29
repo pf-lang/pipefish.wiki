@@ -1,4 +1,4 @@
-Besides the ordinary "vanilla" functions we met on the previous page, Charm functions can have pretty much whatever syntax you like. Examples are given in `examples/fancy.ch`:
+Besides the ordinary "vanilla" functions we met on the previous page, Pipefish functions can have pretty much whatever syntax you like. Examples are given in `examples/fancy.pf`:
 
 ```
 def
@@ -23,8 +23,8 @@ divide (x) by (y) :
 If we demonstrate this in the REPL, it does what you'd think it would do:
 
 ```
-→ hub run "examples/fancy.ch" as "Fancy"
-Starting script 'examples/fancy.ch' as service 'Fancy'.
+→ hub run "examples/fancy.pf" as "Fancy"
+Starting script 'examples/fancy.pf' as service 'Fancy'.
 Fancy → 4 squared
 16
 Fancy → 6 times 7

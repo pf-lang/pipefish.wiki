@@ -32,7 +32,7 @@ conditionallyInvert(x float64, c bool) -> float64 :
 
 ## Overloading
 
-We can overload functions on the types of their calling parameters. An example is given in `examples/overloading.ch`:
+We can overload functions on the types of their calling parameters. An example is given in `examples/overloading.pf`:
 
 ```
 def
@@ -52,11 +52,11 @@ twice(t tuple) :
 	t, t
 ```
 
-Functions with more specific type signatures (lower down in the [type system diagram](https://github.com/tim-hardcastle/Charm/wiki/Type-system-diagram)) take precedence over less specific signatures. So if we pass a `bool`, we expect this to be handled by the third of the functions above, not the fourth or the fifth. We can demonstrate this, as usual, in the REPL:
+Functions with more specific type signatures (lower down in the [type system diagram](https://github.com/tim-hardcastle/Pipefish/wiki/Type-system-diagram)) take precedence over less specific signatures. So if we pass a `bool`, we expect this to be handled by the third of the functions above, not the fourth or the fifth. We can demonstrate this, as usual, in the REPL:
 
 ```
-→ hub run "examples/overloading.ch" as "OverL"
-Starting script 'examples/overloading.ch' as service 'OverL'.
+→ hub run "examples/overloading.pf" as "OverL"
+Starting script 'examples/overloading.pf' as service 'OverL'.
 OverL → twice "hello"
 hello, hello
 OverL → twice 3 
@@ -74,7 +74,7 @@ OverL →
 
 ## Overloading built-in functions and operators
 
-We can do this too! In the script `examples/money.ch` we overload the built-in `string` function and the `+` operator.
+We can do this too! In the script `examples/money.pf` we overload the built-in `string` function and the `+` operator.
 
 ```
 def
@@ -99,8 +99,8 @@ string(m Money) :
 If we run this in the REPL it works as you would hope.
 
 ```
-→ hub run "examples/money.ch" as "Money"
-Starting script 'examples/money.ch' as service 'Money'.
+→ hub run "examples/money.pf" as "Money"
+Starting script 'examples/money.pf' as service 'Money'.
 Money → string ONE_DOLLAR
 $1.00
 Money → string TREE_FIDDY 
@@ -110,4 +110,4 @@ $4.50
 Money → 
 ```
 
-As with all the flexibility in Charm, this should be used with caution. You could, just the same way, overload the `+` operator so that it adds integers to strings like it was JavaScript. But there is a reason why this was left out of the language in the first place.
+As with all the flexibility in Pipefish, this should be used with caution. You could, just the same way, overload the `+` operator so that it adds integers to strings like it was JavaScript. But there is a reason why this was left out of the language in the first place.

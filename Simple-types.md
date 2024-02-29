@@ -14,7 +14,7 @@ The `%` is a remainder operator, e.g. `5 % 2` is `1`. Note that it will return n
 
 There are also the comparison operators `<`, `>`, `<=` and `>=`, which work as you would expect them to.
 
-And of course there are the `==` and `!=` operators, as discussed [here](https://github.com/tim-hardcastle/Charm/wiki/The-type-system#note-on-equality-and-comparison), but as these are defined for nearly every type we will take their existence for granted from now on.
+And of course there are the `==` and `!=` operators, as discussed [here](https://github.com/tim-hardcastle/Pipefish/wiki/The-type-system#note-on-equality-and-comparison), but as these are defined for nearly every type we will take their existence for granted from now on.
 
 ## `float64`
 
@@ -22,7 +22,7 @@ The `float64` type contains decimal numbers: `6.5`, `-9.33`, `3.141592`, etc.
 
 Its operations are `+`, `-`, `*`, `/`, `<`, `>`, `<=` and `>=` all of which work as you'd expect.
 
-Mixing the arithmetic of integers and floating-point numbers will result in an error. We will see how to avoid this in the [page on type conversion](https://github.com/tim-hardcastle/Charm/wiki/Type-conversion-and-reflection).
+Mixing the arithmetic of integers and floating-point numbers will result in an error. We will see how to avoid this in the [page on type conversion](https://github.com/tim-hardcastle/Pipefish/wiki/Type-conversion-and-reflection).
 
 ## `bool`
 
@@ -58,11 +58,11 @@ Strings can be added together with the `+` operator: `"mac" + "hine"` evaluates 
 
 The `len` function returns the length of a string.
 
-The elements of a string can be indexed, starting at `0`: i.e. `"Charm"[0]` is `"C"` and "Charm"[4] is `"m"`    
+The elements of a string can be indexed, starting at `0`: i.e. `"Pipefish"[0]` is `"C"` and "Pipefish"[4] is `"m"`    
 
-A "slice" can be taken out of a string: `"Charm"[1::4]` evaluates to `"har"`
+A "slice" can be taken out of a string: `"Pipefish"[1::4]` evaluates to `"har"`
 
-Note that the slice is from-including up-to-and-not-including, as is everything else in Charm.
+Note that the slice is from-including up-to-and-not-including, as is everything else in Pipefish.
 
 ## `null`
 

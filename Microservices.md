@@ -1,6 +1,6 @@
 Services running on the same hub can talk to one another directly.
 
-To demonstrate this, we need two scripts. Here is `examples/bar.ch`:
+To demonstrate this, we need two scripts. Here is `examples/bar.pf`:
 
 ```
 cmd
@@ -16,19 +16,19 @@ doTheThing(s) :
 Let's start it up in the REPL:
 
 ```
-→ hub run "examples/bar.ch" as "Bar"
-Starting script 'examples/bar.ch' as service 'Bar'.
+→ hub run "examples/bar.pf" as "Bar"
+Starting script 'examples/bar.pf' as service 'Bar'.
 Bar → returnTheThing "Marmaduke"
 Hello Marmaduke!
 Bar → 
 ```
 
-Now let's take a look at `examples/foo.ch`:
+Now let's take a look at `examples/foo.pf`:
 
 ```
 contacts
 
-Bar::"examples/bar.ch"
+Bar::"examples/bar.pf"
 
 cmd
 
@@ -40,13 +40,13 @@ makeBarDoTheThing(s) :
     post Bar --- doTheThing |s|
 ```
 
-Note the word `contacts`. This is a headword, as defined [earlier](https://github.com/tim-hardcastle/Charm/wiki/Comments,-continuations,-and-headwords#headwords). What it does is declare that the service expects to be able to talk to another service called `Bar`.
+Note the word `contacts`. This is a headword, as defined [earlier](https://github.com/tim-hardcastle/Pipefish/wiki/Comments,-continuations,-and-headwords#headwords). What it does is declare that the service expects to be able to talk to another service called `Bar`.
 
 So if we try it out in the REPL:
 
 ```
-Bar → hub run "examples/foo.ch" as "Foo" 
-Starting script 'examples/foo.ch' as service 'Foo'.
+Bar → hub run "examples/foo.pf" as "Foo" 
+Starting script 'examples/foo.pf' as service 'Foo'.
 Foo → getTheThing "Marmaduke"                                                                        
 * Hello Marmaduke! *
 Foo → makeBarDoTheThing "Ermintrude"
@@ -70,13 +70,13 @@ Some things to note:
 
 ## `Output` versus `Terminal`
 
-In [the page on Basic IO](https://github.com/tim-hardcastle/Charm/wiki/Basic-IO), we noted that you could output either to `Terminal` or to `Output`, and promised to explain the difference later. Now is the time.
+In [the page on Basic IO](https://github.com/tim-hardcastle/Pipefish/wiki/Basic-IO), we noted that you could output either to `Terminal` or to `Output`, and promised to explain the difference later. Now is the time.
 
-Sending a value to `Terminal` prints a string representation of the value directly to the terminal that the hub is running on. Sending it to `Output` sends the value to whoever or whatever is making the request, whether it's you in the REPL, another Charm service, a desktop Charm client, or whatever.
+Sending a value to `Terminal` prints a string representation of the value directly to the terminal that the hub is running on. Sending it to `Output` sends the value to whoever or whatever is making the request, whether it's you in the REPL, another Pipefish service, a desktop Pipefish client, or whatever.
 
-At present the string representation sent to `Terminal` is in the form of a Charm literal, e.g. `"Hello world!"` is displayed as `"Hello world!"` and not `Hello world!` as it would appear in the REPL. This feature is under review and may not be stable.
+At present the string representation sent to `Terminal` is in the form of a Pipefish literal, e.g. `"Hello world!"` is displayed as `"Hello world!"` and not `Hello world!` as it would appear in the REPL. This feature is under review and may not be stable.
 
-One other difference is that when Charm is asked to do something it always sends *something* to `Output`. If it sends nothing else, it sends what is internally called a `Successful Object` but which you will have met as the little green `ok` that you get as a result when you ask Charm to do something and there is no other output.
+One other difference is that when Pipefish is asked to do something it always sends *something* to `Output`. If it sends nothing else, it sends what is internally called a `Successful Object` but which you will have met as the little green `ok` that you get as a result when you ask Pipefish to do something and there is no other output.
 
 So when talking to another service, a command that posts an `ok` to `Output` must be accessed by `put`, `post`, or `delete`, and a command that posts an actual value to `Output()` must be accessed by `get`. A command that conditionally does one or the other _will_ break either way of accessing it. Don't do that.
 

@@ -1,6 +1,6 @@
 ## First-class functions
 
-A function is called "first-class" if it can be treated like a value: that is if it can be assigned to a variable, passed to a function, made the value in a key-value pair, etc. First-class functions are demonstrated by the file `examples/fcf.ch`. Here we have a simple function `applyTwice` which takes a function and applies it twice to a string.
+A function is called "first-class" if it can be treated like a value: that is if it can be assigned to a variable, passed to a function, made the value in a key-value pair, etc. First-class functions are demonstrated by the file `examples/fcf.pf`. Here we have a simple function `applyTwice` which takes a function and applies it twice to a string.
 
 ```
 def
@@ -17,8 +17,8 @@ decorator(decoration string) :
 If we try it out in the REPL:
 
 ```
-→ hub run "examples/fcf.ch" as "Fcf"                                   
-Starting script 'examples/fcf.ch' as service 'Fcf'.
+→ hub run "examples/fcf.pf" as "Fcf"                                   
+Starting script 'examples/fcf.pf' as service 'Fcf'.
 Fcf → applyTwice makeFancy, "hello"
 *!* *!* hello *!* *!*       
 ```

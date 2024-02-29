@@ -1,8 +1,8 @@
-One of the problems with pure functions is seeing what's going on inside them. Fortunately it's only the tiniest blemish on the purity of our functions if we do just that. Logging/instrumentation markup is provided by the `\\` operator, as demonstrated in `examples/log.ch`:
+One of the problems with pure functions is seeing what's going on inside them. Fortunately it's only the tiniest blemish on the purity of our functions if we do just that. Logging/instrumentation markup is provided by the `\\` operator, as demonstrated in `examples/log.pf`:
 
 ### Manual logging
 
-Let's look at the first function in `examples/log.ch`.
+Let's look at the first function in `examples/log.pf`.
 
 ```
 foo(x) :            \\ 'foo' called.
@@ -19,8 +19,8 @@ given :             \\
 Run it in the REPL ...
 
 ```
-LOG → hub run "examples/log.ch"       
-Starting script 'examples/log.ch' as service '#0'.
+LOG → hub run "examples/log.pf"       
+Starting script 'examples/log.pf' as service '#0'.
 #0 → foo 8  
 Log at line 3:
     'foo' called.
@@ -73,7 +73,7 @@ given :             \\
     two = 2         \\ 
 ```
 
-... then Charm will infer what should be logged, as shown in the REPL:
+... then Pipefish will infer what should be logged, as shown in the REPL:
 
 ```
 #0 → bar 9 
