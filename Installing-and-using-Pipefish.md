@@ -5,9 +5,9 @@ To install Pipefish, download and unzip [the Pipefish repository](https://github
 And then you will see something like this in your terminal:
 
 ```
-  ╔═══════════♥═══════════╗
-  ║  Pipefish version 0.4.x  ║
-  ╚═══════════♥═══════════╝
+  ╔═════════════♥═════════════╗
+  ║  Pipefish, version 0.4.x  ║
+  ╚═════════════♥═════════════╝
 
 → 
 ```
