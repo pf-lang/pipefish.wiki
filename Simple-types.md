@@ -60,7 +60,7 @@ The `len` function returns the length of a string.
 
 The elements of a string can be indexed, starting at `0`: i.e. `"Pipefish"[0]` is `"C"` and "Pipefish"[4] is `"m"`    
 
-A "slice" can be taken out of a string: `"Pipefish"[1::4]` evaluates to `"har"`
+A "slice" can be taken out of a string: `"Pipefish"[1::4]` evaluates to `"ipe"`
 
 Note that the slice is from-including up-to-and-not-including, as is everything else in Pipefish.
 
