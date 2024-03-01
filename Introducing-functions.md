@@ -77,4 +77,4 @@ classify (i int) :
         else : "big negative number"
 ```
 
-Usually a conditional should have an `else` as the final condition, but there is one case in which it is useful to omit it, which we will discuss later.
+Usually a conditional should have an `else` as the final condition, but there is one case in which it is useful to omit it, which we will discuss [later](https://github.com/tim-hardcastle/Pipefish/wiki/Unsatisfied-conditionals).
