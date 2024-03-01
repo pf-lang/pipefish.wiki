@@ -48,7 +48,9 @@ Fun →
 
 ## Conditionals
 
-We have briefly met Pipefish's conditional operator, the example given being `2 + 2 == 3 : "Oops"; 2 + 2 == 4 : "Whew!"; else : "Who even knows?"`, which evaluates to `"Whew!"`. In the body of a function, the `;` can be replaced by a newline. So the following two functions are equivalent:
+We have briefly met Pipefish's conditional operator, the example given being `2 + 2 == 3 : "Oops" ; 2 + 2 == 4 : "Whew!"; else : "Who even knows?"`, which evaluates to `"Whew!"`.
+
+In the body of a function, the `;` can be replaced by a newline. So the following two functions are equivalent:
 
 ```
 parity (x) : 
@@ -58,7 +60,7 @@ parity (x) :
 
 ```
 parity (x) : 
-    x % 0 == 0 : "even"; else : "odd"
+    x % 0 == 0 : "even" ; else : "odd"
 ```
 
 But the first is easier to read.
