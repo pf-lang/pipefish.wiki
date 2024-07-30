@@ -10,9 +10,12 @@ greet :
 def
 
 factorial(n) :
-    n == 0 : 1
-    n > 0 : n * factorial n - 1
-    else : error "can't take the factorial of a negative number"
+    n == 0 : 
+        1
+    n > 0 : 
+        n * factorial n - 1
+    else : 
+        error "can't take the factorial of a negative number"
 ```
 
 We can tell Pipefish to run it in the REPL:
