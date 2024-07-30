@@ -25,7 +25,7 @@ cmd
 addToXAndShow(n) : 
     global x
     x = x + n
-    post x to Output()
+    post x
 ```
 
 In Pipefish, variables by default take on the type of the thing assigned to them on declaration. So `x` is of type `int`, and `h` is of type `string`, and trying to store anything else in them causes an error.
