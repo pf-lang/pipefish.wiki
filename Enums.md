@@ -12,6 +12,8 @@ Value = enum ACE, TWO, THREE, FOUR, FIVE, SIX, SEVEN,
 
 Card = struct(value Value, suit Suit)
 
+def
+
 isBlack(suit Suit) : suit in {CLUBS, SPADES}
 
 isBlack(card Card) : isBlack(card[suit])
