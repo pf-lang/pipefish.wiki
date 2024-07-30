@@ -4,7 +4,7 @@
     * [Installing and using Pipefish](https://github.com/tim-hardcastle/Pipefish/wiki/Installing-and-using-Pipefish)
     * [A first script](https://github.com/tim-hardcastle/Pipefish/wiki/A-first-script)
     * [Introducing the hub](https://github.com/tim-hardcastle/Pipefish/wiki/Introducing-the-hub)
-    * [Licecoding](https://github.com/tim-hardcastle/Pipefish/wiki/Livecoding)
+    * [Livecoding](https://github.com/tim-hardcastle/Pipefish/wiki/Livecoding)
 * [Language basics](https://github.com/tim-hardcastle/Pipefish/wiki/Language-basics)
     * [Functions and commands](https://github.com/tim-hardcastle/Pipefish/wiki/Functions-and-commands)
     * [Constants and variables](https://github.com/tim-hardcastle/Pipefish/wiki/Constants-and-variables)
