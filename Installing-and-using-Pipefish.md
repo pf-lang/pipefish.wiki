@@ -22,6 +22,8 @@ This is a REPL. Even though no service is running, it will still evaluate expres
 →
 ```
 
+You can stop it with `hub quit`. We will discuss what the hub is later on.
+
 ## How best to use Pipefish
 
 We have supplied Pipefish with a VSCode extension which highlights Pipefish code and takes care of indentation for you. You can add this to VSCode by copying the `pipefish-highlighter` folder of the distribution to your `<user home>/.vscode/extensions` folder. If VSCode is already running, it may be necessary to restart it.
