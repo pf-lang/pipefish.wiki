@@ -25,9 +25,11 @@ The abstract types above are supertypes of concrete types. `varchar` by contrast
 In functions and struct definitions, you can just use an abstract type as you would use a concrete one.
 
 ```
-def
+newtype
 
 Penguin = struct(name string, numberOfChicks int?, favoriteFood string?)
+
+def
 
 nullToZero(i int?) : 
     i in null : 0
