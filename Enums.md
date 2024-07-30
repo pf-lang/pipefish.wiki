@@ -3,7 +3,7 @@ Pipefish lets you create your own enumerated types.
 The script `examples/enums.pf` supplies an example of usage:
 
 ```
-def
+newtype
 
 Suit = enum CLUBS, HEARTS, SPADES, DIAMONDS
 
