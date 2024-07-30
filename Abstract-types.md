@@ -10,15 +10,29 @@ As the previous example suggests, every one of the types we've met so far has an
 
 **Note** that you can't compare a non-null value with `NULL`, because [you can't compare values of different types](https://github.com/tim-hardcastle/Pipefish/wiki/The-type-system#note-on-equality-and-comparison). So if you want to know if a nullable parameter/variable/field `foo` is equal to `NULL`, you can't write `foo == NULL` but instead must use the conditional expression `foo in null` to test its type membership.
 
-## Other sum types
+## Other built-in abstract types
 
 The abstract type `single` contains all types that aren't `tuple`, including, please note, all other container types. `single` means _anything_ that isn't a tuple, including pairs and sets and lists.
 
 `struct` contains all structs, `enum` contains all enums, `field` contains all field names of structs, and `label` contains `enum` and `field`.
 
+## Making your own abstract subtypes
+
+You can define new abstract subtypes in the `newtype` section.
+
+```
+newtype
+
+Number = int/float
+```
+
+While concrete types are nominal, abstract types are structural: an abstract type really is just a set of concrete types, and any two abstract types with the same underlying set are the same.
+
+Abstract types can be constructed "on the fly", e.g. `42 in int/float` is a valid expression. On the other hand abstract types must be defined in the `newtype` section before they can be used in function signatures: this will be changed in a future version but is not a high priority.
+
 ## `varchar`
 
-The abstract types above are supertypes of concrete types. `varchar` by contrast supplies us with a family of subtypes of strings: `varchar(42)` is a type containing strings with 42 or fewer characters.
+The abstract types above are supertypes of concrete types. `varchar` by contrast supplies us with a family of *abstract subtypes* of strings: `varchar(42)` is a type containing strings with 42 or fewer characters. This is an anomaly tacked on to the type system for the purposes of SQL interop. You can't make your own abstract subtypes because they shouldn't really exist.
 
 ## Using abstract types
 
