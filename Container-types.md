@@ -34,8 +34,6 @@ Also, like strings, lists can be added together:
 → 
 ```
 
-A builtin `sum` function will add up the contents of a list: `sum[5, 6, 7]` evaluates to `18`.
-
 ## `set`
 
 The `set` type is an unordered, unindexed collection of values: ` set (1, 2, 3)` or `set (42, "walrus")`. The empty set is denoted by `set ()`.
@@ -68,7 +66,7 @@ By "unnestable", we mean that for example `((1, (2, 3)), ((4)))` is the same as 
 
 The `+` operator is not implemented for the `tuple` type, since the fact that tuples are unnestable means that they can just be joined together with commas.
 
-The index and slice operators work for tuples just as for lists, but the length of a tuple is gotten with `arity` and *not* with `len`.
+The index and slice operators work for tuples just as for lists, as does `len`.
 
 As with all languages that implement tuples, this type is the Cinderella of the type system. It is meant to silently, invisibly pass values to and from functions. If you find yourself doing anything else with it, you should ask yourself why and then use a list instead.
 
@@ -104,4 +102,4 @@ map (2::b)
 →
 ```
 
-An error is returned if the keys aren't in the map.
+No error is returned if the key is not in the map: Pipefish consistently treats deletion as an idempotent operation.
