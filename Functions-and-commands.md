@@ -10,9 +10,12 @@ greet :
 def
 
 factorial (n) :
-    n == 0 : 1
-    n > 0 : n * factorial n - 1
-    else : error "can't take the factorial of a negative number"
+    n == 0 : 
+        1
+    n > 0 : 
+        n * factorial n - 1
+    else : 
+        error "can't take the factorial of a negative number"
 ```
 
 It has a command, introduced by the heading `cmd`, and a function, introduced by the heading `def`. These are two very different things.
