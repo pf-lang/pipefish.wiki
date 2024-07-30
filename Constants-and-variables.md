@@ -1,4 +1,4 @@
-Constants can be defined, like functions, under the heading `def`. The Pipefish style guide recommends that you use `SCREAMING_SNAKE_CASE` to name them.
+Constants can be defined under the heading `const`. The Pipefish style guide recommends that you use `SCREAMING_SNAKE_CASE` to name them.
 
 Variables can be declared under the heading `var`.
 
@@ -10,7 +10,7 @@ var
 h = "Hello world!"
 x = 2 + 2
 
-def
+const
 
 MONTHS_IN_A_YEAR = 12
 ```
