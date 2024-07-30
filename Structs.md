@@ -5,11 +5,13 @@ In this page we will discuss the `struct` type, its constructors, and its operat
 As an example, consider the file `examples/struct.pf".
 
 ```
-def
+newtype
 
 Person = struct(name string, age int)
 Cat = struct(name string, nobelPrizes int, pink bool)
 CatOwner = struct(name string, pet Cat)
+
+const
 
 CAT_DEFAULTS = nobelPrizes::0, pink::false
 
@@ -23,7 +25,7 @@ me = CatOwner("Tim", myCat)
 myField = name
 ```
 
-The struct type is defined in the `def` section of the script, as for example `Person = struct(name string, age int)`. This creates the `Person` type and specifies the types of its fields. It also supplies us with a "short constructor" of the form `Person <name>, <age>`, and a "long constructor" of the form `Person with name::<name>, age::<age>`, where the fields come in any order.
+The struct type is defined in the `newtype` section of the script, as for example `Person = struct(name string, age int)`. This creates the `Person` type and specifies the types of its fields. It also supplies us with a "short constructor" of the form `Person <name>, <age>`, and a "long constructor" of the form `Person with name::<name>, age::<age>`, where the fields come in any order.
 
 User-defined types should be named in `PascalCase`.
 
