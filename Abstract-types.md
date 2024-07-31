@@ -12,9 +12,7 @@ As the previous example suggests, every one of the types we've met so far has an
 
 ## Other built-in abstract types
 
-The abstract type `single` contains all types that aren't `tuple`, including, please note, all other container types. `single` means _anything_ that isn't a tuple, including pairs and sets and lists.
-
-`struct` contains all structs, `enum` contains all enums, `field` contains all field names of structs, and `label` contains `enum` and `field`.
+The abstract type `single` contains all types that aren't `null` or `tuple`, (including, please note, all other container types). `single` means _anything_ that isn't a tuple, including pairs and sets and lists. `struct` contains all structs, `enum` contains all enums, and `label` contains all field labels of structs. Each of them has a nullable twin, e.g. `single?` contains everything except `tuple`. `any` contains `single?` and `tuple`; it is not particularly useful. 
 
 ## Making your own abstract subtypes
 
