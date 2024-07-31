@@ -1,12 +1,13 @@
 In this section of the manual we will introduce Pipefish's type system, and the built-in functions and operations that go with the built-in types.
 
-The type system is very simple, and almost entirely flat. There is no inheritance. There are, indeed, no objects: a Pipefish struct is just an immutable container for data. There are a number of interesting proposals for adding to the type system, but it will take more use of the language to see if any of these would be worth implementing. In the meantime the following pages are a complete summary:
+You may find it a little different from what you are used to, because it represents an attempt to squeeze the most use out of a dynamic type system; so far as I know its approach is paralleled only by Julia. However, the type system is very simple, and almost entirely flat. There is no inheritance. There are, indeed, no objects: a Pipefish struct is just an immutable container for data. There are a number of interesting proposals for adding to the type system, but it will take more use of the language to see if any of these would be worth implementing. In the meantime the following pages are a complete summary:
 
 * [Simple types](https://github.com/tim-hardcastle/Pipefish/wiki/Simple-types)
 * [Container types](https://github.com/tim-hardcastle/Pipefish/wiki/Container-types)
 * [Structs](https://github.com/tim-hardcastle/Pipefish/wiki/Structs)
 * [Enums](https://github.com/tim-hardcastle/Pipefish/wiki/Enums)
 * [Abstract types](https://github.com/tim-hardcastle/Pipefish/wiki/Abstract-types)
+* [Clone types](https://github.com/tim-hardcastle/Pipefish/wiki/Clone-types)
 * [Type system diagram](https://github.com/tim-hardcastle/Pipefish/wiki/Type-system-diagram)
 * [Type conversion and reflection](https://github.com/tim-hardcastle/Pipefish/wiki/Type-conversion-and-reflection)
 
