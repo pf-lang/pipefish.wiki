@@ -25,7 +25,7 @@ conditionallyInvert(x float64, c bool):
 It is also possible to specify the return type of the function, if you want to make absolutely sure it's doing what it's supposed to. So we could write the previous function as:
 
 ```
-conditionallyInvert(x float64, c bool) -> float64 :
+conditionallyInvert(x float, c bool) -> float :
     c : - x
     else : x
 ```
