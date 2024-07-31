@@ -9,7 +9,7 @@ oranges = clone int
 fruit = abstract apples/oranges
 ```
 
-Cloneable types are `float`, `int`, `list`, `map`, `pair`, `set`, and `string`.
+Cloneable types are `float`, `int`, `list`, `map`, `pair`, `set`, and `string`. Every clone, together with its parent, belongs to an abstract type called `<base type>like`, e.g. `intlike`, `maplike`.
 
 The elements of the type are constructed as you would expect: `Uid 5`; the int and float types are also supplied with suffix constructors so you can write e.g. `5 apples`. To have it styled like that, simply overload the builtin `string` function:
 
