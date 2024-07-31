@@ -15,6 +15,7 @@
     * [Structs](https://github.com/tim-hardcastle/Pipefish/wiki/Structs)
     * [Enums](https://github.com/tim-hardcastle/Pipefish/wiki/Enums)
     * [Abstract types](https://github.com/tim-hardcastle/Pipefish/wiki/Abstract-types)
+    * [Clone types](https://github.com/tim-hardcastle/Pipefish/wiki/Clone-types)
     * [Type system diagram](https://github.com/tim-hardcastle/Pipefish/wiki/Type-system-diagram)
     * [Type conversion and reflection](https://github.com/tim-hardcastle/Pipefish/wiki/Type-conversion-and-reflection)
 * [Functional Pipefish](https://github.com/tim-hardcastle/Pipefish/wiki/Functional-Pipefish)
