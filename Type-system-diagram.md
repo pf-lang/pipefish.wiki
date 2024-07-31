@@ -22,7 +22,7 @@ graph TD;
     single-->struct;
     single-->listlike;
     listlike-->list
-    listlike-->S[clones of list]
+    listlike-->L[clones of list]
     single-->pairlike;
     pairlike-->pair
     pairlike-->P[clones of pair]
@@ -36,5 +36,7 @@ graph TD;
     single-->func;
     single-->type;
     struct-->X[user-defined structs];
+    single-->enum
     enum-->Y[user-defined enums];
+    error
 ```
