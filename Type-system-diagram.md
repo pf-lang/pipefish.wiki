@@ -12,7 +12,7 @@ graph TD;
     intlike-->I[clones of int];
     single-->floatlike;
     floatlike-->float
-    intlike-->F[clones of float];
+    floatlike-->F[clones of float];
     single-->stringlike;
     stringlike-->string
     stringlike-->V[varchar];
