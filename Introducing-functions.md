@@ -10,8 +10,10 @@ def
 square(x) : x * x
 
 parity(x) : 
-    x % 2 == 0 : "even"
-    else : "odd"
+    x % 2 == 0 : 
+        "even"
+    else : 
+        "odd"
 
 swap(x, y) : y, x
 ```
@@ -54,8 +56,10 @@ In the body of a function, the `;` can be replaced by a newline. So the followin
 
 ```
 parity (x) : 
-    x % 0 == 0 : "even"
-    else : "odd"
+    x % 0 == 0 : 
+        "even"
+    else : 
+        "odd"
 ```
 
 ```
