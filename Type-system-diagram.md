@@ -1,27 +1,40 @@
 Here is a diagram of the type system. It contains a few types we haven't met yet, such as `func`.
 
-It does *not* show the [nullable twin](https://github.com/tim-hardcastle/Pipefish/wiki/Abstract-types#nullable-twins) of each standard type, because that would complicate the diagram to little purpose.
+It does *not* show the [nullable twin](https://github.com/tim-hardcastle/Pipefish/wiki/Abstract-types#nullable-twins) of each standard type, with the exception of `single?` because that would complicate the diagram to little purpose.
 
 ```mermaid
 graph TD;
-    tuple-. by tuple coercion .->single;
-    single-->int;
-    single-->float64;
-    single-->string;
-    string-->V[varchar];
+    any-->single?;
+    any-->tuple
+    single?-->single
+    single-->intlike;
+    intlike-->int
+    intlike-->I[clones of int];
+    single-->floatlike;
+    floatlike-->float
+    intlike-->F[clones of float];
+    single-->stringlike;
+    stringlike-->string
+    stringlike-->V[varchar];
+    stringlike-->S[clones of string]
     single-->bool;
     single-->null;
     single-->struct;
-    single-->list;
-    single-->pair;
+    single-->listlike;
+    listlike-->list
+    listlike-->S[clones of list]
+    single-->pairlike;
+    pairlike-->pair
+    pairlike-->P[clones of pair]
     single-->label;
-    single-->set;
-    single-->M[map];
+    single-->setlike;
+    setlike-->set
+    setlike-->Z[clones of set]
+    single-->maplike
+    maplike-->M[map];
+    maplike-->N[clones of map]
     single-->func;
     single-->type;
-    single-->error;
     struct-->X[user-defined structs];
-    label-->enum;
-    label-->field;
     enum-->Y[user-defined enums];
 ```
