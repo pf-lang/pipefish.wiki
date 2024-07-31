@@ -9,7 +9,7 @@
     * [Functions and commands](https://github.com/tim-hardcastle/Pipefish/wiki/Functions-and-commands)
     * [Constants and variables](https://github.com/tim-hardcastle/Pipefish/wiki/Constants-and-variables)
     * [Comments, continuations, and headwords](https://github.com/tim-hardcastle/Pipefish/wiki/Comments,-continuations,-and-headwords)
-* [The type system and built-in functions](https://github.com/tim-hardcastle/Pipefish/wiki/The-type-system)
+* [The type system and built-in functions](https://github.com/tim-hardcastle/Pipefish/wiki/The-type-system-and-built%E2%80%90in-functions)
     * [Simple types](https://github.com/tim-hardcastle/Pipefish/wiki/Simple-types)
     * [Container types](https://github.com/tim-hardcastle/Pipefish/wiki/Container-types)
     * [Structs](https://github.com/tim-hardcastle/Pipefish/wiki/Structs)
