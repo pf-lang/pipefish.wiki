@@ -4,25 +4,23 @@ Pipefish has a number of built-in functions for type conversion.
 
 Usually they have the same name as the type they convert to:
 
-`eval` converts a string representing a Pipefish expression into the value it would evaluate to, e.g. `eval "2 + 2"` is `4`.
+`float` converts ints to float, or converts strings to floats if they have the right format.
 
-`float64` converts ints to float64s, or converts strings to float64s if they have the right format.
+`int` converts floats to integers by truncation, or converts strings to ints if they have the right format.
 
-`int` converts float64s to integers by truncation, or converts strings to ints if they have the right format.
+`set` will turn a tuple into a set.
+
+`string` will convert anything to a string. This has been given some sensible defaults but can be overloaded for any type except `tuple`.
 
 `literal` converts a value into a string which is the Pipefish literal of that value.
 
-`set` will turn a tuple or list into a set.
-
-`string` will convert anything to a string.
-
 `tuple` will leave a tuple unchanged and turn anything else in to a tuple _of arity 1_.
 
-`tuplify` will convert a list into a tuple with the same elements.
+`L ...` will convert a list `L` into a tuple with the same elements.
+
+To turn a tuple `t` into a list it is only necessary to wrap it in square brackets: `[t]`.
 
 `type` converts a value to its type.
-
-**Note** that to turn a tuple `t` into a list it is only necessary to wrap it in brackets: `[t]`.
 
 ## Reflection
 
