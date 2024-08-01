@@ -9,18 +9,18 @@ A line in the `import` section can only have two forms: either simply a path to 
 ```
 import
 
-"lib/strings.pf"
+"filepath/foo.pf"
 ```
 
-In this case the functions in the library will be in the `strings` namespace, e.g. `strings.toUpperCase`.
+In this case the functions in the library will be in the `foo` namespace, e.g. `foo.qux`.
 
 Alternatively, it can be a pair consisting of a preferred namespace and the path:
 
 ```
 import
 
-mathlib::"lib/math.pf" // Has namespace 'mathlib'.
-NULL::"lib/fmt.pf"      // Has no separate namespace.
+foolib::"filepath/foo.pf" // Has namespace 'foolib'.
+NULL::"lib/fmt.pf"        // Has no separate namespace.
 ```
 
 Use of `NULL` as a namespace means that the imported file isn't put into a separate namespace.
@@ -37,7 +37,7 @@ Producing the standard libraries is a matter of wrapping Pipefish functions arou
 
 [A `world` library](https://github.com/tim-hardcastle/Pipefish/wiki/Basic-IO) for performing basic IO, file handling, and [SQL interop](https://github.com/tim-hardcastle/Pipefish/wiki/SQL-interop), is imported into every script automatically.
 
-Besides `world`, this version of Pipefish comes with six importable libraries: `fmt`, `math`, `path`, `regexp`, `strings`, and `time`, imported as in the examples above.
+Besides `world`, this version of Pipefish comes with six importable libraries: `fmt`, `math`, `path`, `regexp`, `strings`, and `time`. These are imported with their bare name rather than a filepath.
 
 The following pages are in this section:
 
