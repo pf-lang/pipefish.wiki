@@ -58,4 +58,4 @@ hello(n) :
         post "Hello!"
 ```
 
-Note that this particular `for` loop neither has nor needs bound variables. As it is imperative, it will either return `OK`, which you needn't concern yourself with; or an error, which you can deal with as explained in the next page.
+Note that this particular `for` loop neither has nor needs bound variables. As it is imperative, it will either return `OK`, which you needn't concern yourself with; or an error, which you can deal with as explained in the page on [imperative error-handling](https://github.com/tim-hardcastle/Pipefish/wiki/Imperative-error-handling).
