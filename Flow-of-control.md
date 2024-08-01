@@ -4,7 +4,7 @@ Let's look at the commands in it one at a time.
 
 ## Commands are sequences of instructions
 
-Unlike a Pipefish function, which reaches a return value and returns, Pipefish commands *do* things, and so can do them one after another.
+Unlike a Pipefish function, which just evaluates things, Pipefish commands *do* things, and so can and indeed must do them one after another.
 
 ```
 seq :
@@ -32,7 +32,7 @@ It is recommended that every conditional block should end with an `else` clause.
 
 ## `OK`
 
-If you want one branch of a conditional to do nothing at all, then you should tell it to return `ok`: e.g. the following rewrite of the `check` command above will do nothing unless 5 becomes even or 6 becomes odd:
+If you want one branch of a conditional to do nothing at all, then you should tell it to return `OK`: e.g. the following rewrite of the `check` command above will do nothing unless 5 becomes even or 6 becomes odd:
 
 ```
 check :
@@ -58,4 +58,4 @@ hello(n) :
         post "Hello!"
 ```
 
-Note that this particular `for` loop neither has nor needs bound variables. As it is imperative, it will either return `OK`, which you needn't concern yourself with; or an error, which you can deal with as explained in the page on [imperative error-handling](https://github.com/tim-hardcastle/Pipefish/wiki/Imperative-error-handling).
+Note that this particular `for` loop neither has nor needs bound variables, although they can if you wish, when needed. As the loop body is imperative, it will either return `OK`, which you needn't concern yourself with; or an error, which you can deal with as explained in the page on [imperative error-handling](https://github.com/tim-hardcastle/Pipefish/wiki/Imperative-error-handling).
