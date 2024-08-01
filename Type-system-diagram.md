@@ -17,7 +17,7 @@ graph TD;
     floatlike-->F[clones of float];
     single-->stringlike;
     stringlike-->string
-    stringlike-->V[varchar];
+    string-->V[varchar];
     stringlike-->S[clones of string]
     single-->bool;
     single-->null;
