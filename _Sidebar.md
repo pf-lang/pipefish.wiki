@@ -38,7 +38,7 @@
     * [The strings library](https://github.com/tim-hardcastle/Pipefish/wiki/The-strings-library)
     * [The time library](https://github.com/tim-hardcastle/Pipefish/wiki/The-time-library)
 * [Imperative Pipefish](https://github.com/tim-hardcastle/Pipefish/wiki/Imperative-Pipefish)
-    * [Global variables and encapsulation](https://github.com/tim-hardcastle/Pipefish/wiki/Global-variables-and-encapsulation)
+    * [Global variables](https://github.com/tim-hardcastle/Pipefish/wiki/Global-variables)
     * [Basic IO](https://github.com/tim-hardcastle/Pipefish/wiki/Basic-IO)
     * [Flow of control](https://github.com/tim-hardcastle/Pipefish/wiki/Flow-of-control)
     * [The init and main commands](https://github.com/tim-hardcastle/Pipefish/wiki/The-init-and-main-commands)
