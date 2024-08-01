@@ -36,17 +36,7 @@ Glob →
 
 ## Encapsulation
 
-But given the script above as written, there is no need for those getter and setter commands, because we could just type into the REPL (for example):
-
-```
-Glob → animal = "octopus" 
-ok
-Glob → animal 
-octopus
-Glob → 
-```
-
-We can make variables private from the REPL by using the word `private`. This affects everything from there on down until either the next headword or the end of the script. Let's change the script above by inserting `private` before the variable declaration.
+As usual we can make variables private from the REPL by using the word `private`. This affects everything from there on down until either the next headword or the end of the script. Let's change the script above by inserting `private` before the variable declaration.
 
 ```
 var
@@ -85,5 +75,3 @@ Glob → getAnimal
 whale
 Glob → 
 ```
-
-If you're used to other languages, it may seem very strange that the lowest level at which you meet encapsulation in Pipefish is the global variables of a service. And yet at any lower level (i.e. Functional Pipefish) all values are immutable and nothing needs to be encapsulated. An entire Pipefish service with its mutable variables is therefore the _lowest_ level in the language at which we encounter mutable state in need of protection.
