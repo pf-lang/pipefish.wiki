@@ -9,6 +9,7 @@ graph TD;
     any-->single?;
     any-->tuple
     single?-->single
+    single?-->null
     single-->intlike;
     intlike-->int
     intlike-->I[clones of int];
