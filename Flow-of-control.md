@@ -30,7 +30,7 @@ check :
 
 It is recommended that every conditional block should end with an `else` clause. First, for consistency and second because when one conditional block follows on another like this, Pipefish identifies the end of the first conditional block with the `else` clause.
 
-## `ok`
+## `OK`
 
 If you want one branch of a conditional to do nothing at all, then you should tell it to return `ok`: e.g. the following rewrite of the `check` command above will do nothing unless 5 becomes even or 6 becomes odd:
 
@@ -39,41 +39,23 @@ check :
     5 % 2 == 0 :
         post "5 is even" to Output()
     else :
-        ok
+        OK
     6 % 2 == 0 :
-        ok
+        OK
     else :
         post "6 is odd" to Output()
 ```
 
-## `loop` and `break`
+## `for` loops
 
-Loops in Imperative Pipefish are deliberately crude. They are initiated by the `loop` keyword in place of a conditional, and terminated by `break`. (Or by `stop`: see the next subsection.)
-
-For example:
+In Imperative Pipefish a `for` loop can contain statements rather than expressions.
 
 ```
-demoLoop :
-    get number from Random range 1::11
-    loop :
-        get userInput from Input("Guess my number! > ")
-        int userInput == number :
-            post "Correct!" to Output()
-            break
-        else :
-            post "Wrong! Guess again!" to Output()
+cmd
+
+hello(n) : 
+    for i = 0; i < n; i + 1 : 
+        post "Hello!"
 ```
 
-There is a good reason for this. I can currently see no reason to have any kind of loop in Imperative Pipefish except to alternate between getting some sort of input and returning some sort of output. Everything else could better be done in Functional Pipefish using iterators.
-
-I am open to extending the language if it turns out that I am wrong. Such changes will be backward-compatible.
-
-## `stop`
-
-The `stop` instruction stops the service: it has the same effect as if you put `hub halt "<service name>"` into the REPL.
-
-```
-stopEverything :
-    post "Goodnight Las Vegas!" to Output()
-    stop
-```
+Note that this particular `for` loop neither has nor needs bound variables. As it is imperative, it will either return `OK`, which you needn't concern yourself with; or an error, which you can deal with as explained in the next page.
