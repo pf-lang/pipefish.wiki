@@ -21,7 +21,6 @@ graph TD;
     string-->V[varchar];
     stringlike-->S[clones of string]
     single-->bool;
-    single-->null;
     single-->struct;
     single-->listlike;
     listlike-->list
