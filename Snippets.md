@@ -19,6 +19,6 @@ Python = snippet
 Prolog = snippet
 ```
 
-Of course that still leaves you with the difficulty of implementing the language! The snippet syntax is just a nice way of wrapping up and presenting you with the data you need to do that. In the case of SQL, Pipefish has functions in the (automatically imported) `world` library which mean that `put(x SQL)`, `post(x SQL)` and `delete(x SQL) are defined for you and know about the configuration of your SQL server.
+Of course that still leaves you with the difficulty of implementing the language! The snippet syntax is just a nice way of wrapping up and presenting you with the data you need to do that. In the case of SQL, Pipefish has functions in the (automatically imported) `world` library which mean that `put(x SQL)`, `post(x SQL)` and `delete(x SQL)` are defined for you and know about the configuration of your SQL server.
 
 There is also a ready-to-use HTML snippet. The `post` command is defined for it such that it will simply turn the data into a single string of text, using the built-in (and possibly overloaded) `string` function to turn the individual elements of the `data` list into text and concatenating them together.
