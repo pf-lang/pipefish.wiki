@@ -14,7 +14,7 @@ fancy (s string) : gocode {
 }
 ```
 
-This has its signature written in Pipefish, but its body written in Go.
+This has its signature written in Pipefish, but its body written in Go. Think of the `gocode` keyword as a `:`-to-`{` converter!
 
 Such a function needs to have the types of its parameters specified. If `string` was left out of the example above, it wouldn't work. Go is a static language: it needs to know what type it's getting.
 
@@ -53,16 +53,4 @@ contains(haystack, needle string) : gocode {
 
 ## `raw`
 
-Because Pipefish is implemented in Go, you can use the `raw` suffix to pass to the Go routine Pipefish's internal representation of the value in question. The Go code has access to Pipefish's `object` module and so you can write things like this:
-
-```
-head (L list raw) : gocode {
-    if len(L.Elements) == 0 {
-        return errors.New("list has no members")
-    } else {
-        return L.Elements[0]
-    }
-}
-```
-
-**Note** that you should _not_ use this feature until Pipefish's `object` module has a stable API. This is not yet the case.
+Because Pipefish is implemented in Go, you can use the `raw` suffix to pass to the Go routine Pipefish's internal representation of the value in question. **Note** that you should _not_ use this feature until Pipefish's `values` module has a stable API. This is not yet the case.
