@@ -131,7 +131,7 @@ sumBetween(a, b) :
         a + v
 ```
 
-The index in such a case is the numbers from `0` to `b`-`a`. If the first number in the given range is higher than the second, then the value counts down from and excluding the higher number to and including the lower number, while the index counts up from `0`. So for example this will find if the given string is a palindrome:
+The index in such a case is the numbers from and including `0` to and excluding `b`-`a`. If the first number in the given range is higher than the second, then the value counts down from and excluding the higher number to and including the lower number, while the index counts up from `0`. So for example this will find if the given string is a palindrome:
 
 ```
 palindrome(s string) :
