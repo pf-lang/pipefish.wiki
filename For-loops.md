@@ -135,7 +135,7 @@ The index in such a case is the numbers from and including `0` to and excluding 
 
 ```
 palindrome(s string) :
-    from result = true for i::j = range (len(s)/2)::0 :
+    from result = true for i::j = range len(s)::0 :
         s[i] != s[j] : 
             break false 
         else : 
