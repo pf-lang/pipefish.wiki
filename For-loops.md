@@ -24,7 +24,7 @@ sum(L list) :
 
 That is, we would start off by assigning values to mutable variables `a` and `i`. We would then reassign them every time we go around the loop (with the imperative statements `i = i + 1` and `a = a + L[i]`, and return the final value of `a`.
 
-In the functional version, we can't and don't mutate anything, and there is no "final value of `a`". Instead, the `for` loop is an expression in which the `a` and `i` are *bound variables*, just like the `i` in the mathematical expression $` \sum_{i=1} L_i `$ (which means much the same thing). And the result is simply the final value *of the* `for` *expression* — `i` and `a` don't exist or have any meaning outside of the `for` loop.
+In the functional version, we can't and don't mutate anything, and there is no "final value of `a`". Instead, the `for` loop is an expression in which the `a` and `i` are *bound variables*, just like the `i` in the mathematical expression $` \sum_{i=0} L_i `$ (which means much the same thing). And the result is simply the final value *of the* `for` *expression* — `i` and `a` don't exist or have any meaning outside of the `for` loop.
 
 What difference does this make? It means that we write our `for` loops in pure expressions rather than in terms of mutating variables. Let's look at the actual, functional version again:
 
