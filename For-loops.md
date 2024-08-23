@@ -62,7 +62,7 @@ fib(n int) :
         b, a + b
 ```
 
-## `break` and `continue`.
+## `break` and `continue`
 
 Pipefish supplies you with `break` and `continue` statements. This function will search through a list `L` for a given element `x`, returning the index of `x` if it's present or `-1` if it isn't. 
 
