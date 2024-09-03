@@ -82,7 +82,7 @@ In Pipefish, all values are immutable. You cannot change the nth item of a list 
 → 
 ```
 
-Or by using a list of indexes, you can change an element of an element, etc:
+Or by using a list of indexes, you can copy-and-change an element of an element, etc:
 
 ```
 → ["a", "b", "c", ["d", "e"]] with [3, 1]::"z"    
