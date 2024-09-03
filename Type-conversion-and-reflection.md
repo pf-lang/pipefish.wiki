@@ -14,7 +14,7 @@ Usually they have the same name as the type they convert to:
 
 `literal` converts a value into a string which is the Pipefish literal of that value.
 
-`tuple` will leave a tuple unchanged and turn anything else in to a tuple _of arity 1_.
+`tuple` will leave a tuple unchanged and turn anything else in to a tuple _of length 1_.
 
 `L ...` will convert a list `L` into a tuple with the same elements.
 
