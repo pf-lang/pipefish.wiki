@@ -10,7 +10,7 @@ Instead of a function, we can write an expression which uses the word `that`: fo
 
 ## The mapping operator `>>`
 
-This takes a list on the left and a function on the right, and returns the result of applying the function to each element of the list. So `[1, 2, 3, 4, 5] >> triangularNumber` would evaluate to `[1, 3, 6, 10, 15]`.
+This takes a list on the left and a function on the right, and returns the result of applying the function to each element of the list. So `["fee" "fie", "fo", "fum"] >> len` would evaluate to `[3, 3, 2, 3]`.
 
 Again, we can use the `that` keyword to write mapping expressions: `[1, 2, 3, 4, 5] >> that + 5 >> that * that` would evaluate to `[36, 49, 64, 81, 100]`.
 
