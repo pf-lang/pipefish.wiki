@@ -34,7 +34,7 @@ sum(L list) :
         a + L[i]
 ```
 
-The third part of the "header" of the `for` loop, the `i + 1`, says what happens to the index variable `i` each time we go round the loop, and the body of the `for` loop says what happens to the bound variable `a` each time we go round.
+The third part of the "header" of the `for` loop, the `i + 1`, *is an expression* that says what happens to the index variable `i` each time we go round the loop, and the body of the `for` loop *is an expression* that says what happens to the bound variable `a` each time we go round.
 
 ## Multiple bound variables
 
