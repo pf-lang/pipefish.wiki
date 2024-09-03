@@ -18,7 +18,7 @@ private
 
 ... then the functions below `private` will be private. The `private` declaration has scope until the next headword.
 
-Anything you can declare can be declared `private`: variables, constants, functions, commands, imports, types, and external services (which we haven't met yet. If it has a headword, you can make it private.
+Anything you can declare can be declared `private`: variables, constants, functions, commands, imports, types, and external services (which we haven't met yet). If it has a headword, you can make it private.
 
 Unlike in OO languages, there is no way and no real need to declare individual fields of a struct private.
 
