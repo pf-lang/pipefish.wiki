@@ -72,7 +72,7 @@ As with all languages that implement tuples, this type is the Cinderella of the 
 
 ## `with`
 
-In Pipefish, all values are immutable. You cannot change the nth item of a list or tuple, or add a key to a map or change the value associated with an existing key. Instead, you can ask Pipefish for a copy of the list/map/tuple with an element or elements changed. Let's demonstrate in the REPL.
+In Pipefish, all values are immutable. You cannot change the nth item of a list or tuple, or add a key to a map, or change the value associated with an existing key. Instead, you can ask Pipefish for a copy of the list/map/tuple with an element or elements changed. Let's demonstrate in the REPL.
 
 ```
 → ["a", "b", "c", ["d", "e"]] with 1::"x"         
