@@ -28,7 +28,7 @@ Mixing the arithmetic of integers and floating-point numbers will result in an e
 
 The `bool` type consists of the boolean constants `true` and `false`. Its operations are `and`, `or`, and `not`:
 
-`and` and `or` are lazily evaluated. So, for example `false and 1 / 0` will return `false` rather than a division by zero error.
+`and` and `or` are lazily evaluated, as in most languages.
 
 There is also a conditional operator. Let's demonstrate it in the REPL:
 
