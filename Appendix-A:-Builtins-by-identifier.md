@@ -34,7 +34,7 @@ Returns the quotient of two floating-point numbers, or an error if the divisor i
 `(x int) / (y int)`
 Returns the quotient of two integers, or an error if the divisor is zero.
 
-`L ?> <expression>`
+`(x list) ?> <expression>`
 A filter operator. For further information we direct the reader to [the entire article on piping](https://github.com/tim-hardcastle/Pipefish/wiki/Piping).
 
 `(x float) > (y float)`
@@ -60,6 +60,9 @@ Returns the elements of the list from and including `y` up to and excluding `z`,
 
 `(x map)[(y single?)]`
 Returns the value in the map indexed by the key `y`, or an error if the key does not exist.
+
+`(x pair)[(y int)]`
+Returns the `y`-indexed element of the pair, where `y` must be `0` or `1`, and an error if it isn't.
 
 `(x <any struct type>)[(y label)]`
 Returns the value in the struct indexed by the label `y`, or an error if the key does not exist.
@@ -88,44 +91,37 @@ Returns `true` if `x` is strictly less than `y`, or `false` otherwise.
 `(x int) <= (y int)`
 Returns `true` if `x` is less than or equal to `y`, or `false` otherwise.
 
-`L >> <expression>`
-A mapping operator. For further information we direct the reader to [the entire article on piping](https://github.com/tim-hardcastle/Pipefish/wiki/Piping).
-
-`(x int) % (y int)`
-Returns the remainder of `x` when divided by `y`. Negative values of `x` produce negative return values.
-
 `(x float) * (y float)`
 Returns the product of two floating-point numbers.
 
 `(x int) * (y int)`
 Returns the product of two integers.
 
-`-(x float)`
-Returns the negation of a floating-point number.
+`(x list) >> <expression>`
+A mapping operator. For further information we direct the reader to [the entire article on piping](https://github.com/tim-hardcastle/Pipefish/wiki/Piping).
 
-`-(x int)`
-Returns the negation of an integer.
-
-`L -> <expression>`
+`(x any) -> <expression>`
 A piping operator. For further information we direct the reader to [the entire article on piping](https://github.com/tim-hardcastle/Pipefish/wiki/Piping).
 
 `(x float) - (y float)`
 Returns the difference between two floating-point numbers.
 
 `(x int) - (y int)`
-Returns the difference between two floating-point integers.
+Returns the difference between two integers.
 
 `(x single?) :: (y single?)`
 Returns a pair of which `x` is the 0-indexed element and `y` is the 1-indexed element.
 
 `(x type) / (y type)`
-
 Returns the union of the two types.
 
 ## Builtins with names
 
+(x bool) and (y bool)
+Returns `true` if both `x and `y` are true, otherwise `false`. It doesn't bother to compute `y` if x is false.
+
 `cast(x single, y type)`
-Returns a cast of a value to a given type, or an error if the type of `x` is not a clone of the type of `y. Note that this can be overloaded, like most builtins, to allow other casts where they are desirable.
+Returns a cast of a value to a given type; or an error if `y` is not a clone of the type of `x`. Note that this can be overloaded, like most builtins, to allow other casts where they are desirable.
 
 `codepoint(x rune)`
 Returns the Unicode value of the rune.
@@ -208,11 +204,17 @@ Returns a Pipefish string literal representing the given value.
 `map(x maplike)`
 Casts any value in a clone of `map` (or `map` itself) to an map, but returns an error if passed a value of any other type.
 
-`L ?> <expression>`
+`(x list) ?> <expression>`
 A filter operator. For further information we direct the reader to [the entire article on piping](https://github.com/tim-hardcastle/Pipefish/wiki/Piping).
 
 `map(x ... pair)`
 Converts a tuple of pairs into a map, so long as the keys are hashable, and returns an error otherwise.
+
+not(x bool)
+Returns the opposite of `x`.
+
+(x bool) or (y bool)
+Returns `true` if either `x or y` are true, otherwise `true`. It doesn't bother to compute `y` if x is true.
 
 `pair(x pairlike)`
 Casts any value in a clone of `pair` (or `pair` itself) to a pair, but returns an error if passed a value of any other type.
