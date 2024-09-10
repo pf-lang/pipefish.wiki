@@ -69,37 +69,3 @@ The `+` operator is not implemented for the `tuple` type, since the fact that tu
 The index and slice operators work for tuples just as for lists, as does `len`.
 
 As with all languages that implement tuples, this type is the Cinderella of the type system. It is meant to silently, invisibly pass values to and from functions. If you find yourself doing anything else with it, you should ask yourself why and then use a list instead.
-
-## `with`
-
-In Pipefish, all values are immutable. You cannot change the nth item of a list or tuple, or add a key to a map, or change the value associated with an existing key. Instead, you can ask Pipefish for a copy of the list/map/tuple with an element or elements changed. Let's demonstrate in the REPL.
-
-```
-→ ["a", "b", "c", ["d", "e"]] with 1::"x"         
-[a, x, c, [d, e]]
-→ ["a", "b", "c", ["d", "e"]] with 1::"x", 2::"y" 
-[a, x, y, [d, e]]
-→ 
-```
-
-Or by using a list of indexes, you can copy-and-change an element of an element, etc:
-
-```
-→ ["a", "b", "c", ["d", "e"]] with [3, 1]::"z"    
-[a, b, c, [d, z]]     
-→                                                                                  →
-```
-
-## `without`
-
-The `without` operator for maps returns a copy of the map with the given key or keys removed. 
-
-```
-→ map(1::"a", 2::"b", 3::"c") without 2 
-map (1::a, 3::c)
-→ map(1::"a", 2::"b", 3::"c") without 1, 3 
-map (2::b)
-→
-```
-
-No error is returned if the key is not in the map: Pipefish consistently treats deletion as an idempotent operation.
