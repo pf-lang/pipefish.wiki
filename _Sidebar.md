@@ -13,6 +13,7 @@
     * [Simple types](https://github.com/tim-hardcastle/Pipefish/wiki/Simple-types)
     * [Container types](https://github.com/tim-hardcastle/Pipefish/wiki/Container-types)
     * [Structs](https://github.com/tim-hardcastle/Pipefish/wiki/Structs)
+    * [With and without](https://github.com/tim-hardcastle/Pipefish/wiki/With-and-without)
     * [Enums](https://github.com/tim-hardcastle/Pipefish/wiki/Enums)
     * [Abstract types](https://github.com/tim-hardcastle/Pipefish/wiki/Abstract-types)
     * [Clone types](https://github.com/tim-hardcastle/Pipefish/wiki/Clone-types)
