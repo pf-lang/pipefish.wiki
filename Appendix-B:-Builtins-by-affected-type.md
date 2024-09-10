@@ -1,6 +1,6 @@
 **Note:** we have interpreted the term "builtin" very broadly in this appendix and included many things that are properly speaking special forms; but we have excluded [`for` loops](https://github.com/tim-hardcastle/Pipefish/wiki/For-loops), [`with` and `without`](https://github.com/tim-hardcastle/Pipefish/wiki/With-and-without), and the various [piping](https://github.com/tim-hardcastle/Pipefish/wiki/Piping) operators, except by giving links to extended articles here and in the appropriate places below rather than attempting a precis.
 
-## any or many types
+## Any or many types
 
 These are generally applicable functions such as `string` and `type`.
 
@@ -16,13 +16,24 @@ Returns a Pipefish string literal representing the given value, e.g. `literal 2 
 `type(x any)`
 Returns the type of the given value.
 
-`string`(x any)`
+`string(x any)`
 Converts a value to a string representation which is prettier than a literal but therefore is not in fact a literal. Can be recursively overloaded.
 
 `literal(x any)`
 Returns a Pipefish string literal representing the given value, e.g. `literal 2 * 2` returns `"4"`
 
-## clone types
+## Bool
+
+(x bool) and (y bool)
+Returns `true` if both `x and `y` are true, otherwise `false`. It doesn't bother to compute `y` if x is false.
+
+not(x bool)
+Returns the opposite of `x`.
+
+(x bool) or (y bool)
+Returns `true` if either `x or y` are true, otherwise `true`. It doesn't bother to compute `y` if x is true.
+
+## Clone types
 
 `cast(x single, y type)`
 Returns a cast of a value to a given type; or an error if `y` is not a clone of the type of `x`. Note that this can be overloaded, like most builtins, to allow other casts where they are desirable.
@@ -30,12 +41,12 @@ Returns a cast of a value to a given type; or an error if `y` is not a clone of 
 `<name of clone type>(x <base type>)`
 A constructor for each clone type.
 
-## enum types
+## Enum types
 
 `(x <any enum type>)[(y int)]`
 Returns the `y`-indexed element of the type, counting as usual from `0`, or an error if this element does not exist.
 
-## errors
+## Errors
 
 `error(x string)`
 Returns an error with the given error text.
@@ -46,7 +57,7 @@ Returns a value of type `Error` having fields `errorCode` and `errorMessage` if 
 `valid(x single?/tuple/error)`
 Returns `true` if the value is not a error; `false` if it is.
 
-## floats
+## Floats
 
 `(x float) + (y float)`
 Returns the sum of two floating-point numbers.
@@ -81,7 +92,7 @@ Converts any integer to a float.
 `float(x string)`
 Converts a string to a float if the string is indeed a valid representation of a float, and returns an error otherwise.
 
-## ints
+## Ints
 
 `(x int) + (y int)`
 Returns the sum of two integers.
@@ -116,12 +127,12 @@ Converts a string to a float if the string is indeed a valid representation of a
 `int(x float)`
 Converts a float to an integer
 
-## labels
+## Labels
 
 `label(x string)`
 Converts the given string to the label, if the label exists.
 
-## lists
+## Lists
 
 `(x list) + (y list)`
 Returns the concatenation of two lists.
@@ -150,7 +161,7 @@ A filter operator. For further information we direct the reader to [the entire a
 `(x list) with (y ... pair)`
 For this we refer the reader to [the entire page on the `with` and `without` operators](https://github.com/tim-hardcastle/Pipefish/wiki/With-and-without), as they cannot be briefly summarized.
 
-## maps
+## Maps
 
 `(x maplike)[(y single?)]`
 Returns the value in the map indexed by the key `y`, or an error if the key does not exist.
@@ -167,7 +178,7 @@ Converts a tuple of pairs into a map, so long as the keys are hashable, and retu
 `(x map) with (y ... single?)`
 For this we refer the reader to [the entire page on the `with` and `without` operators](https://github.com/tim-hardcastle/Pipefish/wiki/With-and-without), as they cannot be briefly summarized.
 
-## pairs
+## Pairs
 
 `(x pair)[(y int)]`
 Returns the `y`-indexed element of the pair, where `y` must be `0` or `1`, and an error if it isn't.
@@ -178,7 +189,7 @@ Returns a pair of which `x` is the 0-indexed element and `y` is the 1-indexed el
 `pair(x pairlike)`
 Casts any pairlke value to a pair, but returns an error if passed a value of any other type.
 
-## runes
+## Runes
 
 `(x rune) + (y rune)`
 Returns the concatenation of two runes as a string.
@@ -195,7 +206,7 @@ Returns the Unicode value of the rune.
 `rune(x int)`
 Returns a rune corresponding to the given codepoint.
 
-## sets
+## Sets
 
 `(x single?) in (y set)`
 Returns `true` if the list contains the given element and `false` otherwise.
@@ -212,7 +223,7 @@ Casts any value in a clone of `set` (or `set` itself) to a pair, but returns an 
 `set(x ... single?)`
 Converts a tuple to a set containing the same elements.
 
-## strings
+## Strings
 
 `(x rune) + (y string)`
 Returns the result of prepending a rune to a string.
@@ -238,7 +249,7 @@ Converts a value to a string representation which is prettier than a literal but
 `literal(x any)`
 Returns a Pipefish string literal representing the given value, e.g. `literal 2 * 2` returns `"4"`
 
-## struct types
+## Struct types
 
 `(x <any struct type>)[(y label)]`
 Returns the value in the struct indexed by the label `y`, or an error if the key does not exist.
@@ -255,7 +266,7 @@ A long-for constructor of a struct. See the [the page on structs](https://github
 `(x struct) with (y ... single?)`
 For this we refer the reader to [the entire page on the `with` and `without` operators](https://github.com/tim-hardcastle/Pipefish/wiki/With-and-without), as they cannot be briefly summarized.
 
-## tuples
+## Tuples
 
 `(x tuple)[(y int)]`
 Returns the `y`-indexed element of the tuple, counting as usual from `0`, or an error if this element does not exist.
@@ -281,7 +292,7 @@ Coverts a sequence of values to a tuple. Useful for constructing tuples of one e
 `tuple(x tuple)`
 Converts a tuple to the same tuple.
 
-the `type` type
+## The `type` type
 
 `(x type) / (y type)`
 Returns the union of the two types.
