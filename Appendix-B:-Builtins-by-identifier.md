@@ -257,7 +257,6 @@ Returns the type `varchar(x)`.
 
 - `(x list) with (y ... pair)`
 - `(x map) with (y ... single?)`
-- `(x struct) with (y ... single?)`
 - `(x type) with (y ... single?)`
 - `(x map) without (y ... single?)`
 For these we refer the reader to [the entire page on these operators](https://github.com/tim-hardcastle/Pipefish/wiki/With-and-without), as they cannot be briefly summarized.
