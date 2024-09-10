@@ -7,30 +7,24 @@ These are generally applicable functions such as `string` and `type`.
 `(x any) -> <expression>`
 A piping operator. For further information we direct the reader to [the entire article on piping](https://github.com/tim-hardcastle/Pipefish/wiki/Piping).
 
-`for <and various forms of expression following it>`
-For this we direct the reader to [the entire article on for loops](https://github.com/tim-hardcastle/Pipefish/wiki/For-loops).
-
 `literal(x any)`
 Returns a Pipefish string literal representing the given value, e.g. `literal 2 * 2` returns `"4"`
-
-`type(x any)`
-Returns the type of the given value.
 
 `string(x any)`
 Converts a value to a string representation which is prettier than a literal but therefore is not in fact a literal. Can be recursively overloaded.
 
-`literal(x any)`
-Returns a Pipefish string literal representing the given value, e.g. `literal 2 * 2` returns `"4"`
+`type(x any)`
+Returns the type of the given value.
 
 ## Bool
 
-(x bool) and (y bool)
+`(x bool) and (y bool)`
 Returns `true` if both `x and `y` are true, otherwise `false`. It doesn't bother to compute `y` if x is false.
 
-not(x bool)
+`not(x bool)`
 Returns the opposite of `x`.
 
-(x bool) or (y bool)
+`(x bool) or (y bool)`
 Returns `true` if either `x or y` are true, otherwise `true`. It doesn't bother to compute `y` if x is true.
 
 ## Clone types
