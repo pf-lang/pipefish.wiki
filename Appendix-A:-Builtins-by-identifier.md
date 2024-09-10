@@ -1,10 +1,8 @@
-## Appendix A: Builtins by identifier
-
 **Note:** we have interpreted the term "builtin" very broadly in this appendix and included many things that are properly speaking special forms; but we have excluded [`for` loops](https://github.com/tim-hardcastle/Pipefish/wiki/For-loops), [`with` and `without`](https://github.com/tim-hardcastle/Pipefish/wiki/With-and-without), and the various [piping](https://github.com/tim-hardcastle/Pipefish/wiki/Piping) operators, except by giving links to extended articles here and in the appropriate places below rather than attempting a precis.
 
 ## Builtins with symbols
 
-These are arranged in alphabetic order of how someone might describe them in words, e.g. addition comes before division because "a" comes before "d".
+**Note:** these are arranged in alphabetic order of how someone might describe them in words, e.g. addition comes before division because "a" comes before "d".
 
 `(x float) + (y float)`
 Returns the sum of two floating-point numbers.
