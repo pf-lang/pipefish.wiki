@@ -100,6 +100,9 @@ Returns the product of two integers.
 `(x list) >> <expression>`
 A mapping operator. For further information we direct the reader to [the entire article on piping](https://github.com/tim-hardcastle/Pipefish/wiki/Piping).
 
+`(x int) % (y int)`
+Returns the modulus of two integers, or an error if the divisor is zero. The result is negative if the dividend is negative.
+
 `(x any) -> <expression>`
 A piping operator. For further information we direct the reader to [the entire article on piping](https://github.com/tim-hardcastle/Pipefish/wiki/Piping).
 
