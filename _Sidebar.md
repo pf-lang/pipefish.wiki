@@ -62,5 +62,5 @@
     * [Client setup and use](https://github.com/tim-hardcastle/Pipefish/wiki/Client-setup-and-use)
     * [Access management](https://github.com/tim-hardcastle/Pipefish/wiki/Access-management)
 * [Appendices](https://github.com/tim-hardcastle/Pipefish/wiki/Appendices)
-    * [Appendix A: Builtins by identifier](https://github.com/tim-hardcastle/Pipefish/wiki/Appendix-B:-Builtins-by-identifier)
-    * [Appendix B: Builtins by affected type](https://github.com/tim-hardcastle/Pipefish/wiki/Appendix-B:-Builtins-by-affected-type)
+    * [Appendix A: Builtins by affected type](https://github.com/tim-hardcastle/Pipefish/wiki/Appendix-A:-Builtins-by-affected-type)
+    * [Appendix B: Builtins by identifier](https://github.com/tim-hardcastle/Pipefish/wiki/Appendix-B:-Builtins-by-identifier)
