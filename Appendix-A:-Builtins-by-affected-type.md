@@ -243,7 +243,7 @@ Returns the substring of the list from and including `y` up to and excluding `z`
 `len(x stringlike)`
 Returns the length of a string or a clone of `string`.
 
-`string`(x any)`
+`string(x any)`
 Converts a value to a string representation which is prettier than a literal but therefore is not in fact a literal. Can be recursively overloaded.
 
 `literal(x any)`
