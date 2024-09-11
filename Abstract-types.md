@@ -30,7 +30,7 @@ Number = int/float
 
 While concrete types are nominal, abstract types are structural: an abstract type really is just a set of concrete types, and any two abstract types with the same underlying set are the same.
 
-Abstract types can be constructed "on the fly", e.g. `42 in int/float` is a valid expression. On the other hand abstract types must be defined in the `newtype` section before they can be used in function signatures: this will be changed in a future version but is not a high priority.
+Abstract types can be constructed "on the fly", e.g. `42 in int/float` is a valid expression. On the other hand abstract types must be defined in the `newtype` section before they can be used in function signatures, rather than you being able to define `foo(x int/string)`: this will be changed in a future version but is not a high priority.
 
 ## `varchar`
 
