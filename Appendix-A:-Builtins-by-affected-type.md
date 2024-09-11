@@ -1,8 +1,6 @@
 **Note:** we have interpreted the term "builtin" very broadly in this appendix and included many things that are properly speaking special forms; but we have excluded [`for` loops](https://github.com/tim-hardcastle/Pipefish/wiki/For-loops), [`with` and `without`](https://github.com/tim-hardcastle/Pipefish/wiki/With-and-without), and the various [piping](https://github.com/tim-hardcastle/Pipefish/wiki/Piping) operators, except by giving links to extended articles here and in the appropriate places (if any) below rather than attempting a precis.
 
-## Any or many types
-
-These are generally applicable functions such as `string` and `type`.
+## Builtins that act on all or most types
 
 `(x any) == (y any)`
 Returns `true` if the values are the same, `false` if they are different but of the same concrete type, and will return an error if the types are different. `any` in the given type signature is a slight exaggeration: errors and functions can't be compared.
