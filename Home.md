@@ -11,4 +11,4 @@ This manual will teach you how to write Pipefish and how to use its development 
 
 ## Our mascot, René the pipefish
 
-<img align="left" width="250" src="https://github.com/tim-hardcastle/Pipefish/blob/main/docs/Rene.png">
+<img align="left" width="150" src="https://github.com/tim-hardcastle/Pipefish/blob/main/docs/Rene.png">
