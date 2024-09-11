@@ -23,13 +23,13 @@ Returns the type of the given value.
 ## Bool
 
 `(x bool) and (y bool)`
-Returns `true` if both `x and `y` are true, otherwise `false`. If x is false, `x` is not computed.
+Returns `true` if both `x` and `y` are true, otherwise `false`. If `x` is `false`, `y` is not computed.
 
 `not(x bool)`
 Returns the opposite of `x`.
 
 `(x bool) or (y bool)`
-Returns `true` if either `x or y` are true, otherwise `true`. If `x` is `true`, `y` is not computed.
+Returns `true` if either `x` or `y` (or both) is true, otherwise `false`. If `x` is `true`, `y` is not computed.
 
 For the behavior of the conditional  `:` and `;`/`newline` operators, see the main article on [Functions and commands](https://github.com/tim-hardcastle/Pipefish/wiki/Functions-and-commands).
 
