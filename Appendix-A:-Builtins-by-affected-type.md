@@ -3,16 +3,16 @@
 ## Builtins that act on all or most types
 
 `(x any) == (y any)`
-Returns `true` if the values are the same, `false` if they are different but of the same concrete type, and will return an error if the types are different. `any` in the given type signature is a slight exaggeration: errors and functions can't be compared.
+Returns `true` if the values are the same, `false` if they are different but of the same concrete type, and will return an error if the types are different, or if they are the same but are either `func`, or `error`.
 
 `(x any) != (y any)`
-Returns `true` if the values are the same, `false` if they are different but of the same concrete type, and will return an error if the types are different. `any` in the given type signature is a slight exaggeration: errors and functions can't be compared.
+The opposite of the previous operator.
 
 `(x any) -> <expression>`
 A piping operator. For further information we direct the reader to [the entire article on piping](https://github.com/tim-hardcastle/Pipefish/wiki/Piping).
 
 `literal(x any)`
-Returns a Pipefish string literal representing the given value, e.g. `literal 2 * 2` returns `"4"`
+Returns a Pipefish string literal representing the given value, e.g. `literal 2 * 2` returns `"4"`.
 
 `string(x any)`
 Converts a value to a string representation which is prettier than a literal but therefore is not in fact a literal. Can be recursively overloaded to make it still prettier.
@@ -23,13 +23,13 @@ Returns the type of the given value.
 ## Bool
 
 `(x bool) and (y bool)`
-Returns `true` if both `x and `y` are true, otherwise `false`. It doesn't bother to compute `y` if x is false.
+Returns `true` if both `x and `y` are true, otherwise `false`. If x is false, `x` is not computed.
 
 `not(x bool)`
 Returns the opposite of `x`.
 
 `(x bool) or (y bool)`
-Returns `true` if either `x or y` are true, otherwise `true`. It doesn't bother to compute `y` if x is true.
+Returns `true` if either `x or y` are true, otherwise `true`. If `x` is `true`, `y` is not computed.
 
 For the behavior of the conditional  `:` and `;`/`newline` operators, see the main article on [Functions and commands](https://github.com/tim-hardcastle/Pipefish/wiki/Functions-and-commands).
 
