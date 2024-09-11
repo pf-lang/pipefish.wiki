@@ -3,7 +3,7 @@
 ## Builtins that act on all or most types
 
 `(x any) == (y any)`
-Returns `true` if the values are the same, `false` if they are different but of the same concrete type, and will return an error if the types are different, or if they are the same but are either `func`, or `error`.
+Returns `true` if the values are the same, `false` if they are different but of the same concrete type, and will return an error if the types are different, or if they are the same but are either `func` or `error`.
 
 `(x any) != (y any)`
 The opposite of the previous operator.
