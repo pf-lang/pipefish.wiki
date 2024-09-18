@@ -141,3 +141,25 @@ palindrome(s string) :
         else : 
             continue
 ```
+
+## The 'given' block
+
+Like a function or a lambda, a `for` loop can have a `given` block of local variables. For example, this converts integers to Roman numerals. The variables `textToUse` and `numberToUse` are local to the loop.
+
+```
+const
+
+ROMAN_NUMERALS = ["M"::1000, "D"::500, "C"::100, "L"::50, "X"::10, "IX"::9, "V"::5, "IV"::4, "I"::1]
+
+def 
+
+string(i int) :
+    first from result, number = "", i for number > 0 :
+        result + textToUse, number - numberToUse
+    given :
+        textToUse, numberToUse = from t, n = "", -1 for _::p = range ROMAN_NUMERALS :
+            p[1] <= number :
+                break p[0], p[1]
+            else :
+                continue
+```
