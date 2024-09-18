@@ -142,7 +142,7 @@ palindrome(s string) :
             continue
 ```
 
-## The 'given' block
+## The `given` block
 
 Like a function or a lambda, a `for` loop can have a `given` block of local variables. For example, this converts integers to Roman numerals. The variables `textToUse` and `numberToUse` are local to the loop.
 
