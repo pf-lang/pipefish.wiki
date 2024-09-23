@@ -25,11 +25,11 @@ me = CatOwner("Tim", myCat)
 myField = name
 ```
 
-The struct type is defined in the `newtype` section of the script, as for example `Person = struct(name string, age int)`. This creates the `Person` type and specifies the types of its fields. It also supplies us with a "short constructor" of the form `Person <name>, <age>`, and a "long constructor" of the form `Person with name::<name>, age::<age>`, where the fields come in any order.
+The struct type is defined in the `newtype` section of the script, as for example `Person = struct(name string, age int)`. This creates the `Person` type and specifies the types of its fields. It also supplies us with a "short constructor" of the form `Person <name>, <age>`, and a "long constructor" of the form `Person with name::<name>, age::<age>`, where the fields come in any order. As we will see later on, functions can be overloaded, and this includes the short constructor.
 
 User-defined types should be named in `PascalCase`.
 
-Let's demonstrate in the REPL that it does what you think it would do.
+Let's demonstrate in the REPL that the script above does what you think it would do.
 
 ```
 → hub run "examples/struct.pf" as "Struct" 
