@@ -2,7 +2,7 @@ In this page we will discuss the `struct` type, its constructors, and its operat
 
 ## Defining structs
 
-As an example, consider the file `examples/struct.pf".
+As an example, consider the file `examples/struct.pf`.
 
 ```
 newtype
