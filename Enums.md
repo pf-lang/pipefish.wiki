@@ -14,7 +14,7 @@ Card = struct(value Value, suit Suit)
 
 def
 
-isBlack(suit Suit) : suit in {CLUBS, SPADES}
+isBlack(suit Suit) : suit in set CLUBS, SPADES
 
 isBlack(card Card) : isBlack(card[suit])
 ```
