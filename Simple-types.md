@@ -20,7 +20,7 @@ And of course there are the `==` and `!=` operators, as discussed [here](https:/
 
 The `float64` type contains decimal numbers: `6.5`, `-9.33`, `3.141592`, etc.
 
-Its operations are `+`, `-`, `*`, `/`, `<`, `>`, `<=` and `>=` all of which work as you'd expect.
+Its operations are `+`, `-`, `*`, `/`, `<`, `>`, `<=` and `>=`, all of which work as you'd expect.
 
 Mixing the arithmetic of integers and floating-point numbers will result in an error. We will see how to avoid this in the [page on type conversion](https://github.com/tim-hardcastle/Pipefish/wiki/Type-conversion-and-reflection).
 
