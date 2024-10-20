@@ -2,7 +2,7 @@ The `unicode` library in Pipefish wraps around the [standard `unicode` library](
 
 Besides that:
 
-* The `To` function has been renamed `toCase`, and takes an enum of type Case as its first parameter.
+* The `To` function has been renamed `toCase`, and takes an enum of type `Case` as its first parameter.
 
 * The `In` and `Is` and `IsOneOf` functions have been amalgamated into single function `isIn` which as its second parameter takes a varargs of pairs specifying lower and upper bounds, e.g.  `unicode.isIn r, 64::91, 97::123` wil test if the rune `r` is in the alphabetical part of ASCII. As always, ranges include the smaller value and exclude the larger.
 
