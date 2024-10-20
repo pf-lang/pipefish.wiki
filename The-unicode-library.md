@@ -21,7 +21,7 @@ def
 * `isControl(r rune) -> bool`
 * `isDigit(r rune) -> bool`
 * `isGraphic(r rune) -> bool`
-* `isIn(r rune, bounds ... pair) : 
+* `isIn(r rune, bounds ... pair) -> bool` 
 * `isLetter(r rune) -> bool`
 * `isLower(r rune) -> bool`
 * `isMark(r rune) -> bool`
@@ -33,7 +33,7 @@ def
 * `isTitle(r rune) -> bool`
 * `isUpper(r rune) -> bool`
 * `simpleFold(r rune) -> rune`
-* `toCase(c Case, r rune) -> rune` : 
+* `toCase(c Case, r rune) -> rune`
 * `toLower(r rune) -> rune`
 * `toTitle(r rune) -> rune`
 * `toUpper(r rune) -> rune`
