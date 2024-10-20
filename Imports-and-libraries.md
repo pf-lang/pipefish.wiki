@@ -37,7 +37,7 @@ Producing the standard libraries is a matter of wrapping Pipefish functions arou
 
 [A `world` library](https://github.com/tim-hardcastle/Pipefish/wiki/Basic-IO) for performing basic IO, file handling, and [SQL interop](https://github.com/tim-hardcastle/Pipefish/wiki/SQL-interop), is imported into every script automatically.
 
-Besides `world`, this version of Pipefish comes with six importable libraries: `fmt`, `math`, `path`, `regexp`, `strings`, and `time`. These are imported with their bare name rather than a filepath.
+Besides `world`, this version of Pipefish comes with seven standard libraries (with more to come!): `fmt`, `math`, `path`, `regexp`, `strings`, `time`, and `unicode`. These are imported with their bare name rather than a filepath.
 
 The following pages are in this section:
 
@@ -47,3 +47,4 @@ The following pages are in this section:
 * [The `regexp` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-regexp-library)
 * [The `strings` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-strings-library)
 * [The `time` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-time-library)
+* [The `unicode` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-unicode-library)
