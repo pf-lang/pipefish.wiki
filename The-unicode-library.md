@@ -14,10 +14,6 @@ Case = enum UPPER_CASE, LOWER_CASE, TITLE_CASE, MAX_CASE
 
 ... and a collection of functions with signatures as follows:
 
-Case = enum UPPER_CASE, LOWER_CASE, TITLE_CASE, MAX_CASE
-
-def
-
 * `isControl(r rune) -> bool`
 * `isDigit(r rune) -> bool`
 * `isGraphic(r rune) -> bool`
