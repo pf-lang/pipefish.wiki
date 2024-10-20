@@ -38,6 +38,7 @@
     * [The regexp library](https://github.com/tim-hardcastle/Pipefish/wiki/The-regexp-library)
     * [The strings library](https://github.com/tim-hardcastle/Pipefish/wiki/The-strings-library)
     * [The time library](https://github.com/tim-hardcastle/Pipefish/wiki/The-time-library)
+    * [The `unicode` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-unicode-library)
 * [Encapsulation](https://github.com/tim-hardcastle/Pipefish/wiki/Encapsulation)
 * [Imperative Pipefish](https://github.com/tim-hardcastle/Pipefish/wiki/Imperative-Pipefish)
     * [Global variables](https://github.com/tim-hardcastle/Pipefish/wiki/Global-variables)
