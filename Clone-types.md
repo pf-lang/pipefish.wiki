@@ -6,7 +6,7 @@ newtype UID = clone int
 apples = clone int
 oranges = clone int
 
-fruit = abstract apples/oranges
+Fruit = abstract apples/oranges
 ```
 
 Cloneable types are `float`, `int`, `list`, `map`, `pair`, `set`, and `string`. Every clone, together with its parent, belongs to an abstract type called `<base type>like`, e.g. `intlike`, `maplike`.
@@ -46,12 +46,12 @@ An operation which you don't request may of course still be overloaded. This all
 ```
 newtype
 
-vec = clone list
+Vec = clone list
 
 def
 
-(v vec) + (w vec) :
-    vec from z = [] for i::x = range v :
+(v Vec) + (w Vec) :
+    Vec from z = [] for i::x = range v :
         z + [x + w[i]]
 ```
 
