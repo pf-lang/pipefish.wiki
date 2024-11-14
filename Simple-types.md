@@ -16,9 +16,9 @@ There are also the comparison operators `<`, `>`, `<=` and `>=`, which work as y
 
 And of course there are the `==` and `!=` operators, as discussed [here](https://github.com/tim-hardcastle/Pipefish/wiki/The-type-system#note-on-equality-and-comparison), but as these are defined for nearly every type we will take their existence for granted from now on.
 
-## `float64`
+## `float`
 
-The `float64` type contains decimal numbers: `6.5`, `-9.33`, `3.141592`, etc.
+The `float` type contains decimal numbers: `6.5`, `-9.33`, `3.141592`, etc.
 
 Its operations are `+`, `-`, `*`, `/`, `<`, `>`, `<=` and `>=`, all of which work as you'd expect.
 
