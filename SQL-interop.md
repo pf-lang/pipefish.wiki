@@ -32,7 +32,7 @@ Having done that, the hub assumes by default that a service trying to talk to SQ
 An example is given in `examples/sql.pf`. The following definitions and commands are only excerpts from that file, which you should look at in full.
 
 ```
-def
+newtype
 
 Person = struct(name varchar(32), age int) 
 
