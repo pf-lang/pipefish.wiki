@@ -56,9 +56,7 @@ But if we use `` `strings with backticks` `` then these sequences are unescaped.
 
 Strings can be added together with the `+` operator: `"mac" + "hine"` evaluates to `"machine"`.
 
-The `len` function returns the length of a string.
-
-The elements of a string can be indexed, starting at `0`: i.e. `"Pipefish"[0]` is `"C"` and "Pipefish"[4] is `"m"`    
+The `len` function returns the length of a string. 
 
 A "slice" can be taken out of a string: `"Pipefish"[1::4]` evaluates to `"ipe"`
 
