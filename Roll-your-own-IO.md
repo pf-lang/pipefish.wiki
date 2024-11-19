@@ -5,7 +5,7 @@ In fact, most of Pipefish's IO is presently implemented that way, in a library c
 ```
 import
 
-gocode "os"
+golang "os"
 ```
 
 ... and we write a tiny Pipefish function ...
@@ -18,7 +18,7 @@ get (x ref) from (fileAccess FileExists) :
 ... which wraps around an almost equally tiny Go function:
 
 ```
-goFileExists(fname string) : gocode {
+goFileExists(fname string) : golang {
     _, err := os.Stat(fname)
     return err == nil
 }
