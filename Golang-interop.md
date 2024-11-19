@@ -9,12 +9,12 @@ Let's ignore the part about imports for now and look at the first function in th
 ```
 def
 
-fancy (s string) : gocode {
+fancy (s string) : golang {
     return "**" + s + "**"
 }
 ```
 
-This has its signature written in Pipefish, but its body written in Go. Think of the `gocode` keyword as a `:`-to-`{` converter!
+This has its signature written in Pipefish, but its body written in Go. Think of the `golang` keyword as a `:`-to-`{` converter!
 
 Such a function needs to have the types of its parameters specified. If `string` was left out of the example above, it wouldn't work. Go is a static language: it needs to know what type it's getting.
 
@@ -22,10 +22,10 @@ There is no need to specify return types. What the function returns is a Pipefis
 
 ## Pure Go functions
 
-In addition, you may want to write helper functions that are entirely in Go. You can do this by writing a block beginning with `gocode` and delimited by braces:
+In addition, you may want to write helper functions that are entirely in Go. You can do this by writing a block beginning with `golang` and delimited by braces:
 
 ```
-gocode {
+golang {
     func double(x int) int {
         return 2 * x
     }
@@ -39,14 +39,14 @@ Now let's look at the `import` section at the top of the example script. We need
 ```
 import
 
-gocode "errors"
-gocode "strings"
+golang "errors"
+golang "strings"
 ```
 
 Importing `strings` allows us to write the second example function in `examples/go.pf`: 
 
 ```
-contains(haystack, needle string) : gocode {
+contains(haystack, needle string) : golang {
     return strings.Contains(haystack, needle)
 }
 ```
