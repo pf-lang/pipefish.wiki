@@ -56,9 +56,9 @@ Having done that, we can then write:
 contains(haystack, needle string) : golang {
     return strings.Contains(haystack, needle)
 }
+```
 
 You will see from this example that it is very easy to wrap a Pipefish library around a Golang library.
-```
 
 ## Automagical type sharing
 
@@ -85,3 +85,5 @@ dragonFight(x, y Dragon) : golang {
 	return y.Color
 }
 ```
+
+Note that the names of the fields of the `Dragon` struct are capitalized in the Go code, so that they can be exported.
