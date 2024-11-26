@@ -1,24 +1,32 @@
 Pipefish is implemented in Go, and so has features for interoperating with Go that are different from the more generic ways in which you can interoperate with other languages.
 
-The basic idea is that you can write the signature of a function in Pipefish, and then use the `gocode` keyword to write the body of the function/command in Go. The same keyword allows you to import a Go library. An example is given in `examples/go.pf`; the rest of this page will consist mainly of talking through it a bit at a time.
+The basic idea is that you can write the signature of a function in Pipefish, and then use the `gocode` keyword to write the body of the function/command in Go. The same keyword allows you to import a Go library.
+
+
 
 ## A Pipefish function with a Golang body.
 
-Let's ignore the part about imports for now and look at the first function in the `def` section:
+Consider for example the following function:
 
 ```
 def
 
-fancy (s string) : golang {
-    return "**" + s + "**"
+fib(n int) : golang {
+	var a, b int
+	b = 1
+	for i := 0; i < n; i++ {
+		a += b
+		a, b = b, a
+	}
+	return a
 }
 ```
 
 This has its signature written in Pipefish, but its body written in Go. Think of the `golang` keyword as a `:`-to-`{` converter!
 
-Such a function needs to have the types of its parameters specified. If `string` was left out of the example above, it wouldn't work. Go is a static language: it needs to know what type it's getting.
+Such a function needs to have the types of its parameters specified. If `int` was left out of the example above, it wouldn't work. Go is a static language: it needs to know what type it's getting.
 
-There is no need to specify return types. What the function returns is a Pipefish value, and Pipefish is a dynamic language.
+There is no need to specify return types (though as usual you can). What the function returns is a Pipefish value, and Pipefish is a dynamic language.
 
 ## Pure Go functions
 
@@ -34,23 +42,46 @@ golang {
 
 ## Importing from Go
 
-Now let's look at the `import` section at the top of the example script. We need the `strings` and `errors` libraries from Go for the examples coming up next:
+We can import from Go in the `import` section of a script just by prefixing the `golang` keyword to whatever we want to import. For example Pipefish's own `strings` library begins with:
 
 ```
 import
 
-golang "errors"
 golang "strings"
 ```
 
-Importing `strings` allows us to write the second example function in `examples/go.pf`: 
+Having done that, we can then write: 
 
 ```
 contains(haystack, needle string) : golang {
     return strings.Contains(haystack, needle)
 }
+
+You will see from this example that it is very easy to wrap a Pipefish library around a Golang library.
 ```
 
-## `raw`
+## Automagical type sharing
 
-Because Pipefish is implemented in Go, you can use the `raw` suffix to pass to the Go routine Pipefish's internal representation of the value in question. **Note** that you should _not_ use this feature until Pipefish's `values` module has a stable API. This is not yet the case.
+If a function with a Golang body refers to a user-defined type in its signature, then the Go code will be able to use this type. This is true even if the reference is implicit, i.e. if the type is of a field of a struct mentioned in the signature, etc. To explain by example, if we have types declared as follows:
+
+```
+newtype
+
+Dragon = struct(name string, color Color, temperature Temperature)
+Color = enum RED, GREEN, GOLD, BLACK
+Temperature = clone int
+```
+
+... then the following function will work: the Go code will know about the `Dragon` and `Color` and `Temperature` types, and the result of the function will be a Pipefish value of type `Color`.
+
+```
+def
+
+// Returns the color of the hottest dragon.
+dragonFight(x, y Dragon) : golang {
+	if x.Temperature >= y.Temperature {
+		return x.Color
+	}
+	return y.Color
+}
+```
