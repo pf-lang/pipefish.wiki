@@ -22,7 +22,7 @@ fib(n int) : golang {
 }
 ```
 
-This has its signature written in Pipefish, but its body written in Go. Think of the `golang` keyword as a `:`-to-`{` converter!
+This has its signature written in Pipefish, but its body written in Go. Think of the `golang` keyword as a `:`-to-`{` converter.
 
 Such a function needs to have the types of its parameters specified. If `int` was left out of the example above, it wouldn't work. Go is a static language: it needs to know what type it's getting.
 
