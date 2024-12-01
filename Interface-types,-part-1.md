@@ -19,7 +19,7 @@ Foobarable = interface :
     bar(x self) -> bool
 ```
 
-Besides just defining abstract types they play another role, but we will discuss this in a later page, after we have introduced modules.
+Besides just defining abstract types they play another role, but we will discuss this on [a later page](https://github.com/tim-hardcastle/Pipefish/wiki/Interface-types,-part-1), after we have introduced modules.
 
 ##The built-in interfaces
 
