@@ -7,6 +7,7 @@ You may find it a little different from what you are used to, because it represe
 * [Structs](https://github.com/tim-hardcastle/Pipefish/wiki/Structs)
 * [Enums](https://github.com/tim-hardcastle/Pipefish/wiki/Enums)
 * [Abstract types](https://github.com/tim-hardcastle/Pipefish/wiki/Abstract-types)
+* [Interface types, part 1](https://github.com/tim-hardcastle/Pipefish/wiki/Interface-types,-part-1)
 * [Clone types](https://github.com/tim-hardcastle/Pipefish/wiki/Clone-types)
 * [Type system diagram](https://github.com/tim-hardcastle/Pipefish/wiki/Type-system-diagram)
 * [Type conversion and reflection](https://github.com/tim-hardcastle/Pipefish/wiki/Type-conversion-and-reflection)
