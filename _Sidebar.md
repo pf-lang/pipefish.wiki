@@ -55,6 +55,7 @@
     * [Golang interop](https://github.com/tim-hardcastle/Pipefish/wiki/Golang-interop)
     * [Roll your own IO](https://github.com/tim-hardcastle/Pipefish/wiki/Roll-your-own-IO)
     * [Snippets](https://github.com/tim-hardcastle/Pipefish/wiki/Snippets)
+    * [Embedding Pipefish in Go](https://github.com/tim-hardcastle/Pipefish/wiki/Embedding-Pipefish-in-Go)
 * [Developing in Pipefish](https://github.com/tim-hardcastle/Pipefish/wiki/Developing-in-Pipefish)
     * [Managing services](https://github.com/tim-hardcastle/Pipefish/wiki/Managing-services)
     * [Dealing with errors](https://github.com/tim-hardcastle/Pipefish/wiki/Dealing-with-errors)
