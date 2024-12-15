@@ -10,3 +10,26 @@ The `pf.BLING` type (or pseudotype) in Pipefish is not something you will have s
 
 The `pf.UNDEFINED_TYPE` is the null element of `pf.Type` and as such is the type of the `Value` returned if the `Do` method of a service returns a non-null error.
 
+At present these types are not entirely stable. Use at your own risk.
+
+| `pf.Type` | Go type |
+| --- | --- |
+| `UNDEFINED_TYPE` | `nil` |
+| `OK` | nil |
+| `TUPLE` | `[]pf.Value` |
+| `ERROR` | `*pf.Error` |
+| `NULL` | `nil` |
+| `INT` | `int` |
+| `BOOL` | `bool` |
+| `STRING` | `string` |
+| `RUNE` | `rune` |
+| `FLOAT | `float64` |
+| `PAIR` | `[]pf.Values` |
+| `LIST` | `[]pf.Values` |
+| `Map` | `pf.Map` |
+| `Set` | `pf.Set` |
+| any struct | `[]values.Value` |
+| any enum | `int` |
+| any clone | the same as its parent |
+
+
