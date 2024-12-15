@@ -28,8 +28,38 @@ At present these types are not entirely stable. Use at your own risk.
 | `LIST` | `pf.List` |
 | `MAP` | `pf.Map` |
 | `SET` | `pf.Set` |
+| `LABEL` | `string` |
 | any struct | `[]pf.Value` |
 | any enum | `int` |
 | any clone | the same as its parent |
 
+While the custom types have a number of methods, they are currently unstable, and so we shall mention only those necessary for extracting data from them. For this purpose:
 
+* The `pf.List` type has methods `.Len() int` and `.Index(i int) any`.
+* The `pf.Set` type has a method `.ToSlice() []Value`.
+* The `pf.Map` type has a method `.ToSlice() [][]Value`.
+* The `pf.Error` type is a struct defined as follows:
+
+```
+type Error struct {
+	ErrorId string      // The error ID.
+	Message string      // The error message.
+	Args    []any       // Further arguments (if any) from which the error message was constructed.
+	Values  []Value     // Usually empty, but may contain the specific values that caused a runtime error.
+	Trace   []*Token    // A list of `Token`s tracing the path of a runtime error up the stack.
+	Token   *Token      // A `Token` indicting the point in the sourcecode where an error originates.
+}
+```
+
+The `pf.Token` type is defined as follows:
+
+```
+type Token struct {
+	Type    TokenType   // A type based on `string`.
+	Literal string      // The literal value of the token.
+	Line    int         // The line number where it occurred.
+	ChStart int         // The position in the line where it started.
+	ChEnd   int         // The position in the line where it ended.
+	Source  string      // The file it came from.
+}
+```
