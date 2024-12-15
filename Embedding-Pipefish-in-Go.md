@@ -34,9 +34,7 @@ As you can see, what it returns is a *Pipefish* value, of type `pf.Value`, which
 
 * Use the method `func (sv *Service) ToGo (pfValue Value, goType reflect.Type) (any, error)` to convert it to a Go value of the given type, if possible.
 
-* Deal with it yourself.
-
-To this end we have supplied constants `UNDEFINED_TYPE`, `BLING`, `OK`, `TUPLE`, `ERROR`, `NULL`, `INT`, `BOOL`, `STRING`, `RUNE`, `TYPE`, `FUNC`, `PAIR`, `LIST`, `MAP`, `SET`, `LABEL`. There are methods `func (sv *Service) IsClone(v Value) bool`, `func (sv *Service) IsEnum(v Value) bool`, and `func (sv *Service) IsStruct(v Value) bool`, which do what you think they would do, and a function `func (sv *Service) UnderlyingType(v Value) Type` which returns the parent type of a type if it's a clone, and its own type otherwise. Also, the `pf` library exposes the internal types used to represent Pipefish `Values`. See [Appendix C](https://github.com/tim-hardcastle/Pipefish/wiki/Appendix-C:-Internal-representation-of-Pipefish-types of this wiki for further details of the internal representation of Pipefish values.
+* Deal with it yourself. To this end we have supplied constants `UNDEFINED_TYPE`, `BLING`, `OK`, `TUPLE`, `ERROR`, `NULL`, `INT`, `BOOL`, `STRING`, `RUNE`, `TYPE`, `FUNC`, `PAIR`, `LIST`, `MAP`, `SET`, `LABEL`. There are methods `func (sv *Service) IsClone(v Value) bool`, `func (sv *Service) IsEnum(v Value) bool`, and `func (sv *Service) IsStruct(v Value) bool`, which do what you think they would do, and a function `func (sv *Service) UnderlyingType(v Value) Type` which returns the parent type of a type if it's a clone, and its own type otherwise. Also, the `pf` library exposes the internal types used to represent Pipefish `Values`. See [Appendix C](https://github.com/tim-hardcastle/Pipefish/wiki/Appendix-C:-Internal-representation-of-Pipefish-types) of this wiki for further details of the internal representation of Pipefish values.
 
 ## Errors
 
