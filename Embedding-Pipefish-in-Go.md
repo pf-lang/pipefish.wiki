@@ -4,7 +4,7 @@ By importing the appropriate part of the Pipefish distribution (`github.com/tim-
 
 The various methods etc are documented formally [by godev](https://pkg.go.dev/github.com/tim-hardcastle/Pipefish/source/pf), so here we will give a tutorial on how to use them in practice.
 
-Many of the available features are only necessary for the most sophisticated users, and you may just want to skip down to the example at the foot of the page and copy that.
+Many of the available features are only necessary for the most sophisticated users, and you may just want to skip down to [the example](https://github.com/tim-hardcastle/Pipefish/wiki/Embedding-Pipefish-in-Go#example) at the foot of the page and copy that.
 
 ## Initialization
 
