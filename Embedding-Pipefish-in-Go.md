@@ -2,9 +2,9 @@
 
 By importing the appropriate part of the Pipefish distribution (`github.com/tim-hardcastle/Pipefish/source/pf`) as a library, you can embed Pipefish in your own applications, rather than accessing it via the TUI or a client.
 
-The various methods etc are documented formally [on godev](https://pkg.go.dev/github.com/tim-hardcastle/Pipefish@v0.0.0-20241215132725-e5cd1bf09d6f/source/pf), so here we will give a tutorial on how to use them in practice.
+The various methods etc are documented formally [by godev](https://pkg.go.dev/github.com/tim-hardcastle/Pipefish/source/pf), so here we will give a tutorial on how to use them in practice.
 
-Many of the available features are only necessary for the most sophisticated users, and you may want to skip down to the example at the foot of the page and copy that.
+Many of the available features are only necessary for the most sophisticated users, and you may just want to skip down to the example at the foot of the page and copy that.
 
 ## Initialization
 
