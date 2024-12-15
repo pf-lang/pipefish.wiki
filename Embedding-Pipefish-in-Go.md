@@ -4,6 +4,8 @@ By importing the appropriate part of the Pipefish distribution (`github.com/tim-
 
 The various methods etc are documented formally [on godev](https://pkg.go.dev/github.com/tim-hardcastle/Pipefish@v0.0.0-20241215132725-e5cd1bf09d6f/source/pf), so here we will give a tutorial on how to use them in practice.
 
+Many of the available features are only necessary for the most sophisticated users, and you may want to skip down to the example at the foot of the page and copy that.
+
 ## Initialization
 
 Having imported the `pf` library, we request a new service using a function with the signature `func NewService() *Service`.
@@ -32,7 +34,9 @@ As you can see, what it returns is a *Pipefish* value, of type `pf.Value`, which
 
 * Use the method `func (sv *Service) ToGo (pfValue Value, goType reflect.Type) (any, error)` to convert it to a Go value of the given type, if possible.
 
-* Deal with it yourself. To this end we have supplied constants `UNDEFINED_TYPE`, `BLING`, `OK`, `TUPLE`, `ERROR`, `NULL`, `INT`, `BOOL`, `STRING`, `RUNE`, `TYPE`, `FUNC`, `PAIR`, `LIST`, `MAP`, `SET`, `LABEL`, and have exposed the internal types used where they are specific to Pipefish. (See [Appendix C](https://github.com/tim-hardcastle/Pipefish/wiki/Appendix-C:-Internal-representation-of-Pipefish-types) of this wiki for details of the internal representation of Pipefish values.)
+* Deal with it yourself.
+
+To this end we have supplied constants `UNDEFINED_TYPE`, `BLING`, `OK`, `TUPLE`, `ERROR`, `NULL`, `INT`, `BOOL`, `STRING`, `RUNE`, `TYPE`, `FUNC`, `PAIR`, `LIST`, `MAP`, `SET`, `LABEL`. There are methods `func (sv *Service) IsClone(v Value) bool`, `func (sv *Service) IsEnum(v Value) bool`, and `func (sv *Service) IsStruct(v Value) bool`, which do what you think they would do, and a function `func (sv *Service) UnderlyingType(v Value) Type` which returns the parent type of a type if it's a clone, and its own type otherwise. Also, the `pf` library exposes the internal types used to represent Pipefish `Values`. See [Appendix C](https://github.com/tim-hardcastle/Pipefish/wiki/Appendix-C:-Internal-representation-of-Pipefish-types of this wiki for further details of the internal representation of Pipefish values.
 
 ## Errors
 
