@@ -23,7 +23,7 @@ At present these types are not entirely stable. Use at your own risk.
 | `BOOL` | `bool` |
 | `STRING` | `string` |
 | `RUNE` | `rune` |
-| `FLOAT | `float64` |
+| `FLOAT` | `float64` |
 | `PAIR` | `[]pf.Value` |
 | `LIST` | `pf.List` |
 | `MAP` | `pf.Map` |
