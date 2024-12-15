@@ -15,7 +15,7 @@ At present these types are not entirely stable. Use at your own risk.
 | `pf.Type` | Go type |
 | --- | --- |
 | `UNDEFINED_TYPE` | `nil` |
-| `OK` | nil |
+| `OK` | `nil` |
 | `TUPLE` | `[]pf.Value` |
 | `ERROR` | `*pf.Error` |
 | `NULL` | `nil` |
