@@ -7,3 +7,4 @@ Pipefish is meant to be a simple language. But you can do some advanced things i
 * [Golang interop](https://github.com/tim-hardcastle/Pipefish/wiki/Golang-interop) : built-in Golang interop.
 * [Roll your own IO](https://github.com/tim-hardcastle/Pipefish/wiki/Roll-your-own-IO) : a combination of the preceding features helps you to write your own IO commands to interact with whatever database/webservice/etc you like.
 * [Snippets](https://github.com/tim-hardcastle/Pipefish/wiki/Snippets) : embed the language of your choice.
+* [Embedding Pipefish in Go](https://github.com/tim-hardcastle/Pipefish/wiki/Embedding-Pipefish-in-Go) : how to do that.
