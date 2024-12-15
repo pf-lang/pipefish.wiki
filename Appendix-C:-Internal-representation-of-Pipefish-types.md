@@ -24,11 +24,11 @@ At present these types are not entirely stable. Use at your own risk.
 | `STRING` | `string` |
 | `RUNE` | `rune` |
 | `FLOAT | `float64` |
-| `PAIR` | `[]pf.Values` |
-| `LIST` | `[]pf.Values` |
-| `Map` | `pf.Map` |
-| `Set` | `pf.Set` |
-| any struct | `[]values.Value` |
+| `PAIR` | `[]pf.Value` |
+| `LIST` | `pf.List` |
+| `MAP` | `pf.Map` |
+| `SET` | `pf.Set` |
+| any struct | `[]pf.Value` |
 | any enum | `int` |
 | any clone | the same as its parent |
 
