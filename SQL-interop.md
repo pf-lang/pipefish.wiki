@@ -38,7 +38,7 @@ Person = struct(name varchar(32), age int)
 
 cmd 
 
-main : 
+init : 
     put SQL --- CREATE TABLE IF NOT EXISTS People |Person|
 
 add (name string, age int) :
@@ -50,7 +50,7 @@ show (name string) :
     get personList as Person from SQL ---
         SELECT * FROM People
         WHERE name=|name| 
-    post prettyFmt(personList) to Output()
+    post personList[0] to Output()
 ```
 
 Things to note:
