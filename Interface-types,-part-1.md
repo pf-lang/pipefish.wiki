@@ -21,7 +21,7 @@ Foobarable = interface :
 
 Besides just defining abstract types they play another role, but we will discuss this on [a later page](https://github.com/tim-hardcastle/Pipefish/wiki/Interface-types,-part-1), after we have introduced modules.
 
-##The built-in interfaces
+**The built-in interfaces**
 
 The built-in interfaces are as follows:
 
