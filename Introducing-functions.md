@@ -10,7 +10,7 @@ def
 square(x) : x * x
 
 parity(x) : 
-    x % 2 == 0 : 
+    x mod 2 == 0 : 
         "even"
     else : 
         "odd"
