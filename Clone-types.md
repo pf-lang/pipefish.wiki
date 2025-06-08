@@ -41,18 +41,8 @@ We can now add and subtract apples and apples; and oranges and oranges. Though n
 
 Some operations, such as `len`, don't need to be requested in this way; others, such as `+`, do. The underlying rule is that an operation must be requested if it would be expected to return a value in the clone type. Hence the operations that need requesting are `+`, `-`, `*`, `/`, `%`,`with`, `without`, the operators `>>` and `?>` for lists, and slicing clones of strings and lists. (Request the slicing operation with the word `slice`, the other operations by their names and symbols.)
 
-An operation which you don't request may of course still be overloaded. This allows you to do fancy math things like this:
+An operation which you don't request may of course still be overloaded by hand.
 
-```
-newtype
+For each type you can clone (e.g. `int`) there is a corresponding abstract types (e.g. `clones{int}`) which contains the parent type and everything cloned from it.
 
-Vec = clone list
-
-def
-
-(v Vec) + (w Vec) :
-    Vec from z = [] for i::x = range v :
-        z + [x + w[i]]
-```
-
-Mostly however we anticipate that this feature will be used simply to distinguish inert pieces of data on which we don't want to perform operations: a username, a SKU, a web address, each of which might be distinguished as a different clone of the `string` type.
+This is the first appearance of the `{}` symbols in this manual. We'll talk about them more later on, but for now the point of them is that they give us (limited) facilities to write an expression which returns a type *and which can be used in signatures*. E.g. you can define a function with signature `foo(x clones{int/float}) -> clones{int/float}`; whereas you can't put ordinary Pipefish expressions in function signatures, for reasons of sanity.
