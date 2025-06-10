@@ -1,4 +1,4 @@
-Note that the name of thee library is indeed `regexp` and not `regex`, for consistency with Go's naming scheme.
+Note that the name of the library is indeed `regexp` and not `regex`, for consistency with Go's naming scheme.
 
 Presently the `regexp` library contains functions with the following signatures:
 
