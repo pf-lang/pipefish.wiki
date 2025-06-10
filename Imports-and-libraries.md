@@ -44,7 +44,7 @@ The following pages are in this section:
 * [The `fmt` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-fmt-library)
 * [The `math` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-math-library)
 * [The `path` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-path-library)
-* [The 'reflect' library](https://github.com/tim-hardcastle/Pipefish/wiki/The-reflect-library)
+* [The `reflect` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-reflect-library)
 * [The `regexp` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-regexp-library)
 * [The `strings` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-strings-library)
 * [The `time` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-time-library)
