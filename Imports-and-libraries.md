@@ -33,11 +33,11 @@ Namespaces can be chained: if your script imports `foo` which imports `bar` whic
 
 ## Standard libraries
 
-Producing the standard libraries is a matter of wrapping Pipefish functions around Go functions, and so can be done easily and even automatically; and the developers at Google have already tested, optimized, and documented the library functions for us.
+Producing the standard libraries is usually a matter of wrapping Pipefish functions around Go functions, and so can be done easily and even automatically; and the developers at Google have already tested, optimized, and documented the library functions for us.
 
 [A `world` library](https://github.com/tim-hardcastle/Pipefish/wiki/Basic-IO) for performing basic IO, file handling, and [SQL interop](https://github.com/tim-hardcastle/Pipefish/wiki/SQL-interop), is imported into every script automatically.
 
-Besides `world`, this version of Pipefish comes with seven standard libraries (with more to come!): `fmt`, `math`, `path`, `regexp`, `strings`, `time`, and `unicode`. These are imported with their bare name rather than a filepath.
+Besides `world`, this version of Pipefish comes with the libraries: `fmt`, `math`, `path`, `path/filepath`, `reflect`, `regexp`, `strings`, `time`, and `unicode`. These are imported with their bare name rather than a filepath.
 
 The following pages are in this section:
 
