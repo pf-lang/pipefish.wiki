@@ -5,4 +5,4 @@ The following pages are in this section:
 * [Installing and using Pipefish](https://github.com/tim-hardcastle/Pipefish/wiki/Installing-and-using-Pipefish)
 * [A first script](https://github.com/tim-hardcastle/Pipefish/wiki/A-first-script)
 * [Introducing the hub](https://github.com/tim-hardcastle/Pipefish/wiki/Introducing-the-hub)
-* [Hotcoding](https://github.com/tim-hardcastle/Pipefish/wiki/Hotcoding)
+* [Livecoding](https://github.com/tim-hardcastle/Pipefish/wiki/Livecoding)
