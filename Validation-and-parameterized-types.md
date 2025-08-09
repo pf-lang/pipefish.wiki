@@ -39,7 +39,7 @@ def
         .. v[0]*w[1] - v[1]*w[0]]
 ```
 
-Some notes on what's going on. The `Vec{i int} types in the definition of`\+`and`⋅`allow us to capture their type parameter under the identifier`i\`, and, if it is used more than once, as in this case, to check that the parameters match.
+Some notes on what's going on. The `Vec{i int}` types in the definition of `+` and `⋅` allow us to capture their type parameter under the identifier`i`, and, if it is used more than once, as in this case, to check that the parameters match.
 
 Note that the presence of the return type ensures that the compiler recognizes that the output must be of the same concrete type as the inputs, so that for example it recognizes that each of the vector types fulfills the built-in `Addable` interface:
 
