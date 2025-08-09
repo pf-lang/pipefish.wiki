@@ -18,7 +18,7 @@
     * [Abstract types](https://github.com/tim-hardcastle/Pipefish/wiki/Abstract-types)
     * [Interface types, part 1](https://github.com/tim-hardcastle/Pipefish/wiki/Interface-types,-part-1)
     * [Clone types](https://github.com/tim-hardcastle/Pipefish/wiki/Clone-types)
-    * [Validation and parameterized types](github.com/tim-hardcastle/Pipefish/wiki/Validation-and-parameterized-types)
+    * [Validation and parameterized types](https://github.com/tim-hardcastle/Pipefish/wiki/Validation-and-parameterized-types)
     * [Type system diagram](https://github.com/tim-hardcastle/Pipefish/wiki/Type-system-diagram)
     * [Type conversion and reflection](https://github.com/tim-hardcastle/Pipefish/wiki/Type-conversion-and-reflection)
 * [Functional Pipefish](https://github.com/tim-hardcastle/Pipefish/wiki/Functional-Pipefish)
