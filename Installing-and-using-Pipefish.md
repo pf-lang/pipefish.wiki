@@ -26,7 +26,7 @@ You can stop it with `hub quit`. We will discuss what the hub is later on.
 
 ## How best to use Pipefish
 
-We have supplied Pipefish with a VSCode extension which highlights Pipefish code and takes care of indentation for you. You can add this to VSCode with `cp -r <Main folder of the Pipefish distribution>/pipefish-highlighter ~/.vscode/extensions. If VSCode is already running, it may be necessary to restart it.
+We have supplied Pipefish with a VSCode extension which highlights Pipefish code and takes care of indentation for you. You can add this to VSCode with `cp -r <Main folder of the Pipefish distribution>/pipefish-highlighter ~/.vscode/extensions`. If VSCode is already running, it may be necessary to restart it.
 
 We intend to add support for other editors, but until then, the best way to code in Pipefish is probably to edit your scripts in VSCode while running Pipefish in a terminal in the bottom panel; your tastes may of course differ.
 
