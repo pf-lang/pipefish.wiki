@@ -1,6 +1,6 @@
 ## Installation
 
-To install Pipefish, download and unzip [the Pipefish repository](https://github.com/tim-hardcastle/Pipefish), then [install Go](https://go.dev/doc/install), and then in your terminal go into the main `Pipefish` folder and `go build`. You now have a working copy of Pipefish. Start using it with `./Pipefish tui` to open up the TUI, the Text User Interface; the first time you do this it will take a second or two to build some auxiliary files.
+To install Pipefish, download and unzip [the Pipefish repository](https://github.com/tim-hardcastle/pipefish), then [install Go](https://go.dev/doc/install), and then in your terminal go into the main `pipefish` folder and `go build`. You now have a working copy of Pipefish. Start using it with `./pipefish tui` to open up the TUI, the Text User Interface; the first time you do this it will take a second or two to build some auxiliary files.
 
 And then you will see something like this in your terminal:
 
