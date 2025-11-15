@@ -22,7 +22,7 @@ This lists all the services the hub is running.
 
 This changes the current service, i.e. the one you're talking to through the TUI. As you'll have noticed, the name of the current service shows up in the prompt.
 
-<img width="710" height="161" alt="image" src="https://github.com/user-attachments/assets/c410a0dc-55c8-4807-93bc-2488b69e68a1" />
+<img width="710" height="110" alt="image" src="https://github.com/user-attachments/assets/40eb0a11-eb60-4478-b50f-bbc1ad1263d4" />
 
 ### `hub halt (servicename string)`
 
