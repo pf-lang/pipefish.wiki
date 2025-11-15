@@ -4,30 +4,20 @@ To install Pipefish, download and unzip [the Pipefish repository](https://github
 
 And then you will see something like this in your terminal:
 
-```
-  ╔═════════════♥═════════════╗
-  ║  Pipefish, version 0.4.x  ║
-  ╚═════════════♥═════════════╝
+<img width="710" height="159" alt="image" src="https://github.com/user-attachments/assets/8b6a6357-d916-4785-b3fd-c3f92d541407" />
 
-→ 
-```
+This is a REPL. Even though no service is running yet, it will still evaluate expressions using the built-in features of Pipefish.
 
-This is a REPL. Even though no service is running, it will still evaluate expressions in Pipefish.
+<img width="710" height="115" alt="image" src="https://github.com/user-attachments/assets/83d3241f-cd07-41a4-85da-67c708fa96c2" />
 
-```
-→ 2 + 2
-4
-→ len "petunia"
-7
-→
-```
-
-You can stop it with `hub quit`. We will discuss what the hub is later on.
+You can stop it with `hub quit`, or Ctrl+C. We will discuss what the hub is later on.
 
 ## How best to use Pipefish
 
 We have supplied Pipefish with a VSCode extension which highlights Pipefish code and takes care of indentation for you. You can add this to VSCode with `cp -r <Main folder of the Pipefish distribution>/pipefish-highlighter ~/.vscode/extensions`. If VSCode is already running, it may be necessary to restart it.
 
-We intend to add support for other editors, but until then, the best way to code in Pipefish is probably to edit your scripts in VSCode while running Pipefish in a terminal in the bottom panel; your tastes may of course differ.
+We intend to add support for other editors, but until then, the best way to code in Pipefish is probably to edit your scripts in VSCode while running the Pipefish TUI in a terminal in the bottom panel, like this.
+
+<img width="710" height="340" alt="image" src="https://github.com/user-attachments/assets/7766b444-bcca-4bb7-8329-a3a2c2fe2a9f" />
 
 If you are using VSCode for the first time, note that it ships with autosave turned off. We recommend that you turn it on.
