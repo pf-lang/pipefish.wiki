@@ -14,9 +14,9 @@ This brings us on to the next useful hub command.
 
 ### `hub services`
 
-This lists all the services the hub is currently running.
+This lists all the services the hub is running.
 
-<img width="710" height="162" alt="image" src="https://github.com/user-attachments/assets/d9193e46-ca71-4ba5-af0e-4f399e45225a" />
+<img width="710" height="145" alt="image" src="https://github.com/user-attachments/assets/fb337589-91cd-4d7e-9e37-e7daf6912a4e" />
 
 ### `hub switch (servicename string)`
 
