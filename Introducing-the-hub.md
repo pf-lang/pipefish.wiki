@@ -8,7 +8,7 @@ As we've seen, this will initialize a service from the given script, and will gi
 
 You can have more than one service running at a time. If, having run our first service, we now wish to run a second, we could for example do this:
 
-<img width="710" height="395" alt="image" src="https://github.com/user-attachments/assets/99897d45-9390-4741-96af-f8e1b5a12684" /> 
+<img width="710" height="365" alt="image" src="https://github.com/user-attachments/assets/094de55f-2a50-48b9-b022-6f8482743ba9" />
 
 This brings us on to the next useful hub command.
 
