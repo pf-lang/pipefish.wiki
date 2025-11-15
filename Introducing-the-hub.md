@@ -1,61 +1,40 @@
-To run our first example script, we told the REPL `hub run "examples/first.pf"`. That is we ran the script by telling the hub to run the script for us.
+To run our first example script, we told the TUI `hub run "examples/wiki/first.pf"`. That is we ran the script by telling the hub to run the script for us.
 
-But what is "the hub"? If you're coding in Pipefish, it's your new best friend. It allows you to start services and stop them. It helps you write and run tests, it explains error messages for you and traces runtime errors, it lets you turn [livecoding](https://github.com/tim-hardcastle/Pipefish/wiki/Livecoding) on and off, it supplies you with documentation, and if you like it will also turn into a server and perform role-based access management for you. It lets you create, manage, and deploy your scripts and services. It is called "the hub" because it can run several services at once and allows them to interact with one another.
+The hub is a Pipefish service which is always running inside the TUI and manages other Pipefish services: it can start them, stop them, and supplies you with a lot of useful tooling: too much, in fact, to cover in this introductory article. To get you started here are some of the more essential commands.
 
-The hub is itself a Pipefish service, but equipped with a few superpowers that makes it the boss of all the other services. However it has the same syntax and semantics as a Pipefish service, because it is one.
+* `hub run (filename string)`
 
-Since the hub has so many uses, it has two sections to itself at the end of this wiki. However, to get you started here are some useful instructions:
+As we've seen, this will initialize a service from the given script, and will give it a suitable name. If you want to name the service yourself, use `hub run "<filename>" as "<service name>"`.
 
-**hub run**
+You can have more than one service running at a time. If, having run our first service, we now wish to run a second, we could for example do this:
 
-As we've seen, `hub run "<filename>"` will initialize a service from the given script. The hub will supply a name for the service from the series `#0`, `#1`, `#2` ...
+<img width="710" height="395" alt="image" src="https://github.com/user-attachments/assets/99897d45-9390-4741-96af-f8e1b5a12684" /> 
 
-If you want to name the service yourself, do `hub run "<filename>" as "<service name>"`. E.g:
+This brings us on to the next useful hub command.
 
-```
-#0 → hub run "examples/first.pf" as "First"
-Starting script 'examples/first.pf' as service 'First'.
-First → greet
-What's your name? Theophania
-Hello Theophania!
-First → 
-```
+* `hub services`
 
-**hub services**
+This lists all the services the hub is currently running.
 
-Starting up one service doesn't stop the other services from running. `hub services` provides you with a list of all the ones that are.
+<img width="710" height="162" alt="image" src="https://github.com/user-attachments/assets/d9193e46-ca71-4ba5-af0e-4f399e45225a" />
 
-```
-First → hub services 
+* `hub switch (servicename string)`
 
-The hub is running the following services:
+`hub switch "<service name>"` changes the current service, i.e. you're talking to through the TUI. As you'll have noticed, the name of the current service shows up in the prompt.
 
-  ▪ Service '#0' running script 'first.pf'.
-  ▪ Service 'First' running script 'first.pf'.
+<img width="710" height="161" alt="image" src="https://github.com/user-attachments/assets/c410a0dc-55c8-4807-93bc-2488b69e68a1" />
 
-First → 
-```
+* `hub halt (servicename string)`
 
-**hub switch**
+This halts the named service.
+<img width="710" height="169" alt="image" src="https://github.com/user-attachments/assets/939b70ea-e23d-47ba-91cd-4ece1b23ff04" />
 
-`hub switch "<service name>"` changes the "current service" (the one you're talking to) to the service named. As you'll have noticed, the name of the current service shows up in the prompt.
+* `hub api`
 
-```
-First → hub switch "#0"
-ok
-#0 →      
-```
+This gives the API of the current service.
 
-**hub halt**
+<img width="710" height="240" alt="image" src="https://github.com/user-attachments/assets/e9809663-aacf-4805-a3f2-994d729fdd3b" />
 
-`hub halt "<service name>"` halts the named service.
+* `hub quit`
 
-```
-#0 → hub halt "First"
-ok
-#0 →
-```
-
-**hub quit**
-
-This shuts down Pipefish, but remembers every service you had running at shutdown which you gave a specific name to (by using `hub run "<filename>" as "<service name>"`) and starts them up again when you restart Pipefish.
+This shuts down the hub and the TUI, but remembers every service you had running at shutdown, and starts them up again when you restart the TUI.
