@@ -27,6 +27,7 @@ This changes the current service, i.e. the one you're talking to through the TUI
 ### `hub halt (servicename string)`
 
 This halts the named service.
+
 <img width="710" height="169" alt="image" src="https://github.com/user-attachments/assets/939b70ea-e23d-47ba-91cd-4ece1b23ff04" />
 
 ### `hub api`
