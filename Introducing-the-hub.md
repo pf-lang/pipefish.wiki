@@ -33,7 +33,7 @@ This halts the named service.
 
 This gives the API of the current service.
 
-<img width="710" height="240" alt="image" src="https://github.com/user-attachments/assets/e9809663-aacf-4805-a3f2-994d729fdd3b" />
+<img width="710" height="226" alt="image" src="https://github.com/user-attachments/assets/171393b3-b181-4751-bbd0-4c1f7e974d24" />
 
 ### `hub quit`
 
