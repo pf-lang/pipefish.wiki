@@ -2,32 +2,16 @@ Constants can be defined under the heading `const`. The Pipefish style guide rec
 
 Variables can be declared under the heading `var`.
 
-An examples is given in `examples/variables.pf`
+An example is given in `examples/wiki/variables.pf`
 
-```
-var
+<img width="710" height="459" alt="image" src="https://github.com/user-attachments/assets/42738cba-4abc-488a-ac37-6f09a225e64a" />
 
-h = "Hello world!"
-x = 2 + 2
+Constants and the initial values of variables can be computed at compile time, as `x` is in the example above.
 
-const
+You can change the values of variables via the REPL, but you can't create them: they must be declared in the script.
 
-MONTHS_IN_A_YEAR = 12
-```
+Constants are in scope for all commands and functions. Variables can only be seen by commands, and even then you *must* bring them into the scope of the command using the `global` keyword. E.g if we add this to the script above, it will do what you think it would do.
 
-You can change the values of variables via the REPL, but unlike e.g. Python, you can't create variables in the REPL: they must be declared in the script.
+<img width="710" height="95" alt="image" src="https://github.com/user-attachments/assets/206a6aa4-a0d2-4d95-ae8f-8c95ae10b627" />
 
-In order to interact with variables in a command, you *must* bring them into the scope of the command using the `global` keyword. E.g if we add this to the script above, it will do what you think it would do.
-
-```
-cmd
-
-addToXAndShow(n) : 
-    global x
-    x = x + n
-    post x
-```
-
-In Pipefish, variables by default take on the type of the thing assigned to them on declaration. So `x` is of type `int`, and `h` is of type `string`, and trying to store anything else in them causes an error.
-
-This is only the default behavior — Pipefish is after all a dynamic language. We'll come back to this when we look at the type system.
+In Pipefish, variables by default take on the type of the thing assigned to them on declaration. So `x` is of type `int`, and `h` is of type `string`, and trying to store anything else in them causes an error. This is only the default behavior — Pipefish is after all a dynamic language! We'll come back to this when we look at the type system.
