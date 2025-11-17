@@ -12,6 +12,6 @@ You can change the values of variables via the REPL, but you can't create them: 
 
 Constants are in scope for all commands and functions. Variables can only be seen by commands, and even then you *must* bring them into the scope of the command using the `global` keyword. E.g if we add this to the script above, it will do what you think it would do.
 
-<img width="710" height="95" alt="image" src="https://github.com/user-attachments/assets/206a6aa4-a0d2-4d95-ae8f-8c95ae10b627" />
+<img width="710" height="135" alt="image" src="https://github.com/user-attachments/assets/2ea1ea9f-115d-443c-80c0-ecf6b4067259" />
 
 In Pipefish, variables by default take on the type of the thing assigned to them on declaration. So `x` is of type `int`, and `h` is of type `string`, and trying to store anything else in them causes an error. This is only the default behavior — Pipefish is after all a dynamic language! We'll come back to this when we look at the type system.
