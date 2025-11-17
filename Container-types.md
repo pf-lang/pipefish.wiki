@@ -16,25 +16,9 @@ The `list` type consists of an ordered, indexable, nestable collection of values
 
 A list, like a string, can be indexed and sliced using the same notation, and as with strings the `len` function will return its length. Also, the `in` operator will evaluate whether an element is in a list.
 
-```
-→ ["a", "b", "c", "d"][1]
-b
-→ ["a", "b", "c", "d"][1::3] 
-[b, c]
-→ len ["a", "b", "c", "d"] 
-4
-→ "a" in ["a", "b", "c", "d"] 
-true 
-→
-```
+<img width="710" height="207" alt="image" src="https://github.com/user-attachments/assets/b3007854-7851-4667-9cf1-e054b0220298" />
 
-Also, like strings, lists can be added together:
-
-```
-→ ["a", "b"] + ["c", "d"]
-[a, b, c, d]
-→ 
-```
+Notice that when we slice a list or a string, what we are doing is indexing it by something of type `pair`.
 
 ## `set`
 
@@ -48,13 +32,7 @@ Sets can be subtracted: `set(1, 2, 3) - set(2, 4, 6)` returns `set(1, 3)`.
 
 A map is a collection of key-value pairs which can be indexed by the keys. Its literals are formed by `map` followed by a tuple of key-value pairs, e.g: `map "foo"::"bar", 42::"walrus"`.
 
-Indexing is done as usual with square brackets:
-
-```
-→ (map "foo"::"bar", 42::"walrus")[42]
-walrus
-→ 
-```
+Indexing is done as usual with square brackets: `(map "foo"::"bar", 42::"walrus")[42]` will return `walrus`.
 
 An error will be returned if the key is not in the map.
 
