@@ -1,22 +1,10 @@
 ## Comments and continuations
 
-Comments and continuations are illustrated by the example file `examples/com_con.pf`, given in full below.
+Comments and continuations are illustrated by the example file `examples/wiki/comncon.pf`:
 
-```
-const
+<img width="710" height="290" alt="image" src="https://github.com/user-attachments/assets/855da524-9dc3-4e0a-9387-f5f0a095ccc6" />
 
-// This is a comment.
-
-// And below, the two types of continuation.
-
-X = "hello " + ..
- .. "world"
-
-Y = 1, 2, 3,
- .. 4, 5, 6
-```
-
-Comments are very much what you’re used to from other languages.
+As you can see, we distinguish between docstrins and comments. Docstrings are considered part of the API; comments are not. Docstrings can appear at the head of a code file, as here, or before a definition. The `hub api` command, which we met eariler, will render docstrings in markdown.
 
 Continuations must be marked by a `..` at the end of the continued line and a corresponding `..` at the beginning of the continuing line, as in the definitions of `X`, above.
 
