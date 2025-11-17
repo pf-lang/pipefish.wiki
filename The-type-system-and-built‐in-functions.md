@@ -6,8 +6,8 @@ The following pages are in this section.
 
 * [Simple types](https://github.com/tim-hardcastle/Pipefish/wiki/Simple-types)
 * [Container types](https://github.com/tim-hardcastle/Pipefish/wiki/Container-types)
-* [With and without](https://github.com/tim-hardcastle/Pipefish/wiki/With-and-without)
 * [Structs](https://github.com/tim-hardcastle/Pipefish/wiki/Structs)
+* [With and without](https://github.com/tim-hardcastle/Pipefish/wiki/With-and-without)
 * [Enums](https://github.com/tim-hardcastle/Pipefish/wiki/Enums)
 * [Abstract types](https://github.com/tim-hardcastle/Pipefish/wiki/Abstract-types)
 * [Interface types, part 1](https://github.com/tim-hardcastle/Pipefish/wiki/Interface-types,-part-1)
