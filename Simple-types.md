@@ -1,4 +1,4 @@
-In this page we will review some basic data types: `int`, `float`, `string`, `bool`, and `null`.
+In this page we will introduce some basic data types: `int`, `float`, `bool`, `rune`, `string`, and `null`.
 
 ## `int`
 
