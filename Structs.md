@@ -1,59 +1,22 @@
 In this page we will discuss the `struct` type, its constructors, and its operations.
 
-## Defining structs
+## Defining and creating structs
 
-As an example, consider the file `examples/struct.pf`.
+As an example, consider the first few lines of the file `examples/wiki/structs.pf`.
 
-```
-newtype
+<img width="710" height="450" alt="image" src="https://github.com/user-attachments/assets/23f18150-ee5d-4120-8b88-2666eee29680" />
 
-Person = struct(name string, age int)
-Cat = struct(name string, nobelPrizes int, pink bool)
-CatOwner = struct(name string, pet Cat)
-
-const
-
-CAT_DEFAULTS = nobelPrizes::0, pink::false
-
-var
-
-doug = Person "Douglas", 42
-joe = Person with name::"Joseph", age::22
-tom = Person with age::49, name::"Thomas"
-myCat = Cat with name::"Felix", CAT_DEFAULTS
-me = CatOwner("Tim", myCat)
-myField = name
-```
-
-The struct type is defined in the `newtype` section of the script, as for example `Person = struct(name string, age int)`. This creates the `Person` type and specifies the types of its fields. It also supplies us with a "short constructor" of the form `Person <name>, <age>`, and a "long constructor" of the form `Person with name::<name>, age::<age>`, where the fields come in any order. As we will see later on, functions can be overloaded, and this includes the short constructor.
+The struct type is defined in the `newtype` section of the script, as for example `Person = struct(name string, age int)`. This creates the `Person` type and specifies the types of its fields. It also supplies us with a "short-form constructor" e.g. `Person("Douglas", 42)`, which is just an ordinary function, and a "long-form constructor" e.g `Person with name::"Joseph", age::22`, where the fields come in any order. As we will see later on, functions can be overloaded, and this includes the short-form constructor.
 
 User-defined types should be named in `PascalCase`.
 
-Let's demonstrate in the REPL that the script above does what you think it would do.
+## Labels
 
-```
-→ hub run "examples/struct.pf" as "Struct" 
-Starting script 'examples/struct.pf' as service 'Struct'.
-Struct → doug
-Person with (name::Douglas, age::42)
-Struct → me                             
-CatOwner with (name::Tim, pet::Cat with (name::Felix, nobelPrizes::0, pink::false))
-Struct →   
-```
+As you can see, structs are indexed with square brackets, like everything else in Pipefish. This means that often you can treat them syntactically and semantically as though they were container types.
 
-## Indexing structs
+The things you index them by (`name`, `age`, `pink`) etc are first-class values, of type `label`.
 
-Structs are indexed using square brackets, just like everything else in Pipefish. The fields of structs are first-class objects. Let's demonstrate in the REPL:
-
-```
-Struct → doug[age]                                                                           
-42
-Struct → me[pet][pink] 
-false
-Struct → tom[myField] 
-Thomas
-Struct → 
-```
+The expressions that follow `with` in the long-form constructors, e.g. `Person with name::"Joseph", age::22` are therefore also first-class values: `name::"Joseph", age::22` is a tuple of pairs, where the `[0]`th element of each pair is a label.
 
 ## `with`
 
