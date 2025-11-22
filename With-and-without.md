@@ -12,6 +12,6 @@ This is important because in Pipefish, all values are immutable. You cannot chan
 
 The `without` operator for maps returns a copy of the map with the given key or keys removed. 
 
-<img width="710" height="91" alt="image" src="https://github.com/user-attachments/assets/c58541ff-1610-42ad-8d7e-2b275bfbd2f5" />
+<img width="710" height="89" alt="image" src="https://github.com/user-attachments/assets/2305c22d-934a-40bb-8cf7-f58422f2b314" />
 
 No error is returned if the key is not in the map: Pipefish consistently treats deletion as an idempotent operation.
