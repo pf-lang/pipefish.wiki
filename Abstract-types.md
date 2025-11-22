@@ -30,10 +30,6 @@ While concrete types are nominal, abstract types are structural: an abstract typ
 
 Abstract types can be constructed "on the fly", e.g. `42 in int/float` is a valid expression. On the other hand abstract types must be defined in the `newtype` section before they can be used in function signatures, rather than you being able to define `foo(x int/string)`: this will be changed in a future version but is not a high priority.
 
-## `varchar`
-
-The abstract types above are supertypes of concrete types. `varchar` by contrast supplies us with a family of *abstract subtypes* of strings: `varchar(42)` is a type containing strings with 42 or fewer characters. This is an anomaly tacked on to the type system for the purposes of SQL interop. You can't make your own abstract subtypes because they shouldn't really exist.
-
 ## Using abstract types
 
 In functions and struct definitions, you can just use an abstract type as you would use a concrete one.
@@ -58,7 +54,6 @@ var
 
 couldBeInt int? = 42
 couldBeBool bool? = NULL
-shortString varchar(10) = "walrus"
 ```
 
 If you don't do that, then the variable is automatically given the concrete type of the thing assigned to it. So for example if above we had just written `couldBeBool = NULL`, then the variable `couldBeBool` could *not* in fact be `bool`: it would be given the type `null` and could never contain anything but `NULL`.
