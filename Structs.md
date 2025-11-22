@@ -8,7 +8,7 @@ As an example, consider the first few lines of the file `examples/wiki/structs.p
 
 The struct type is defined in the `newtype` section of the script, as for example `Person = struct(name string, age int)`. This creates the `Person` type and specifies the types of its fields. It also supplies us with a "short-form constructor" e.g. `Person("Douglas", 42)`, which is just an ordinary function, and a "long-form constructor" e.g `Person with name::"Joseph", age::22`, where the fields come in any order. As we will see later on, functions can be overloaded, and this includes the short-form constructor.
 
-User-defined types should be named in `PascalCase`.
+Struct types should be named in `PascalCase`.
 
 ## Labels
 
@@ -18,16 +18,6 @@ The things you index them by (`name`, `age`, `pink`) etc are first-class values,
 
 The expressions that follow `with` in the long-form constructors, e.g. `Person with name::"Joseph", age::22` are therefore also first-class values: `name::"Joseph", age::22` is a tuple of pairs, where the `[0]`th element of each pair is a label.
 
-## `with`
+We will use the remainder of the `examples/wiki/structs.pf` file, and the TUI, to demonstrate this.
 
-In common with the `list`, `map`, and `tuple` types, we can use the `with` keyword to produce an altered copy of a struct:
-
-```
-Struct → doug with age::43 
-Person with (name::Douglas, age::43)
-Struct → me with [pet, pink]::true
-CatOwner with (name::Tim, pet::Cat with (name::Felix, nobelPrizes::0, pink::true))
-Struct → joe with name::"Josephine", age::23                                                
-Person with (name::Josephine, age::23)
-Struct →   
-```
+<img width="710" height="479" alt="image" src="https://github.com/user-attachments/assets/197d1d73-5a0f-40ba-bd0a-62738566c2a5" />
