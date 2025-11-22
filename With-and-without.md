@@ -1,41 +1,17 @@
 ## `with`
 
-In Pipefish, all values are immutable. You cannot change the nth item of a list or struct, or add a key to a map, or change the value associated with an existing key. Instead, you can ask Pipefish for a copy of the list/map/struct with an element or elements changed. Let's demonstrate in the REPL with lists.
+We've already seen the use of the `with` operator to construct new struct values, e.g. `Person with name::"Joseph", age::22`, where `Person` is the name of a type and `name::"Joseph", age::22` is a tuple of pairs.
 
-```
-→ ["a", "b", "c", ["d", "e"]] with 1::"x"         
-[a, x, c, [d, e]]
-→ ["a", "b", "c", ["d", "e"]] with 1::"x", 2::"y" 
-[a, x, y, [d, e]]
-→ 
-```
+We use the same `with` operator and the same syntax to copy and modify existing values.
 
-Or by using a list of indexes, you can copy-and-change an element of an element, etc:
+This is important because in Pipefish, all values are immutable. You cannot change the nth item of a list or struct, or add a key to a map, or change the value associated with an existing key. Instead, you can ask Pipefish for *a copy* of the list/map/struct with an element or elements changed. Let's demonstrate this in the TUI, first running a little script to declare some data for us to copy-and-modify.
 
-```
-→ ["a", "b", "c", ["d", "e"]] with [3, 1]::"z"    
-[a, b, c, [d, z]]     
-→                                                                                  →
-```
-
-And the same works for keys and maps, and with labels and structs. E.g.
-
-```
-→ map("a"::[0, 1], "b"::[2, 3]) with ["b", 1]::42
-map("a"::[0, 1], "b"::[2, 42])
-→ 
-```
+<img width="710" height="557" alt="image" src="https://github.com/user-attachments/assets/0bd597f7-1fac-4403-9721-2b52665a1104" />
 
 ## `without`
 
 The `without` operator for maps returns a copy of the map with the given key or keys removed. 
 
-```
-→ map(1::"a", 2::"b", 3::"c") without 2 
-map (1::a, 3::c)
-→ map(1::"a", 2::"b", 3::"c") without 1, 3 
-map (2::b)
-→
-```
+<img width="710" height="91" alt="image" src="https://github.com/user-attachments/assets/c58541ff-1610-42ad-8d7e-2b275bfbd2f5" />
 
 No error is returned if the key is not in the map: Pipefish consistently treats deletion as an idempotent operation.
