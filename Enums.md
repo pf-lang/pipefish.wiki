@@ -1,40 +1,20 @@
-Pipefish lets you create your own enumerated types.
+## Enums
 
-The script `examples/enums.pf` supplies an example of usage:
+A Pipefish enum is a very simple thing. The script `examples/wiki/enums.pf` shows how to declare enums:
 
-```
-newtype
+<img width="710" height="159" alt="image" src="https://github.com/user-attachments/assets/377535e5-0a24-444e-8576-5e69e8c53a03" />
 
-Suit = enum CLUBS, HEARTS, SPADES, DIAMONDS
+These have only the most basic built-in functions, plus each enum type has a constructor which will make an element of the type out of an integer. We demonstrate this as usual in the TUI:
 
-Value = enum ACE, TWO, THREE, FOUR, FIVE, SIX, SEVEN,
-          .. EIGHT, NINE, TEN, JACK, QUEEN, KING
+<img width="710" height="236" alt="image" src="https://github.com/user-attachments/assets/3d40525b-fff8-4f8d-b85c-331606ef5874" />
 
-Card = struct(value Value, suit Suit)
+## General note on type declaration
 
-def
+So far we have seen how to declare structs and enums. Let's look at what they have in common.
 
-isBlack(suit Suit) : suit in set CLUBS, SPADES
+* They both appear under the `newtype` headword.
+* The declarations are parallel in form: struct declarations begin with `TypeName = struct`; enum declarations begin with `TypeName = enum`.
+* The types are conventionally named in `PascalCase`.
+* Each struct or enum type declared automatically has a constructor with the same name as the type. This is an ordinary function and can be overloaded like other functions.
 
-isBlack(card Card) : isBlack(card[suit])
-```
-
-The `len` function can be applied to enum types, e.g. `len Suit` is `4`; and similarly enum types can be indexed by integers, e.g. `Suit[2]` is `SPADES`.
-
-Let's put it through its paces in the REPL:
-
-```
-→ hub run "examples/enums.pf" as "Enums"
-Starting script 'examples/enums.pf' as service 'Enums'.
-Enums → Card ACE, CLUBS
-Card with (value :: ACE, suit :: CLUBS)
-Enums → isBlack CLUBS 
-true
-Enums → isBlack Card QUEEN, HEARTS 
-false
-Enums → type DIAMONDS 
-Suit 
-Enums → 
-```
-
-Note that two enums can't have a member in common.
+This pattern will be repeated with other type declarations.
