@@ -4,6 +4,7 @@ You may find it a little different from what you are used to, because it represe
 
 The following pages are in this section.
 
+* [Operations applicable to most types](https://github.com/tim-hardcastle/pipefish/wiki/Opperations-applicable-to-most-types)
 * [Simple types](https://github.com/tim-hardcastle/Pipefish/wiki/Simple-types)
 * [Container types](https://github.com/tim-hardcastle/Pipefish/wiki/Container-types)
 * [Structs](https://github.com/tim-hardcastle/Pipefish/wiki/Structs)
