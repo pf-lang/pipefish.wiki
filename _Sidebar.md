@@ -41,6 +41,7 @@
     * [The path/filepath library](https://github.com/tim-hardcastle/Pipefish/wiki/The-filepath-library)
     * [The reflect library](https://github.com/tim-hardcastle/Pipefish/wiki/The-reflect-library)
     * [The regexp library](https://github.com/tim-hardcastle/Pipefish/wiki/The-regexp-library)
+    * [The sql library](https://github.com/tim-hardcastle/Pipefish/wiki/The-sql-library)
     * [The strings library](https://github.com/tim-hardcastle/Pipefish/wiki/The-strings-library)
     * [The time library](https://github.com/tim-hardcastle/Pipefish/wiki/The-time-library)
     * [The unicode library](https://github.com/tim-hardcastle/Pipefish/wiki/The-unicode-library)
