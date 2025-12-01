@@ -33,19 +33,25 @@ Namespaces can be chained: if your script imports `foo` which imports `bar` whic
 
 ## Standard libraries
 
-Producing the standard libraries is usually a matter of wrapping Pipefish functions around Go functions, and so can be done easily and even automatically; and the developers at Google have already tested, optimized, and documented the library functions for us.
+Producing the standard libraries is usually a matter of wrapping Pipefish functions around Go functions, and so can be done easily and even automatically; and the developers at Google have already tested, optimized, and documented the library functions for us. The Pipefish libraries have been given matching names: `regexp`, `path/filepath`, etc.
 
-[A `world` library](https://github.com/tim-hardcastle/Pipefish/wiki/Basic-IO) for performing basic IO, file handling, and [SQL interop](https://github.com/tim-hardcastle/Pipefish/wiki/SQL-interop), is imported into every script automatically.
+Notable differences are:
 
-Besides `world`, this version of Pipefish comes with the libraries: `fmt`, `math`, `path`, `path/filepath`, `reflect`, `regexp`, `strings`, `time`, and `unicode`. These are imported with their bare name rather than a filepath.
+* Any form of IO is of course a command rather than a function, and IO commands are given a rather standardized form looking like `get <variable name> from <source>` and `post <value> to <destination>`. This is used for example to get the time from the system clock, or to get data from a SQL database. The `sql` library is therefore very different from what you're used to.
+
+* The `reflect` library is entirely different, since Pipefish has a different type system, and since the `type` function already tells you the types of values. Instead, the `reflect` library tells you about the types themselves, allowing you to discover e.g. whether a given type is a clone, and if so what its parent is, etc.
+
+This version of Pipefish comes with the libraries `fmt`, `math`, `path`, `path/filepath`, `reflect`, `regexp`, `sql`, `strings`, `time`, and `unicode`. These are imported with their bare name rather than a filepath.
 
 The following pages are in this section:
 
 * [The `fmt` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-fmt-library)
 * [The `math` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-math-library)
 * [The `path` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-path-library)
+* [The `path/filepath library`](https://github.com/tim-hardcastle/Pipefish/wiki/The-filepath-library)
 * [The `reflect` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-reflect-library)
 * [The `regexp` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-regexp-library)
+* [The `sql` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-sql-library)
 * [The `strings` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-strings-library)
 * [The `time` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-time-library)
 * [The `unicode` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-unicode-library)
