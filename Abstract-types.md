@@ -8,7 +8,7 @@ While we can create and use abstract types "on the fly" by using the `/` operato
 
 <img width="710" height="327" alt="image" src="https://github.com/user-attachments/assets/7cd7669b-df70-45f8-9974-e413d419eb74" />
 
-Note that by default, variables are given the type of the value they're initialized with, so if we just wrong `myNumber = 42`, then myNumber could only ever contain an int.
+Note that by default, variables are given the type of the value they're initialized with, so if we just wrote `myNumber = 42`, then myNumber could only ever contain an `int`.
 
 ## The `?` operator and `NULL`.
 
