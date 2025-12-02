@@ -18,7 +18,11 @@ As syntactic sugar, you can write e.g. `int?` for `int/null`, etc.
 
 ## Built-in abstract types
 
-The abstract type `any` contains all types that aren't `null` or `tuple`. `struct` contains all struct values, `enum` contains all enum values, and `label` contains all field labels of structs. For any clonable type, e.g. `rune`, the abstract type `clones{rune}` contains the parent type and all its clones.
+The abstract type `any` contains all types that aren't `null` or `tuple`. `struct` contains all struct values, `enum` contains all enum values, and `label` contains all field labels of structs.
+
+For any clonable type, e.g. `rune`, the abstract type `clones{rune}` contains the parent type and all its clones.
+
+There are abstract types defined my interfaces, such as `Addable`, which will be discussed in [the next section of this wiki](https://github.com/tim-hardcastle/Pipefish/wiki/Interface-types,-part-1).
 
 ## Note on semantics.
 
