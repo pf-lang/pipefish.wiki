@@ -1,4 +1,4 @@
-Every specific Pipefish value has a *concrete type*: `int`, `bool`, `string`, a user-defined struct type, etc. We can instantiate any concrete type with literals (`42`, `"foo"`, false) or with constructors as with structs, enums, and clone types. Concrete types never have subtypes.
+Every specific Pipefish value has a *concrete type*: `int`, `bool`, `string`, a user-defined struct type, etc. We can instantiate any concrete type with literals (`42`, `"foo"`, `false`) or with constructors as with structs, enums, and clone types. Concrete types never have subtypes.
 
 An *abstract type* is just a union of concrete types, e.g `int/float`. Such types clearly do have subtypes, in this case `int` and `float`, but they can never be instantiated: no value can be of type `int/float`, it has to be one or the other.
 
