@@ -14,7 +14,7 @@ Note that by default, variables are given the type of the value they're initiali
 
 As syntactic sugar, you can write e.g. `int?` for `int/null`, etc.
 
-**Note** that you can't compare a non-null value with `NULL`, because you can't compare values of different types. So if you want to know if `foo` of type `int?` is equal to `NULL`, you can't write `foo == NULL` (because that would cause an error at runtime if `foo` *wasn't* `NULL`) but instead must use the expression `foo in null` to test its type membership.
+**Note** that you can't compare a non-null value with `NULL`, because you can't compare values of different types. So if you want to know if a variable `foo` of type `int?` is equal to `NULL`, you can't write `foo == NULL` (because that would cause an error at runtime if `foo` *wasn't* `NULL`) but instead must use the expression `foo in null` to test its type membership.
 
 ## Built-in abstract types
 
