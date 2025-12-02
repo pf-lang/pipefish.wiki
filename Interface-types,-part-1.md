@@ -4,52 +4,18 @@ An interface type defines an abstract type by saying that it is the union of all
 
 For example, there are a number of built-in types for your convenience, such as 
 
-```
-Addable = interface :
-    (x self) + (y self) -> self
-```
+<img width="710" height="78" alt="image" src="https://github.com/user-attachments/assets/85185df0-3a32-455b-8bee-fb24bb57068c" />
 
 This includes every type with an operation which adds a value of that type to another value of thaat type and returns a values of the same type. So it contains at least `int`, `float`, `list`, `string` and `set`, and then whatever other types you decide to define addition on. 
 
 You can also define your own interface types as you please:
 
-```
-Foobarable = interface :
-    foo(x self, y int) -> self
-    bar(x self) -> bool
-```
+<img width="710" height="118" alt="image" src="https://github.com/user-attachments/assets/0debd177-4e44-4417-83ab-0412533ecfb0" />
 
-Besides just defining abstract types they play another role, but we will discuss this on [a later page](https://github.com/tim-hardcastle/Pipefish/wiki/Interface-types,-part-1), after we have introduced modules.
+Besides just defining abstract types they play another role, but we will discuss this on [a later page](https://github.com/tim-hardcastle/Pipefish/wiki/Interface-types,-part-2), after we have introduced modules.
 
-**The built-in interfaces**
+## The built-in interfaces
 
 The built-in interfaces are as follows:
 
-```
-Addable = interface :
-    (x self) + (y self) -> self
-
-Comparable = interface :
-    (x self) < (y self) -> bool
-    (x self) <= (y self) -> bool
-    (x self) > (y self) -> bool
-    (x self) >= (y self) -> bool
-
-Dividable = interface :
-    (x self) / (y self) -> self
-
-Lennable = interface :
-    len(x self) -> int 
-
-Multipliable = interface :
-    (x self) * (y self) -> self
-
-Negatable = interface :
-    -(x self) -> self 
-
-Stringable = interface :
-    string(x self) -> string
-
-Subtractable = interface :
-    (x self) - (y self) -> self
-```
+<img width="710" height="520" alt="image" src="https://github.com/user-attachments/assets/d725f0bf-11cf-42fc-bea7-022f2a0431b8" />
