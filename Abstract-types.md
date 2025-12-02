@@ -22,4 +22,4 @@ The abstract type `any` contains all types that aren't `null` or `tuple`. `struc
 
 ## Note on semantics.
 
-While concrete types are *nominal*, abstract types are *structural*: two abstract types are equal just if they are the union of the same concrete types. So in our example above, `Number` is equal to `int/float` and `float/int`. Or for example if you haven't defined any clons of `rune`, then `clones{rune}` is equal to `rune`.
+While concrete types are *nominal*, abstract types are *structural*: two abstract types are equal just if they are the union of the same concrete types. So in our example above, `Number` is equal to `int/float` and `float/int`. Or for example if you haven't defined any clones of `rune`, then `clones{rune}` is equal to `rune`.
