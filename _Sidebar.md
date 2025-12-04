@@ -36,6 +36,7 @@
     * [Recursion](https://github.com/tim-hardcastle/Pipefish/wiki/Recursion)
 * [Imports and libraries](https://github.com/tim-hardcastle/Pipefish/wiki/Imports-and-libraries)
     * [The fmt library](https://github.com/tim-hardcastle/Pipefish/wiki/The-fmt-library)
+    * [The html library](https://github.com/tim-hardcastle/Pipefish/wiki/The-html-library)
     * [The math library](https://github.com/tim-hardcastle/Pipefish/wiki/The-math-library)
     * [The path library](https://github.com/tim-hardcastle/Pipefish/wiki/The-path-library)
     * [The path/filepath library](https://github.com/tim-hardcastle/Pipefish/wiki/The-filepath-library)
