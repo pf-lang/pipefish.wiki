@@ -1,6 +1,6 @@
 ## Welcome to Pipefish
 
-This manual will teach you how to write Pipefish and how to use its development tools to best effect. It assumes you already know a programming language, so that basic terms like "string" and "variable" don't need defining. It really doesn't matter which language: if you know how to code at all, it's easy to learn how to code in Pipefish.
+This wiki documents the Pipefish programming language. At present, it is also the best resource for learning Pipefish; however, its sections are grouped thematically, rather than in the order of a tutorial: that is, after the introductory section we look at the type system all in one go, then functional Pipefish, then imperative Pipefish, and then all the standard libraries. A little advanced material is saved for the end. Whereas to learn the language you would prefer to absorb a little of the type system, a little functional Pipefish, a little imperative Pipefish, one or two of the standard libraries, and so on round again.
 
 ## Other documents
 
