@@ -39,7 +39,7 @@ Notable differences are:
 
 * Pipefish has a SQL library as standard. This uses *snippets*, Pipefish's general way of embedding DSLs.
 
-* Any form of IO is of course a command rather than a function, and IO commands are given a rather standardized form looking like `get <variable name> from <source>` and `post <value> to <destination>`. This is used for example to get the time from the system clock, or to get data from a SQL database. So for example the `math/rand` library necessarily has a totally different API.
+* Any form of IO is of course a command rather than a function, and IO commands are given a rather standardized form looking like `get <variable name> from <source>` and `post <value> to <destination>`. This is used for example to get the time from the system clock, or to put data into a SQL database.
 
 * The `reflect` library is entirely different, since Pipefish has a different type system, and since the `type` function already tells you the types of values. Instead, the `reflect` library tells you about the types themselves, allowing you to discover e.g. whether a given type is a clone, and if so what its parent is, etc.
 
