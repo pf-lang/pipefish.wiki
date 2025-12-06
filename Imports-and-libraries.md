@@ -58,7 +58,7 @@ The following pages are in this section:
 * [The `math` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-math-library)
 * [The `math/rand` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-rand-library)
 * [The `path` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-path-library)
-* [The `path/filepath library`](https://github.com/tim-hardcastle/Pipefish/wiki/The-filepath-library)
+* [The `path/filepath` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-filepath-library)
 * [The `reflect` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-reflect-library)
 * [The `regexp` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-regexp-library)
 * [The `sql` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-sql-library)
