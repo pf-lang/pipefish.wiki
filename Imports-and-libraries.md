@@ -37,7 +37,9 @@ Producing the standard libraries is usually a matter of wrapping Pipefish functi
 
 Notable differences are:
 
-* Any form of IO is of course a command rather than a function, and IO commands are given a rather standardized form looking like `get <variable name> from <source>` and `post <value> to <destination>`. This is used for example to get the time from the system clock, or to get data from a SQL database. The `sql` library is therefore very different from what you're used to.
+* Pipefish has a SQL library as standard. This uses *snippets*, Pipefish's general way of embedding DSLs.
+
+* Any form of IO is of course a command rather than a function, and IO commands are given a rather standardized form looking like `get <variable name> from <source>` and `post <value> to <destination>`. This is used for example to get the time from the system clock, or to get data from a SQL database. So for example the `math/rand` library necessarily has a totally different API.
 
 * The `reflect` library is entirely different, since Pipefish has a different type system, and since the `type` function already tells you the types of values. Instead, the `reflect` library tells you about the types themselves, allowing you to discover e.g. whether a given type is a clone, and if so what its parent is, etc.
 
@@ -48,6 +50,7 @@ The following pages are in this section:
 * [The `fmt` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-fmt-library)
 * [The `html` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-html-library)
 * [The `math` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-math-library)
+* [The `math/rand` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-rand-library)
 * [The `path` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-path-library)
 * [The `path/filepath library`](https://github.com/tim-hardcastle/Pipefish/wiki/The-filepath-library)
 * [The `reflect` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-reflect-library)
