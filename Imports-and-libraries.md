@@ -43,7 +43,7 @@ Notable differences are:
 
 * The `reflect` library is entirely different, since Pipefish has a different type system, and since the `type` function already tells you the types of values. Instead, the `reflect` library tells you about the types themselves, allowing you to discover e.g. whether a given type is a clone, and if so what its parent is, etc.
 
-This version of Pipefish comes with the standard libraries `fmt`, `html`, `math`, `math/rand`, `path`, `path/filepath`, `reflect`, `regexp`, `sql`, `strings`, `time`, and `unicode`. These are imported with their bare name rather than a filepath, e.g:
+This version of Pipefish comes with the standard libraries `fmt`, `html`, `math`, `math/rand`, `path`, `path/filepath`, `reflect`, `regexp`, `sql`, `strings`, `terminal`, `time`, and `unicode`. These are imported with their bare name rather than a filepath, e.g:
 ```
 import
 
@@ -63,5 +63,6 @@ The following pages are in this section:
 * [The `regexp` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-regexp-library)
 * [The `sql` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-sql-library)
 * [The `strings` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-strings-library)
+* [The terminal library](https://github.com/tim-hardcastle/Pipefish/wiki/The-terminal-library)
 * [The `time` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-time-library)
 * [The `unicode` library](https://github.com/tim-hardcastle/Pipefish/wiki/The-unicode-library)
