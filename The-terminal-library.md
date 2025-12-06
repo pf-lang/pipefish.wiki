@@ -7,14 +7,14 @@ The `terminal` library, as the name suggests, allows input and output from and t
 
 ## Commands
 
-### post (x any?) to (s Screen)
+### `post (x any?) to (s Screen)`
 
 Posts the value to the terminal the service is running on.
 
-### get (x ref) from (k Keyboard) : builtin "get_from_input"
+### `get (x ref) from (k Keyboard)`
 
 Gets input from the keyboard of the terminal the service is running on, using `k[prompt]` as a prompt.
 
-### get (x ref) from masked (k Keyboard) : builtin "get_from_masked_input"
+### `get (x ref) from masked (k Keyboard)`
 
 Gets masked input from the keyboard of the terminal the service is running on, using `k[prompt]` as a prompt.
