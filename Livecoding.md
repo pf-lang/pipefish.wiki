@@ -2,7 +2,7 @@
 
 So if you also have autosave turned on in your editor (as we strongly recommend), then changes in your code will propagate through to the service without you needing to do anything. Try it out! If you're still running the service from the previous section, change `Hello` to `Hi there` in the script, and see what happens.
 
-<img width="710" height="265" alt="image" src="https://github.com/user-attachments/assets/f04ccc31-2731-4bc8-af22-e43c9580bb6f" />
+<img width="701" height="589" alt="image" src="https://github.com/user-attachments/assets/923c7177-ba34-4921-9105-775721fd3c79" />
 
 Livecoding can be turned on and off with `hub live on` and `hub live off`.
 
