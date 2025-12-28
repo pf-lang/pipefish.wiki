@@ -54,7 +54,6 @@
     * [The regexp library](https://github.com/tim-hardcastle/Pipefish/wiki/The-regexp-library)
     * [The sql library](https://github.com/tim-hardcastle/Pipefish/wiki/The-sql-library)
     * [The strings library](https://github.com/tim-hardcastle/Pipefish/wiki/The-strings-library)
-    * [The strings library](https://github.com/tim-hardcastle/Pipefish/wiki/The-strings-library)
     * [The terminal library](https://github.com/tim-hardcastle/Pipefish/wiki/The-terminal-library)
     * [The time library](https://github.com/tim-hardcastle/Pipefish/wiki/The-time-library)
     * [The unicode library](https://github.com/tim-hardcastle/Pipefish/wiki/The-unicode-library)
