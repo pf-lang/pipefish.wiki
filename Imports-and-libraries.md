@@ -43,12 +43,13 @@ Notable differences are:
 
 * The `reflect` library is entirely different, since Pipefish has a different type system, and since the `type` function already tells you the types of values. Instead, the `reflect` library tells you about the types themselves, allowing you to discover e.g. whether a given type is a clone, and if so what its parent is, etc.
 
-This version of Pipefish comes with the standard libraries `fmt`, `html`, `math`, `math/rand`, `path`, `path/filepath`, `reflect`, `regexp`, `sql`, `strings`, `terminal`, `time`, and `unicode`. These are imported with their bare name rather than a filepath, e.g:
+This version of Pipefish comes with the standard libraries `fmt`, `html`, `math`, `math/big`, `math/cmplx`, `math/rand`, `path`, `path/filepath`, `reflect`, `regexp`, `sql`, `strings`, `terminal`, `time`, and `unicode`. These are imported with their bare name rather than a filepath, e.g:
 ```
 import
 
 "unicode"
 "sql"
+"math/cmplx`
 
 ```
 The following pages are in this section:
