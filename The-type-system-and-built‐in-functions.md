@@ -16,3 +16,4 @@ The following pages are in this section.
 * [Validation and parameterized types](https://github.com/tim-hardcastle/Pipefish/wiki/Validation-and-parameterized-types)
 * [Type system diagram](https://github.com/tim-hardcastle/Pipefish/wiki/Type-system-diagram)
 * [Type conversion and reflection](https://github.com/tim-hardcastle/Pipefish/wiki/Type-conversion-and-reflection)
+* [Type aliases](https://github.com/tim-hardcastle/Pipefish/wiki/Type-aliases)
