@@ -65,6 +65,7 @@
     * [SQL interop](https://github.com/tim-hardcastle/Pipefish/wiki/SQL-interop)
     * [Microservices](https://github.com/tim-hardcastle/Pipefish/wiki/Microservices)
     * [Golang interop](https://github.com/tim-hardcastle/Pipefish/wiki/Golang-interop)
+    * [Wrapper types](https://github.com/tim-hardcastle/Pipefish/wiki/Wrapper-types)
     * [Roll your own IO](https://github.com/tim-hardcastle/Pipefish/wiki/Roll-your-own-IO)
     * [Snippets](https://github.com/tim-hardcastle/Pipefish/wiki/Snippets)
     * [Embedding Pipefish in Go](https://github.com/tim-hardcastle/Pipefish/wiki/Embedding-Pipefish-in-Go)
