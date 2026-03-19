@@ -20,13 +20,13 @@ A list, like a string, can be indexed and sliced using the same notation, and as
 
 Notice that when we slice a list or a string, what we are doing is indexing it by something of type `pair`.
 
+Elements can be prepended or appended to a list using the `&` operator, paralleling the syntax used to prepend and append runes to strings.
+
 ## `set`
 
 The `set` type is an unordered, unindexed collection of values: ` set (1, 2, 3)` or `set (42, "walrus")`. The empty set is denoted by `set ()`.
 
-Since a set is unordered, it cannot be indexed or sliced. `len` and `in` work as for lists, as does addition.
-
-Sets can be subtracted: `set(1, 2, 3) - set(2, 4, 6)` returns `set(1, 3)`.
+Since a set is unordered, it cannot be indexed or sliced. `len` and `in` work as for lists, as do `+` and `-`, which behave as you would expect: `set(1, 2, 3) - set(2, 4, 6)` returns `set(1, 3)`. `/\` is used as an intersection operator.
 
 ## `map`
 
