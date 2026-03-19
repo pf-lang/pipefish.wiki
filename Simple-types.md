@@ -44,7 +44,7 @@ We will have a lot more to say about this in later pages.
 
 A rune is a single Unicode codepoint. Rune literals are enclosed in single quotes, e.g. `'f'`, `'魚'`.
 
-Besides the usual operations of equality and inequality, runes can be added to each other or to strings (the next simple type on our list) to makes strings, using the `+` operator: `'p' + 'f'` is `"pf"`.
+Besides the usual operations of equality and inequality, runes can be prepended or appended to strings using the `&` operator.
 
 ## `string`
 
