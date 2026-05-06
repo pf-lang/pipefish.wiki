@@ -4,7 +4,7 @@ In this page we will discuss how the `for` loops in Pipefish work and what you c
 
 ## Functional `for` loops
 
-The `for` loops in Pipefish are based on its parent language Go, which is in turn based on C. For a variety of reasons, some good and some bad, most functional languages don't have C-like `for` loops. To make them work, we need to make some slight changes to the paradigm. Here is an example, a `for` loop which sums the elements of a list:
+The `for` loops in Pipefish are based syntactically on its parent language Go, which is in turn based on C. For a variety of reasons, some good and some bad, most functional languages don't have C-like `for` loops. To make them work, we need to make some slight changes to the paradigm. Here is an example, a `for` loop which sums the elements of a list:
 
 ```
 sum(L list) :
