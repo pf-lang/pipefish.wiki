@@ -27,7 +27,7 @@
     * [Introducing functions](https://github.com/tim-hardcastle/Pipefish/wiki/Introducing-functions)
     * [Infixes, postfixes, etc](https://github.com/tim-hardcastle/Pipefish/wiki/Infixes,-postfixes,-etc)
     * [Function signatures and overloading](https://github.com/tim-hardcastle/Pipefish/wiki/Function-signatures-and-overloading)
-    * [Local constants and inner functions](https://github.com/tim-hardcastle/Pipefish/wiki/Local-constants-and-inner-functions)
+    * [Local constants and inner functions](https://github.com/tim-hardcastle/Pipefish/wiki/Local-variables-and-inner-functions)
     * [First-class functions, lambdas, closures](https://github.com/tim-hardcastle/Pipefish/wiki/First%E2%80%90class-functions,-lambdas,-closures)
     * [For loops](https://github.com/tim-hardcastle/Pipefish/wiki/For-loops)
     * [Piping](https://github.com/tim-hardcastle/Pipefish/wiki/Piping)
