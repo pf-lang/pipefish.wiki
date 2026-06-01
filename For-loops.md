@@ -36,11 +36,19 @@ sum(L list) :
 
 The third part of the "header" of the `for` loop, the `i + 1`, *is an expression* that says what happens to the index variable `i` each time we go round the loop, and the body of the `for` loop *is an expression* that says what happens to the bound variable `a` each time we go round.
 
+And this means that there are three ways we can validly look at the `for` loop:
+
+* We can read it very easily as being the imperative loop it replaces.
+* We can regard it from a mathematical point of view, and say that `a` and `i` are bound variables.
+* We can regard it from a functional-programming point of view, and say that we're using lots of really nice syntactic sugar to declare a closure (the body of which is the body of the `for` loop) and then pass it to a really powerful and useful higher-order function.
+
+And because all these ways of looking at it are valid, the claim that `for` loops are pure and referentially-transparent and don't mutate their variables is more than a sleight-of-hand: we have merely improved *syntactically* on how we would do the same sort of thing in e.g. Haskell.
+
 ## Multiple bound variables
 
 We can bind more than one variable. Here's an example of a Fibonacci function:
 
-```
+
 fib(n int) :
     from a, b = 0, 1 for i = 0; i < n; i + 1 :
         b, a + b
