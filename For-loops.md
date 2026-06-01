@@ -48,7 +48,7 @@ And because all these ways of looking at it are valid, the claim that `for` loop
 
 We can bind more than one variable. Here's an example of a Fibonacci function:
 
-
+```
 fib(n int) :
     from a, b = 0, 1 for i = 0; i < n; i + 1 :
         b, a + b
