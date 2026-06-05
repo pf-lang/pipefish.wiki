@@ -1,6 +1,6 @@
 #### `hub why(errNo int)`
 
-The initial report of an error is concise. `hub why` provides a more detailed explanation of what has gone wrong, and may suggest a help topic, or how it relates to other errors that are reported at the same time.
+The initial report of an error is concise. `hub why` provides a more detailed explanation of what has gone wrong, and may suggest a help topic.
 
 #### `hub where(errNo int)`
 
@@ -22,7 +22,7 @@ Repeats the list of the last set of errors thrown, to save you from having to sc
 
 #### `hub help (topic string)`
 
-Gives helpful information on the topic. (Although at present the help topics are insufficient in number and idiosyncratically chosen.)
+**TEMPORARILY DEPRECATED**. Gives helpful information on the topic.
 
 #### `hub help`
 
