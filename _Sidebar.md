@@ -74,6 +74,7 @@
     * [Managing services](https://github.com/tim-hardcastle/Pipefish/wiki/Managing-services)
     * [Dealing with errors](https://github.com/tim-hardcastle/Pipefish/wiki/Dealing-with-errors)
     * [Logging](https://github.com/tim-hardcastle/Pipefish/wiki/Logging)
+    * [Testing](https://github.com/tim-hardcastle/Pipefish/wiki/Testing)
 * [Deployment](https://github.com/tim-hardcastle/Pipefish/wiki/Deployment)
     * [Admin setup](https://github.com/tim-hardcastle/Pipefish/wiki/Admin-setup)
     * [Client setup and use](https://github.com/tim-hardcastle/Pipefish/wiki/Client-setup-and-use)
