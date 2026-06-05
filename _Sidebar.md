@@ -42,7 +42,6 @@
     * [Flow of control](https://github.com/tim-hardcastle/Pipefish/wiki/Flow-of-control)
     * [The init and main commands](https://github.com/tim-hardcastle/Pipefish/wiki/The-init-and-main-commands)
     * [Imperative error-handling](https://github.com/tim-hardcastle/Pipefish/wiki/Imperative-error-handling)
-* [Testing](https://github.com/tim-hardcastle/Pipefish/wiki/Testing)
 * [Imports and libraries](https://github.com/tim-hardcastle/Pipefish/wiki/Imports-and-libraries)
     * [The files library](https://github.com/tim-hardcastle/Pipefish/wiki/The-files-library)
     * [The fmt library](https://github.com/tim-hardcastle/Pipefish/wiki/The-fmt-library)
