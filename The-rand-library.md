@@ -27,7 +27,7 @@ This chooses a random value from the range given by the `elements` field of the 
 
 * If `elements` is a list, it selects a random element of the list. E.g: `get x from Random ["one", "two", "three]`.
 * If it's an integer `i`, it selects a random integer in `0::i`.
-* If it's `int`, it selects a random integer from the whole 64-bit rang of integers.
+* If it's `int`, it selects a random integer from the whole 64-bit range of integers.
 * If it's a float `x`, it selects a random float between 0 and `x`.
 * If it's `float`, it selects a random float between 0 and 1.
 * If it's `bool`, it selects randomly from `true` and `false`.
@@ -53,4 +53,4 @@ This returns a random `float` with a normal distribution having mean 0 and stand
 
 ### `get (x ref) from (z Zipf)`
 
-This gets values k ∈ [0, `z.imax`] such that P(k) is proportional to (`z.v`+k)^(-`z.s`). Note that in this one case, the top of the range (`z.imax`) is among the possibilities.
+This gets values k ∈ [0, `z[imax]`] such that P(k) is proportional to (`z.v`+k)^(-`z.s`). Note that in this one case, the top of the range (`z[imax]`) is among the possibilities.
