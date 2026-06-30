@@ -22,6 +22,14 @@ To turn a tuple `t` into a list it is only necessary to wrap it in square bracke
 
 `type` converts a value to its type.
 
+## Cast
+
+`cast <type>, <value>` casts between types, specifically between clone types and their parent types and vice versa, between `int` and enum types, and vice-versa; and from lists of values to structs.
+
+## Unsafe
+
+`unsafe <type>, <value>` casts from a parent type to its clone *without* running any type validation attached to the type. This obviously saves time, but is, as it says "unsafe", and should be used carefully while constructing the basic operations on a type in the library that declares it, not scattered willy-nilly in your code.
+
 ## Reflection
 
 In the list above we briefly noted that `type` converts a value to its type. That is, `type "walrus"` evaluates to `string`, `type 42` evaluates to `int`, etc.
