@@ -20,7 +20,7 @@ We can parameterize this validation. For example, let's make some math-style vec
 ```
 newtype
     
-Vec = clone{i int} list : 
+Vec{i int} = clone list : 
     len(that) == i
     
 def
@@ -66,7 +66,7 @@ newtype
     
 Currency = enum USD, EURO, GBP 
     
-Money = struct{c Currency}(large, small int):
+Money{c Currency} = struct(large, small int):
     0 <= that[large]
     0 <= that[small]
     that[small] < 100
@@ -87,7 +87,7 @@ We can of course implement "generics" merely as a special case where a parameter
 ```
 newtype 
     
-list = clone{T type} list using +, slice :
+list{T type} = clone list using +, slice :
     from a = true for _::el = range that :
         el in T :
             continue 
@@ -104,7 +104,7 @@ Each instance of a parameterized type, e.g. `Vec{3}`, `Money{USA}`, is a distinc
 ```
 newtype
 
-Z = clone{i int} int :
+Z{i int} = clone int :
     0 <= that
     that < i
 
