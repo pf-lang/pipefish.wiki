@@ -8,7 +8,7 @@ And then you will see something like this in your terminal:
 
 This is a REPL. Even though no service is running yet, it will still evaluate expressions using the built-in features of Pipefish.
 
-<img width="710" height="115" alt="image" src="https://github.com/user-attachments/assets/83d3241f-cd07-41a4-85da-67c708fa96c2" />
+<img width="710" height="170" alt="image" src="https://github.com/user-attachments/assets/8aede26f-82b0-4909-b947-79695042007f" />
 
 You can stop it with `hub quit`, or Ctrl+C. We will discuss what the hub is later on.
 
