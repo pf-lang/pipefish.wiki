@@ -4,7 +4,7 @@ To install Pipefish, download and unzip [the Pipefish repository](https://github
 
 And then you will see something like this in your terminal:
 
-<img width="710" height="155" alt="image" src="https://github.com/user-attachments/assets/a9df587f-d78d-4c2e-bbae-0cfe76cb89b5" />
+<img width="710" height="170" alt="image" src="https://github.com/user-attachments/assets/2d6a7e16-3963-46f6-8794-9456e0617cdb" />
 
 This is a REPL. Even though no service is running yet, it will still evaluate expressions using the built-in features of Pipefish.
 
