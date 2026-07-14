@@ -1,6 +1,10 @@
 ## Overview 
 
-The `filepath` library implements utility routines for manipulating filename paths in a way compatible with the target operating system-defined file paths.  The `filepath` package uses either forward slashes or backslashes, depending on the operating system. To process paths such as URLs that always use forward slashes regardless of the operating system, see the `path` package.  Features of the corresponding Golang standard library that require IO to work have been moved to the `files` package ifthey have been implemented at all.  
+The `filepath` library implements utility routines for manipulating filename paths in a way compatible with the target operating system-defined file paths. 
+
+The `filepath` package uses either forward slashes or backslashes, depending on the operating system. To process paths such as URLs that always use forward slashes regardless of the operating system, see the `path` package. 
+
+Features of the corresponding Golang standard library that require IO to work have been moved to the `files` package ifthey have been implemented at all.  
 
 ## Functions 
 
@@ -38,11 +42,15 @@ Tests whether the path is absolute.
 
 ### `isLocal(path string) -> bool`
 
-`isLocal` reports whether `path`, using lexical analysis only, has all of these properties:  
+`isLocal` reports whether `path`, using lexical analysis only, has all of these properties: 
+
+
 - is within the subtree rooted at the directory in which path is evaluated
 - is not an absolute path
 - is not empty
- `IsLocal` is a purely lexical operation. In particular, it does not account for the effect of any symbolic links that may exist in the filesystem.  
+
+
+`IsLocal` is a purely lexical operation. In particular, it does not account for the effect of any symbolic links that may exist in the filesystem.  
 
 ### `join(elem ... string) -> string`
 
@@ -50,7 +58,9 @@ Join joins any number of path elements into a single path, separating them with 
 
 ### `localize(path string)`
 
-`localize` converts a slash-separated path into an operating system path. The input path must be a valid path. It returns an error if the path cannot be represented by the operating system.  The path returned by Localize will always be local, as reported by IsLocal.  
+`localize` converts a slash-separated path into an operating system path. The input path must be a valid path. It returns an error if the path cannot be represented by the operating system. 
+
+The path returned by Localize will always be local, as reported by IsLocal.  
 
 ### `match(pattern string, name string)`
 
@@ -58,7 +68,11 @@ Join joins any number of path elements into a single path, separating them with 
 
 ### `rel(basepath string, targpath string)`
 
-`rel` returns a relative path that is lexically equivalent to `targPath` when joined to `basePath` with an intervening separator. That is, `join(basePath, rel(basePath, targPath))` is equivalent to `targPath` itself.  The returned path will always be relative to basePath, even if basePath and targPath share no elements. `rel` calls `clean` on the result.  An error is returned if targPath can't be made relative to basePath or if knowing the current working directory would be necessary to compute it.  
+`rel` returns a relative path that is lexically equivalent to `targPath` when joined to `basePath` with an intervening separator. That is, `join(basePath, rel(basePath, targPath))` is equivalent to `targPath` itself. 
+
+The returned path will always be relative to basePath, even if basePath and targPath share no elements. `rel` calls `clean` on the result. 
+
+An error is returned if targPath can't be made relative to basePath or if knowing the current working directory would be necessary to compute it.  
 
 ### `split(path string) -> string, string`
 

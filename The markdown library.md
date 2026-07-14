@@ -1,6 +1,8 @@
 ## Overview 
 
-The `markdown` library implements functions to render markdown in the terminal using the terminal control codes.  The markdown is "Pipefish-flavored", i.e. the colors red, yellow, green, cyan, blue, and purple can be produced by e.g. `<R>foo</>` for red.  
+The `markdown` library implements functions to render markdown in the terminal using the terminal control codes. 
+
+The markdown is "Pipefish-flavored", i.e. the colors red, yellow, green, cyan, blue, and purple can be produced by e.g. `<R>foo</>` for red.  
 
 ## Types 
 

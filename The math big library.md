@@ -2,6 +2,17 @@
 
 The `big` library implements arbitrary-precision arithmetic (big numbers).  
 
+## Types 
+
+### `Float = wrapper *Float`
+
+The big float type.  
+
+### `Int = wrapper *Int`
+
+### `Rat = wrapper *Rat`
+
+The big rational type.  
 ## Functions 
 
 ### `Float(x float) -> Float`
@@ -74,7 +85,9 @@ Tests whether the given `Float` is an integer.
 
 ### `sign(z Float) -> int`
 
-`sign(z)` returns:  
+`sign(z)` returns: 
+
+
 - `-1` if `z < 0`
 - `0` if `z == 0`
 - `1` if `z > 0`
@@ -230,7 +243,13 @@ Returns the result of a bitwise `or` operation on two `Int`s.
 
 ### `probablyPrime(z Int, n int) -> bool`
 
-`probablyPrime` reports whether `x` is probably prime, applying the Miller-Rabin test with `n` pseudorandomly chosen bases as well as a Baillie-PSW test.  If `x` is prime, ProbablyPrime returns true. If `x` is chosen randomly and not prime, `probablyPrime` probably returns false. The probability of returning true for a randomly chosen non-prime is at most ¼ⁿ.  ProbablyPrime is 100% accurate for inputs less than 2⁶⁴. See Menezes et al., Handbook of Applied Cryptography, 1997, pp. 145-149, and FIPS 186-4 Appendix F for further discussion of the error probabilities.  ProbablyPrime is not suitable for judging primes that an adversary may have crafted to fool the test.  
+`probablyPrime` reports whether `x` is probably prime, applying the Miller-Rabin test with `n` pseudorandomly chosen bases as well as a Baillie-PSW test. 
+
+If `x` is prime, ProbablyPrime returns true. If `x` is chosen randomly and not prime, `probablyPrime` probably returns false. The probability of returning true for a randomly chosen non-prime is at most ¼ⁿ. 
+
+ProbablyPrime is 100% accurate for inputs less than 2⁶⁴. See Menezes et al., Handbook of Applied Cryptography, 1997, pp. 145-149, and FIPS 186-4 Appendix F for further discussion of the error probabilities. 
+
+ProbablyPrime is not suitable for judging primes that an adversary may have crafted to fool the test.  
 
 ### `quo(x Int, y Int) -> Int`
 
@@ -250,7 +269,9 @@ Returns the result of a bitwise left shift of `x` by `n` bits.
 
 ### `sign(z Int) -> int`
 
-`sign(z)` returns:  
+`sign(z)` returns: 
+
+
 - `-1` if `z < 0`
 - `0` if `z == 0`
 - `1` if `z > 0`
@@ -354,7 +375,7 @@ Converts a `Rat` to a built-in `float` value.
 
 ### `floatString(z Rat, prec int) -> string`
 
-returns a string representation of `x` in decimal form with `prec` digits of precision after the radix point. The last digit is rounded to nearest, with halves rounded away from zero.  
+Returns a string representation of `x` in decimal form with `prec` digits of precision after the radix point. The last digit is rounded to nearest, with halves rounded away from zero.  
 
 ### `inv(x Rat) -> Rat`
 
@@ -374,7 +395,9 @@ Returns a string representation of `z` in the form `"a/b"` if `b != 1`, and in t
 
 ### `sign(z Rat) -> int`
 
-`sign(z)` returns:  
+`sign(z)` returns: 
+
+
 - `-1` if `z < 0`
 - `0` if `z == 0`
 - `1` if `z > 0`

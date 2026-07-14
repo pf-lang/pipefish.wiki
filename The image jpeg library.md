@@ -1,6 +1,8 @@
 ## Overview 
 
-Package `jpeg` supplies a .jpeg encoder and decoder.  JPEG is defined in ITU-T T.81: https://www.w3.org/Graphics/JPEG/itu-t81.pdf. The `image` library supplies an `Image` type and some basic functions to handle it. The `color` package implements types for representing colors in the usual color models.  
+Package `jpeg` supplies a .jpeg encoder and decoder. 
+
+JPEG is defined in ITU-T T.81: https://www.w3.org/Graphics/JPEG/itu-t81.pdf. The `image` library supplies an `Image` type and some basic functions to handle it. The `color` package implements types for representing colors in the usual color models.  
 
 ## Types 
 

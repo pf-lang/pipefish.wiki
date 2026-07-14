@@ -1,6 +1,8 @@
 ## Overview 
 
-The `url` library parses URLs and implements query escaping.  See RFC 3986. This package generally follows RFC 3986, except where it deviates for compatibility reasons. RFC 6874 is followed for IPv6 zone literals.  
+The `url` library parses URLs and implements query escaping. 
+
+See RFC 3986. This package generally follows RFC 3986, except where it deviates for compatibility reasons. RFC 6874 is followed for IPv6 zone literals.  
 
 ## Types 
 
@@ -43,7 +45,9 @@ Tests whether the `Url` is absolute.
 
 ### `parse(rawUrl string) -> Url / error`
 
-Parses a raw url into a `URL` structure.  The url may be relative (a path, without a host) or absolute (starting with a scheme). Trying to parse a hostname and path without a scheme is invalid but may not necessarily return an error, due to parsing ambiguities.  
+Parses a raw url into a `URL` structure. 
+
+The url may be relative (a path, without a host) or absolute (starting with a scheme). Trying to parse a hostname and path without a scheme is invalid but may not necessarily return an error, due to parsing ambiguities.  
 
 ### `parseInContext(v Url, rawUrl string) -> Url / error`
 
@@ -51,7 +55,9 @@ Parses a `string` into a `Url` in the context of `v`. The URL may be relative or
 
 ### `parseQuery(query string) -> map / error`
 
-ParseQuery parses the URL-encoded query string and returns a map listing the values specified for each key. `parseQuery` always returns a non-nil map containing all the valid query parameters found. If the string is ill-formed, the function will return an `error` describing the first decoding problem encountered.  The `query` parameter is expected to be a list of key=value settings separated by ampersands. A setting without an equals sign is interpreted as a key set to an empty value. Settings containing a non-URL-encoded semicolon are considered invalid.  
+ParseQuery parses the URL-encoded query string and returns a map listing the values specified for each key. `parseQuery` always returns a non-nil map containing all the valid query parameters found. If the string is ill-formed, the function will return an `error` describing the first decoding problem encountered. 
+
+The `query` parameter is expected to be a list of key=value settings separated by ampersands. A setting without an equals sign is interpreted as a key set to an empty value. Settings containing a non-URL-encoded semicolon are considered invalid.  
 
 ### `parseRequestUri(rawUrl string) -> Url / error`
 
@@ -63,11 +69,15 @@ ParseRequestURI parses a raw url into a `Url` structure. It assumes that the url
 
 ### `pathUnescape(s string) -> string / error`
 
-`pathUnescape` does the inverse transformation of PathEscape, converting each 3-byte encoded substring of the form "%AB" into the hex-decoded byte 0xAB. It returns an error if any % is not followed by two hexadecimal digits.  `pathUnescape` is identical to `queryUnescape` except that it does not unescape '+' to ' ' (space).  
+`pathUnescape` does the inverse transformation of PathEscape, converting each 3-byte encoded substring of the form "%AB" into the hex-decoded byte 0xAB. It returns an error if any % is not followed by two hexadecimal digits. 
+
+`pathUnescape` is identical to `queryUnescape` except that it does not unescape '+' to ' ' (space).  
 
 ### `port(u Url) -> string`
 
-Returns the port part of `u[host]`, without the leading colon.  If `u[host]` doesn't contain a valid numeric port, `port` returns an empty string.  
+Returns the port part of `u[host]`, without the leading colon. 
+
+If `u[host]` doesn't contain a valid numeric port, `port` returns an empty string.  
 
 ### `query(u Url)`
 

@@ -10,12 +10,18 @@ The `path` library supplies utility routines for manipulating slash-separated pa
 
 ### `clean(p string) -> string`
 
-`clean` returns the shortest path name equivalent to path by purely lexical processing. It applies the following rules iteratively until no further processing can be done:  
+`clean` returns the shortest path name equivalent to path by purely lexical processing. It applies the following rules iteratively until no further processing can be done: 
+
+
 - Replace multiple slashes with a single slash.
 - Eliminate each . path name element (the current directory).
 - Eliminate each inner .. path name element (the parent directory) along with the non-.. element that precedes it.
 - Eliminate .. elements that begin a rooted path: that is, replace "/.." by "/" at the beginning of a path.
- The returned path ends in a slash only if it is the root "/".  If the result of this process is an empty string, `clean` returns the string "."  
+
+
+The returned path ends in a slash only if it is the root "/". 
+
+If the result of this process is an empty string, `clean` returns the string "."  
 
 ### `dir(p string) -> string`
 

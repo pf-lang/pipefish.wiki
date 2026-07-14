@@ -15,7 +15,9 @@ Compares a bcrypt hashed password with its possible plaintext equivalent. on suc
 
 ### `hash(s string) -> string / error`
 
-Returns the bcrypt hash of the password using the default cost defined in this package.  `hash` does not accept passwords longer than 72 characters, which is the longest password bcrypt will operate on.  
+Returns the bcrypt hash of the password using the default cost defined in this package. 
+
+`hash` does not accept passwords longer than 72 characters, which is the longest password bcrypt will operate on.  
 
 ### `hash(s string, cost int) -> string / error`
 

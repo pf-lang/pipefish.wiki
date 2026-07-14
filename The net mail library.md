@@ -1,6 +1,10 @@
 ## Overview 
 
-The `mail` library implements parsing of mail messages.  For the most part, this package follows the syntax as specified by RFC 5322 and extended by RFC 6532. Notable divergences:  
+The `mail` library implements parsing of mail messages. 
+
+For the most part, this package follows the syntax as specified by RFC 5322 and extended by RFC 6532. Notable divergences: 
+
+
 - Obsolete address formats are not parsed, including addresses with embedded route information.
 - The full range of spacing (the CFWS syntax element) is not supported, such as breaking addresses across lines.
 - No unicode normalization is performed.
@@ -77,7 +81,9 @@ Represents an `Address` as a string.
 
 ### `compare(t Time, u Time) -> int`
 
-`compare(t, u)` compares two times. The result is:  
+`compare(t, u)` compares two times. The result is: 
+
+
 - `-1` if `t` is before `u`
 - `0` if `t` is equal to `u`
 - `+1` if `t` is after `u`

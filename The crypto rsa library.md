@@ -1,6 +1,8 @@
 ## Overview 
 
-The `rsa` library implements RSA encryption as specified in PKCS #1 and RFC 8017.  The original specification for encryption and signatures with RSA is PKCS #1 and the terms "RSA encryption" and "RSA signatures" by default refer to PKCS #1 version 1.5. However, that specification has flaws and new designs should use version 2, usually called by just OAEP and PSS, where possible.  
+The `rsa` library implements RSA encryption as specified in PKCS #1 and RFC 8017. 
+
+The original specification for encryption and signatures with RSA is PKCS #1 and the terms "RSA encryption" and "RSA signatures" by default refer to PKCS #1 version 1.5. However, that specification has flaws and new designs should use version 2, usually called by just OAEP and PSS, where possible.  
 
 ## Types 
 

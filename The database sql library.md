@@ -11,6 +11,10 @@ The available drivers for creating a SQL connection.
 ### `Varchar{i int} = clone string`
 
 A type templace corresponding to SQL's `VARCHAR(i)`, and automatically converted to and from it.  
+
+### `SqlDb = wrapper *DB`
+
+A connection to a SQL database. This is a non-standard type, a wrapper around Golang's `*sql.DB` type, and does not implement `==`, `!=`, or serialization.  
 ## Commands 
 
 ### `get(x ref) as (t type) from (y SqlDb, query snippet)`

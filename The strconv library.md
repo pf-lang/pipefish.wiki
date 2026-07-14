@@ -6,7 +6,11 @@ The `strconv` library supplies utility functions for converting betweens strings
 
 ### `formatFloat(f float64, fmt rune, prec int) -> string`
 
-`formatFloat` converts the floating-point number `f` to a string, according to the format `fmt` and precision `prec`. It rounds the result assuming that the original was obtained from a floating-point value of bitSize bits (32 for float32, 64 for float64).  The format fmt is one of  
+`formatFloat` converts the floating-point number `f` to a string, according to the format `fmt` and precision `prec`. It rounds the result assuming that the original was obtained from a floating-point value of bitSize bits (32 for float32, 64 for float64). 
+
+The format fmt is one of 
+
+
 - 'b' (-ddddp±ddd, a binary exponent),
 - 'e' (-d.dddde±dd, a decimal exponent),
 - 'E' (-d.ddddE±dd, a decimal exponent),
@@ -15,7 +19,9 @@ The `strconv` library supplies utility functions for converting betweens strings
 - 'G' ('E' for large exponents, 'f' otherwise),
 - 'x' (-0xd.ddddp±ddd, a hexadecimal fraction and binary exponent), or
 - 'X' (-0Xd.ddddP±ddd, a hexadecimal fraction and binary exponent).
- The precision `prec` controls the number of digits (excluding the exponent) printed by the 'e', 'E', 'f', 'g', 'G', 'x', and 'X' formats. For 'e', 'E', 'f', 'x', and 'X', it is the number of digits after the decimal point. For 'g' and 'G' it is the maximum number of significant digits (trailing zeros are removed). The special precision -1 uses the smallest number of digits necessary such that ParseFloat will return `f` exactly. The exponent is written as a decimal integer; for all formats other than 'b', it will be at least two digits.  
+
+
+The precision `prec` controls the number of digits (excluding the exponent) printed by the 'e', 'E', 'f', 'g', 'G', 'x', and 'X' formats. For 'e', 'E', 'f', 'x', and 'X', it is the number of digits after the decimal point. For 'g' and 'G' it is the maximum number of significant digits (trailing zeros are removed). The special precision -1 uses the smallest number of digits necessary such that ParseFloat will return `f` exactly. The exponent is written as a decimal integer; for all formats other than 'b', it will be at least two digits.  
 
 ### `formatInt(i int, base int) -> string`
 
@@ -23,7 +29,11 @@ The `strconv` library supplies utility functions for converting betweens strings
 
 ### `parseInt(s string, base int) -> int / error`
 
-`parseInt`` interprets a string `s`` in the given base (0, 2 to 36) and returns the corresponding integer.  The string may begin with a leading sign: "+" or "-".  If the `base` argument is 0, the true base is implied by the string's prefix following the sign (if present): 2 for "0b", 8 for "0" or "0o", 16 for "0x", and 10 otherwise. Also, for argument base 0 only, underscore characters are permitted as defined by the Go syntax for integer literals.  
+`parseInt`` interprets a string `s`` in the given base (0, 2 to 36) and returns the corresponding integer. 
+
+The string may begin with a leading sign: "+" or "-". 
+
+If the `base` argument is 0, the true base is implied by the string's prefix following the sign (if present): 2 for "0b", 8 for "0" or "0o", 16 for "0x", and 10 otherwise. Also, for argument base 0 only, underscore characters are permitted as defined by the Go syntax for integer literals.  
 
 ### `parseInt(s string) -> int / error`
 
