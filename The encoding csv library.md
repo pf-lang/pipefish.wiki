@@ -14,6 +14,13 @@ The source `normal string,"quoted-field"` results in the fields `normal string`,
 
 Within a quoted-field a quote character followed by a second quote character is considered a single quote: `"the ""word"" is true","a ""quoted-field"""` results in `the "word" is true`, `a "quoted-field"`. Newlines and commas may be included in a quoted-field  
 
+## Modules 
+
+### ` ("encoding/csv")`
+
+### ` ("errors")`
+
+### ` ("strings")`
 ## Functions 
 
 ### `encode(L list) -> string / error`

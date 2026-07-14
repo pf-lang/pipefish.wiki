@@ -4,6 +4,9 @@ The `markdown` library implements functions to render markdown in the terminal u
 
 The markdown is "Pipefish-flavored", i.e. the colors red, yellow, green, cyan, blue, and purple can be produced by e.g. `<R>foo</>` for red.  
 
+## Modules 
+
+### ` ("github.com/tim-hardcastle/pipefish/source/text")`
 ## Types 
 
 ### `MdFormat = struct (leftMargin string, width int)`

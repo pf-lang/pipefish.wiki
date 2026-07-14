@@ -4,6 +4,17 @@ Package `png` supplies a .png encoder and decoder.
 
 The PNG specification is at https://www.w3.org/TR/PNG/. The `image` library supplies an `Image` type and some basic functions to handle it. The `color` package implements types for representing colors in the usual color models.  
 
+## Modules 
+
+### ` ("image/png")`
+
+### ` ("image/color")`
+
+### ` ("image")`
+
+### ` ("os")`
+
+### ` ("fmt")`
 ## Types 
 
 ### `Image = clone list`

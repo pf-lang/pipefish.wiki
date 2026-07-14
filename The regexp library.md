@@ -4,6 +4,11 @@ The `regexp` library implements regular expression search.
 
 The syntax of the regular expressions accepted is the same general syntax used by Perl, Python, and other languages. More precisely, it is the syntax accepted by RE2 and described at https://golang.org/s/re2syntax, except for \C.  
 
+## Modules 
+
+### ` ("regexp")`
+
+### ` ("errors")`
 ## Functions 
 
 ### `match(pattern string, text string) -> bool / error`

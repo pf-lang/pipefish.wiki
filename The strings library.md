@@ -2,6 +2,11 @@
 
 The `strings` library supplies functions for handling the built-in `string` type.  
 
+## Modules 
+
+### ` ("strings")`
+
+### ` ("errors")`
 ## Functions 
 
 ### `compare(a string, b string) -> int`

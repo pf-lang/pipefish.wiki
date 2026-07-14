@@ -2,6 +2,9 @@
 
 The `json` library implements semantic processing of JSON as specified in RFC 8259.  
 
+## Modules 
+
+### `strings ("/home/runner/work/pipefish/pipefish/source/initializer/libraries/strings.pf")`
 ## Types 
 
 ### `Json = clone snippet`

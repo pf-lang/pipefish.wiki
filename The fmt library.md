@@ -2,6 +2,9 @@
 
 The `fmt` library implements formatting that wraps around Go's string formatting functions.  
 
+## Modules 
+
+### ` ("fmt")`
 ## Functions 
 
 ### `errorf(format string, a ... any)`

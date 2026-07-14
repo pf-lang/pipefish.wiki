@@ -2,6 +2,9 @@
 
 The `html` library provides functions for escaping and unescaping HTML text.  
 
+## Modules 
+
+### ` ("html")`
 ## Functions 
 
 ### `escapeString(s string) -> string`

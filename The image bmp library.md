@@ -2,6 +2,17 @@
 
 Package `bmp` supplies a .bmp encoder and decoder. The .bmp format is specified at http://www.digicamsoft.com/bmp/bmp.html. The `image` library supplies an `Image` type and some basic functions to handle it. The `color` package implements types for representing colors in the usual color models.  
 
+## Modules 
+
+### ` ("golang.org/x/image/bmp")`
+
+### ` ("image/color")`
+
+### ` ("image")`
+
+### ` ("os")`
+
+### ` ("fmt")`
 ## Types 
 
 ### `Image = clone list`

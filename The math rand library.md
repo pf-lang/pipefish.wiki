@@ -2,6 +2,11 @@
 
 The `rand` library supplies a random number generator. It is not cryptographically secure: for that, you should use the `crypto/rand` package instead.  
 
+## Modules 
+
+### `reflect ("/home/runner/work/pipefish/pipefish/source/initializer/libraries/reflect.pf")`
+
+### ` ("math/rand")`
 ## Types 
 
 ### `Exponential = struct `

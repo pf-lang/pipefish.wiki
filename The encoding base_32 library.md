@@ -2,6 +2,9 @@
 
 The`base_32` library implements base32 encoding as specified by RFC 4648.  
 
+## Modules 
+
+### ` ("encoding/base32")`
 ## Types 
 
 ### `Encoding = clone string`

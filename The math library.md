@@ -2,6 +2,9 @@
 
 The `math` package implements basic math functions for the `float` type.  
 
+## Modules 
+
+### ` ("math")`
 ## Functions 
 
 ### `abs(x float) -> float`

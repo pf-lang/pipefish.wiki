@@ -2,6 +2,9 @@
 
 The `base_64` library implements base64 encoding as specified by RFC 4648.  
 
+## Modules 
+
+### ` ("encoding/base64")`
 ## Types 
 
 ### `Encoding = struct (padding bool, key string)`

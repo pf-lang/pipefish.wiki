@@ -2,6 +2,13 @@
 
 The `rand` library implements a cryptographically secure random number generator.  
 
+## Modules 
+
+### ` ("crypto/rand")`
+
+### ` ("math/big")`
+
+### `big ("/home/runner/work/pipefish/pipefish/source/initializer/libraries/math/big.pf")`
 ## Types 
 
 ### `RandomInt = struct (max string / Int)`

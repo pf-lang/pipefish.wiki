@@ -6,6 +6,9 @@ The `filepath` package uses either forward slashes or backslashes, depending on 
 
 Features of the corresponding Golang standard library that require IO to work have been moved to the `files` package ifthey have been implemented at all.  
 
+## Modules 
+
+### ` ("path/filepath")`
 ## Functions 
 
 ### `abs(path string)`

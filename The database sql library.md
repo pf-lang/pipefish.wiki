@@ -2,6 +2,9 @@
 
 The `sql` library provides access to SQL databases.  
 
+## Modules 
+
+### ` ("database/sql")`
 ## Types 
 
 ### `SqlDriver = enum COCKROACHDB, FIREBIRD_SQL, MARIADB, MICROSOFT_SQL_SERVER, MYSQL, ORACLE, POSTGRESQL, SNOWFLAKE, SQLITE, TIDB`

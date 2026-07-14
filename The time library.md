@@ -2,6 +2,9 @@
 
 The `time` library implements a `Time` type, functions to handle it, and a getter to get the current time from the system clock.  
 
+## Modules 
+
+### ` ("time")`
 ## Types 
 
 ### `Weekday = enum SUNDAY, MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY`

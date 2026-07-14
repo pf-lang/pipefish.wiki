@@ -4,6 +4,17 @@ The `aes` library implements AES encryption as defined in U.S. Federal Informati
 
 The AES operations in this package are not implemented using constant-time algorithms. An exception is when running on systems with enabled hardware support for AES that makes these operations constant-time. Examples include amd64 systems using AES-NI extensions and s390x systems using Message-Security-Assist extensions. On such systems, when the result of NewCipher is passed to cipher.NewGCM, the GHASH operation used by GCM is also constant-time.  
 
+## Modules 
+
+### ` ("crypto/aes")`
+
+### ` ("crypto/cipher")`
+
+### ` ("crypto/rand")`
+
+### ` ("encoding/base64")`
+
+### ` ("io")`
 ## Types 
 
 ### `AesEncode = struct (key string, plaintext string)`

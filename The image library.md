@@ -2,6 +2,9 @@
 
 The `image` library supplies an `Image` type and some basic functions to handle it. The `color` package implements types for representing colors in the usual color models.  
 
+## Modules 
+
+### ` ("fmt")`
 ## Types 
 
 ### `Image = clone list`

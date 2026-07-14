@@ -2,6 +2,11 @@
 
 The `exec` library supplies access to OS commands.  
 
+## Modules 
+
+### ` ("os/exec")`
+
+### ` ("github.com/google/shlex")`
 ## Types 
 
 ### `Os = clone snippet`

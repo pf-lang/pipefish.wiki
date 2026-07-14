@@ -2,6 +2,9 @@
 
 The `bcrypt` library implements Provos and Mazières's bcrypt adaptive hashing algorithm. See (http://www.usenix.org/event/usenix99/provos/provos.pdf.)  
 
+## Modules 
+
+### ` ("golang.org/x/crypto/bcrypt")`
 ## Constants 
 
 ### `DEFAULT_COST`

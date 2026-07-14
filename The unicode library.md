@@ -2,6 +2,9 @@
 
 The `unicode` library provides data and functions to test some properties of Unicode code points.  
 
+## Modules 
+
+### ` ("unicode")`
 ## Types 
 
 ### `Case = enum UPPER_CASE, LOWER_CASE, TITLE_CASE, MAX_CASE`

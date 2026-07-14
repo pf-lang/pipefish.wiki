@@ -2,6 +2,13 @@
 
 The `big` library implements arbitrary-precision arithmetic (big numbers).  
 
+## Modules 
+
+### ` ("math/big")`
+
+### ` ("errors")`
+
+### ` ("strconv")`
 ## Types 
 
 ### `Float = wrapper *Float`

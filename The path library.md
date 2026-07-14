@@ -2,6 +2,11 @@
 
 The `path` library supplies utility routines for manipulating slash-separated paths.  
 
+## Modules 
+
+### ` ("path")`
+
+### ` ("errors")`
 ## Functions 
 
 ### `base(p string) -> string`

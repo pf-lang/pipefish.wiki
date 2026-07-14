@@ -2,6 +2,15 @@
 
 The `files` library implements some basic file-handling commands.  
 
+## Modules 
+
+### ` ("io/ioutil")`
+
+### ` ("path/filepath")`
+
+### ` ("os")`
+
+### ` ("errors")`
 ## Types 
 
 ### `FileSearchMode = enum NONRECURSIVE, RECURSIVE`

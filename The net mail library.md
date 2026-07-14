@@ -11,6 +11,19 @@ For the most part, this package follows the syntax as specified by RFC 5322 and 
 - A leading `from` line is permitted, as in mbox format (RFC 4155).
 The `time` library implements a `Time` type, functions to handle it, and a getter to get the current time from the system clock.  
 
+## Modules 
+
+### ` ("time")`
+
+### ` ("net/mail")`
+
+### ` ("strings")`
+
+### ` ("io")`
+
+### ` ("errors")`
+
+### ` ("time")`
 ## Types 
 
 ### `Weekday = enum SUNDAY, MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY`

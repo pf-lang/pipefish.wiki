@@ -2,6 +2,9 @@
 
 The `strconv` library supplies utility functions for converting betweens strings and things of type `float` and `int`.  
 
+## Modules 
+
+### ` ("strconv")`
 ## Functions 
 
 ### `formatFloat(f float64, fmt rune, prec int) -> string`
