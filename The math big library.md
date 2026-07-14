@@ -74,7 +74,11 @@ Tests whether the given `Float` is an integer.
 
 ### `sign(z Float) -> int`
 
-`sign(z)` returns:  `-1` if `z < 0` `0` if `z == 0` `1` if `z > 0`  
+`sign(z)` returns:  
+- `-1` if `z < 0`
+- `0` if `z == 0`
+- `1` if `z > 0`
+ 
 
 ### `sqrt(z Float) -> Float`
 
@@ -246,7 +250,11 @@ Returns the result of a bitwise left shift of `x` by `n` bits.
 
 ### `sign(z Int) -> int`
 
-`sign(z)` returns:  `-1` if `z < 0` `0` if `z == 0` `1` if `z > 0`  
+`sign(z)` returns:  
+- `-1` if `z < 0`
+- `0` if `z == 0`
+- `1` if `z > 0`
+ 
 
 ### `sqrt(x Int) -> Int`
 
@@ -362,18 +370,22 @@ Returns the numerator of a `Rat`.
 
 ### `ratString(z Rat) -> string`
 
-Returns a string representation of `z` in the form `"a/b"`` if `b != 1``, and in the form "a" if b == 1.  
+Returns a string representation of `z` in the form `"a/b"` if `b != 1`, and in the form `"a"` if `b == 1`.  
 
 ### `sign(z Rat) -> int`
 
-`sign(z)` returns:  `-1` if `z < 0` `0` if `z == 0` `1` if `z > 0`  
+`sign(z)` returns:  
+- `-1` if `z < 0`
+- `0` if `z == 0`
+- `1` if `z > 0`
+ 
 
 ### `string(z Rat)`
 
-Returns a string representation of `z`` in the form `"a/b"`` (even if `b == 1``).  
+Returns a string representation of `z` in the form `"a/b"` (even if `b == 1`).  
 
 
 
----
+## Notes
 
 *This page is automatically generated from the Pipefish standard library. Any edits made directly to this wiki page will be overwritten the next time the documentation is regenerated.*

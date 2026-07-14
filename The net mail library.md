@@ -1,6 +1,11 @@
 ## Overview 
 
-The `mail` library implements parsing of mail messages.  For the most part, this package follows the syntax as specified by RFC 5322 and extended by RFC 6532. Notable divergences:  - Obsolete address formats are not parsed, including addresses with embedded route information. - The full range of spacing (the CFWS syntax element) is not supported, such as breaking addresses across lines. - No unicode normalization is performed. - A leading `from` line is permitted, as in mbox format (RFC 4155). The `time` library implements a `Time` type, functions to handle it, and a getter to get the current time from the system clock.  
+The `mail` library implements parsing of mail messages.  For the most part, this package follows the syntax as specified by RFC 5322 and extended by RFC 6532. Notable divergences:  
+- Obsolete address formats are not parsed, including addresses with embedded route information.
+- The full range of spacing (the CFWS syntax element) is not supported, such as breaking addresses across lines.
+- No unicode normalization is performed.
+- A leading `from` line is permitted, as in mbox format (RFC 4155).
+The `time` library implements a `Time` type, functions to handle it, and a getter to get the current time from the system clock.  
 
 ## Types 
 
@@ -72,7 +77,11 @@ Represents an `Address` as a string.
 
 ### `compare(t Time, u Time) -> int`
 
-`compare(t, u)` compares two times. The result is:  - `-1` if `t` is before `u` - `0` if `t` is equal to `u` - `+1` if `t` is after `u`  
+`compare(t, u)` compares two times. The result is:  
+- `-1` if `t` is before `u`
+- `0` if `t` is equal to `u`
+- `+1` if `t` is after `u`
+ 
 
 ### `equal(t Time, u Time) -> bool`
 
@@ -168,6 +177,6 @@ Represents an `Address` as a string.
 
 
 
----
+## Notes
 
 *This page is automatically generated from the Pipefish standard library. Any edits made directly to this wiki page will be overwritten the next time the documentation is regenerated.*

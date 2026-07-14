@@ -74,6 +74,6 @@ Returns a set of all the concrete types that are subtypes of the given type.
 
 
 
----
+## Notes
 
 *This page is automatically generated from the Pipefish standard library. Any edits made directly to this wiki page will be overwritten the next time the documentation is regenerated.*

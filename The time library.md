@@ -40,7 +40,11 @@ Populates the reference variable with a `Time` representing the current time.
 
 ### `compare(t Time, u Time) -> int`
 
-`compare(t, u)` compares two times. The result is:  - `-1` if `t` is before `u` - `0` if `t` is equal to `u` - `+1` if `t` is after `u`  
+`compare(t, u)` compares two times. The result is:  
+- `-1` if `t` is before `u`
+- `0` if `t` is equal to `u`
+- `+1` if `t` is after `u`
+ 
 
 ### `equal(t Time, u Time) -> bool`
 
@@ -136,6 +140,6 @@ Populates the reference variable with a `Time` representing the current time.
 
 
 
----
+## Notes
 
 *This page is automatically generated from the Pipefish standard library. Any edits made directly to this wiki page will be overwritten the next time the documentation is regenerated.*

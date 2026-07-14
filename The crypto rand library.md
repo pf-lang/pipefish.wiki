@@ -31,6 +31,6 @@ Returns a cryptographically random string using the standard RFC 4648 base32 alp
 
 
 
----
+## Notes
 
 *This page is automatically generated from the Pipefish standard library. Any edits made directly to this wiki page will be overwritten the next time the documentation is regenerated.*

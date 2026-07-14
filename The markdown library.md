@@ -27,6 +27,6 @@ Converts a snippet to a string by applying the `string` function to each of its 
 
 
 
----
+## Notes
 
 *This page is automatically generated from the Pipefish standard library. Any edits made directly to this wiki page will be overwritten the next time the documentation is regenerated.*

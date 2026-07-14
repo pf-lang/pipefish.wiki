@@ -38,7 +38,11 @@ Tests whether the path is absolute.
 
 ### `isLocal(path string) -> bool`
 
-`isLocal` reports whether `path`, using lexical analysis only, has all of these properties:  - is within the subtree rooted at the directory in which path is evaluated - is not an absolute path - is not empty  `IsLocal` is a purely lexical operation. In particular, it does not account for the effect of any symbolic links that may exist in the filesystem.  
+`isLocal` reports whether `path`, using lexical analysis only, has all of these properties:  
+- is within the subtree rooted at the directory in which path is evaluated
+- is not an absolute path
+- is not empty
+ `IsLocal` is a purely lexical operation. In particular, it does not account for the effect of any symbolic links that may exist in the filesystem.  
 
 ### `join(elem ... string) -> string`
 
@@ -70,6 +74,6 @@ splitList splits a list of paths joined by the OS-specific list separator. Unlik
 
 
 
----
+## Notes
 
 *This page is automatically generated from the Pipefish standard library. Any edits made directly to this wiki page will be overwritten the next time the documentation is regenerated.*
