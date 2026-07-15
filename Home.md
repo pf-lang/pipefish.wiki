@@ -11,7 +11,7 @@ However, this document is at present the best resource for learning Pipefish, an
 * [Functional core, imperative shell](https://github.com/tim-hardcastle/pipefish/blob/main/docs/functional-core-imperative-shell.md). A synopsis of the language paradigm.
 * [Pipefish and the lambda calculus](https://github.com/tim-hardcastle/pipefish/blob/main/docs/pipefish-and-the-lambda-calculs.md). A quick look at the fact that Pipefish is the lambda calculus with a ton of sugar poured on it.
 * [Architecture of Pipefish](https://github.com/tim-hardcastle/pipefish/blob/main/docs/the-whys-of-pipefish.md). This explains broadly how the initializer/compiler/VM work.
-* * [Pipefish for Gophers](https://github.com/tim-hardcastle/pipefish/blob/main/docs/for-gophers.md). This explains the relationship between Go and Pipefish for people who already know Go.
+* [Pipefish for Gophers](https://github.com/tim-hardcastle/pipefish/blob/main/docs/for-gophers.md). This explains the relationship between Go and Pipefish for people who already know Go.
 * [The whys of Pipefish](https://github.com/tim-hardcastle/pipefish/blob/main/docs/the-whys-of-pipefish.md). This explains the reasoning behind some lower-level design choices which are sufficiently unusual as to need explanation.
 
 ## Our mascot, René the pipefish
