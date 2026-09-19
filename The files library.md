@@ -4,13 +4,13 @@ The `files` library implements some basic file-handling commands.
 
 ## Modules 
 
-### ` ("io/ioutil")`
+### ` ("os")`
 
 ### ` ("path/filepath")`
 
-### ` ("os")`
-
 ### ` ("errors")`
+
+### ` ("github.com/tim-hardcastle/pipefish/source/filesystem")`
 ## Types 
 
 ### `FileSearchMode = enum NONRECURSIVE, RECURSIVE`
@@ -58,18 +58,20 @@ Writes the string to the given file, creating it if it doesn't exist and overwri
 
 Deletes the given file.  
 
-### `goDeleteFile(fname string)`
+### `goDeleteFile(fileSystem FileSystem, fname string)`
 
-### `goPutStringInFile(output string, fname string)`
+### `goPutStringInFile(fileSystem FileSystem, output string, fname string)`
 ## Functions 
 
-### `goFileExists(fname string)`
+### `goFileExists(fileSystem FileSystem, fname string)`
 
-### `goGetFile(fname string)`
+### `goGetFile(fileSystem FileSystem, fname string)`
 
-### `goGetFilenames(filenames Filenames)`
+### `getFileSystem(t type)`
 
-### `goGetDirectoryNames(directoryNames DirectoryNames)`
+### `goGetFilenames(fileSystem FileSystem, filenames Filenames)`
+
+### `goGetDirectoryNames(fileSystem FileSystem, directoryNames DirectoryNames)`
 
 
 
