@@ -4,10 +4,6 @@ The `files` library implements some basic file-handling commands.
 
 ## Modules 
 
-### ` ("os")`
-
-### ` ("path/filepath")`
-
 ### ` ("errors")`
 
 ### ` ("github.com/tim-hardcastle/pipefish/source/filesystem")`
