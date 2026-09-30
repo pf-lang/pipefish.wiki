@@ -1,45 +1,52 @@
-## Overview 
 
-The `color` package implements types for representing colors in the usual color models.  
+## Types
 
-## Types 
+### `Cmyk = struct (c int, m int, y int, k int) :`
 
-### `Cmyk = struct (c int, m int, y int, k int)`
+Represents a fully opaque color in the CMYK color model, with 8 bit for each dimension.
 
-Represents a fully opaque color in the CMYK color model, with 8 bit for each dimension.  
 
-### `Gray = struct (g int)`
+### `Gray = struct (g int) :`
 
-Represents a shade of gray in 8-bit gray scale.  
+Represents a shade of gray in 8-bit gray scale.
 
-### `Rgba = struct (r int, g int, b int, a int)`
 
-Represents a color in the RGBA color model, with 8 bits for each dimension.  
+### `Rgba = struct (r int, g int, b int, a int) :`
 
-### `Rgb = struct (r int, g int, b int)`
+Represents a color in the RGBA color model, with 8 bits for each dimension.
 
-Like `Rgba`, but every color is fully opaque.  
 
-### `Rgba_64 = struct (r int, g int, b int, a int)`
+### `Rgb = struct (r int, g int, b int) :`
 
-Represents a color in the RGBA color model, with 16 bits for each dimension.  
+Like `Rgba`, but every color is fully opaque.
 
-### `Rgb_64 = struct (r int, g int, b int)`
 
-Like `Rgba_64`, but every color is fully opaque.  
+### `Rgba_64 = struct (r int, g int, b int, a int) :`
 
-### `YCbCr = struct (y int, cb int, cr int)`
+Represents a color in the RGBA color model, with 16 bits for each dimension.
 
-Representation of a fully opaque 24-bit Y'CbCr color, having 8 bits each for one luma and two chroma components.  
 
-### `Color = abstract Cmyk/Gray/Rgb/Rgba/Rgb_64/Rgba_64/YCbCr`
+### `Rgb_64 = struct (r int, g int, b int) :`
 
-The abstract type containing the various color types, `Rgb`, `Rgba`, `Cmyk`, etc.  
-## Functions 
+Like `Rgba_64`, but every color is fully opaque.
 
-### `swatch(c Color)`
 
-Returns a string consisting of "█" with control codes so that it'll display the given color.  
+### `YCbCr = struct (y int, cb int, cr int) :`
+
+Representation of a fully opaque 24-bit Y'CbCr color, having 8 bits each for one luma and two chroma components.
+
+
+### `Color = abstract Cmyk/Gray/Rgb/Rgba/Rgb_64/Rgba_64/YCbCr :`
+
+The abstract type containing the various color types, `Rgb`, `Rgba`, `Cmyk`, etc.
+
+
+## Functions
+
+### `swatch(c Color) :`
+
+Returns a string consisting of "█" with control codes so that it'll display the given color.
+
 
 
 

@@ -1,43 +1,40 @@
-## Overview 
 
-The `http` library supplies an HTTP client implementation. 
+## Types
 
-Acting as a server is built into Pipefish services and there is no good reason to duplicate this functionality.  
+### `Http = struct (url string?, contentType string?) :`
 
-## Modules 
+Data structure saying where to post and what to post to.
 
-### ` ("io")`
 
-### ` ("net/http")`
+### `Response = struct (body string) :`
 
-### ` ("strings")`
-## Types 
+Data type containing an HTTP response.
 
-### `Http = struct (url string?, contentType string?)`
 
-Data structure saying where to post and what to post to.  
+## Commands
 
-### `Response = struct (body string)`
+### `post to (h Http, body snippet) :`
 
-Data type containing an HTTP response.  
-## Commands 
+Posts `body` to the url specified in the `url` field of `h`.
 
-### `post to (h Http, body snippet)`
 
-Posts `body` to the url specified in the `url` field of `h`.  
+### `post to (h Http, body any) :`
 
-### `post to (h Http, body any)`
+Posts `body` to the url specified in the `url` field of `h`.
 
-Posts `body` to the url specified in the `url` field of `h`.  
 
-### `get(x ref) from (h Http)`
+### `get(x ref) from (h Http) :`
 
-Gets an HTTP response from the url specified in the `url` field of `h`.  
-## Functions 
+Gets an HTTP response from the url specified in the `url` field of `h`.
 
-### `Http(url string)`
 
-Overloads the `Http` constructor to default to a `NULL` value for the `contentType` field when only the url is supplied.  
+## Functions
+
+### `Http(url string) :`
+
+Overloads the `Http` constructor to default to a `NULL` value for the `contentType`
+field when only the url is supplied.
+
 
 
 

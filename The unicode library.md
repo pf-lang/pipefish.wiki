@@ -1,92 +1,107 @@
-## Overview 
 
-The `unicode` library provides data and functions to test some properties of Unicode code points.  
+## Types
 
-## Modules 
+### `Case = enum UPPER_CASE, LOWER_CASE, TITLE_CASE, MAX_CASE :`
 
-### ` ("unicode")`
-## Types 
+An enum representing the various sorts of case recognized by the Unicode standard.
 
-### `Case = enum UPPER_CASE, LOWER_CASE, TITLE_CASE, MAX_CASE`
 
-An enum representing the various sorts of case recognized by the Unicode standard.  
-## Functions 
+## Functions
 
-### `isControl(r rune) -> bool`
+### `isControl(r rune) -> bool :`
 
-`isControl(r)` reports whether `r` is a control character.  
+`isControl(r)` reports whether `r` is a control character.
 
-### `isDigit(r rune) -> bool`
 
-`isDigit(r)` reports whether `r` is a decimal digit.  
+### `isDigit(r rune) -> bool :`
 
-### `isGraphic(r rune) -> bool`
+`isDigit(r)` reports whether `r` is a decimal digit.
 
-`isGraphic(r)` reports whether `r` is defined as a Graphic character by Unicode.  
 
-### `isIn(r rune, bounds ... pair)`
+### `isGraphic(r rune) -> bool :`
 
-`isIn` reports whether the rune lies within any of the bounds in `bounds`.  
+`isGraphic(r)` reports whether `r` is defined as a Graphic character by Unicode.
 
-### `isLetter(r rune) -> bool`
 
-`isLetter(r)` reports whether `r` is a Unicode letter.  
+### `isIn(r rune, bounds ... pair) :`
 
-### `isLower(r rune) -> bool`
+`isIn` reports whether the rune lies within any of the bounds in `bounds`.
 
-`isLower(r)` reports whether `r` is a lower-case letter.  
 
-### `isMark(r rune) -> bool`
+### `isLetter(r rune) -> bool :`
 
-`isMark(r)` reports whether `r` is a Unicode mark character.  
+`isLetter(r)` reports whether `r` is a Unicode letter.
 
-### `isNumber(r rune) -> bool`
 
-`isNumber(r)` reports whether `r` is a Unicode number.  
+### `isLower(r rune) -> bool :`
 
-### `isPrint(r rune) -> bool`
+`isLower(r)` reports whether `r` is a lower-case letter.
 
-`isPrint(r)` reports whether `r` is defined as printable by Pipefish.  
 
-### `isPunct(r rune) -> bool`
+### `isMark(r rune) -> bool :`
 
-`isPunct(r)` reports whether `r` is a Unicode punctuation character.  
+`isMark(r)` reports whether `r` is a Unicode mark character.
 
-### `isSpace(r rune) -> bool`
 
-`isSpace(r)` reports whether `r` is a Unicode white space character.  
+### `isNumber(r rune) -> bool :`
 
-### `isSymbol(r rune) -> bool`
+`isNumber(r)` reports whether `r` is a Unicode number.
 
-`isSymbol(r)` reports whether `r` is a Unicode symbolic character.  
 
-### `isTitle(r rune) -> bool`
+### `isPrint(r rune) -> bool :`
 
-`isTitle(r)` reports whether `r` is a title-case letter.  
+`isPrint(r)` reports whether `r` is defined as printable by Pipefish.
 
-### `isUpper(r rune) -> bool`
 
-`isUpper(r)` reports whether `r` is an upper-case letter.  
+### `isPunct(r rune) -> bool :`
 
-### `simpleFold(r rune) -> rune`
+`isPunct(r)` reports whether `r` is a Unicode punctuation character.
 
-`simpleFold(r)` iterates over Unicode code points equivalent to `r` under Unicode simple case folding.  
 
-### `toCase(c Case, r rune) -> rune`
+### `isSpace(r rune) -> bool :`
 
-Converts `r` to the given case.  
+`isSpace(r)` reports whether `r` is a Unicode white space character.
 
-### `toLower(r rune) -> rune`
 
-`toLower(r)` maps the Unicode letter `r` to lower case.  
+### `isSymbol(r rune) -> bool :`
 
-### `toTitle(r rune) -> rune`
+`isSymbol(r)` reports whether `r` is a Unicode symbolic character.
 
-`toTitle(r)` maps the Unicode letter `r` to title case.  
 
-### `toUpper(r rune) -> rune`
+### `isTitle(r rune) -> bool :`
 
-`toUpper(r)` maps the Unicode letter `r` to upper case.  
+`isTitle(r)` reports whether `r` is a title-case letter.
+
+
+### `isUpper(r rune) -> bool :`
+
+`isUpper(r)` reports whether `r` is an upper-case letter.
+
+
+### `simpleFold(r rune) -> rune :`
+
+`simpleFold(r)` iterates over Unicode code points equivalent to `r` under Unicode simple case folding.
+
+
+### `toCase(c Case, r rune) -> rune :`
+
+Converts `r` to the given case.
+
+
+### `toLower(r rune) -> rune :`
+
+`toLower(r)` maps the Unicode letter `r` to lower case.
+
+
+### `toTitle(r rune) -> rune :`
+
+`toTitle(r)` maps the Unicode letter `r` to title case.
+
+
+### `toUpper(r rune) -> rune :`
+
+`toUpper(r)` maps the Unicode letter `r` to upper case.
+
 
 
 

@@ -1,63 +1,74 @@
-## Overview 
 
-The `files` library implements some basic file-handling commands.  
+## Types
 
-## Modules 
+### `FileSearchMode = enum NONRECURSIVE, RECURSIVE :`
 
-### ` ("errors")`
+The search mode to use when calling `get ... from Filenames` or `get ... from
+DirectoryNames`.
 
-### ` ("github.com/tim-hardcastle/pipefish/source/filesystem")`
-## Types 
 
-### `FileSearchMode = enum NONRECURSIVE, RECURSIVE`
+### `File = struct (filepath string) :`
 
-The search mode to use when calling `get ... from Filenames` or `get ... from DirectoryNames`.  
+Data structure containing the filepath of a file.
 
-### `File = struct (filepath string)`
 
-Data structure containing the filepath of a file.  
+### `FileExists = struct (filepath string) :`
 
-### `FileExists = struct (filepath string)`
+Another data structure containing the filepath of a file, for when we want `get ... from`
+to check for existence.
 
-Another data structure containing the filepath of a file, for when we want `get ... from` to check for existence.  
 
-### `Filenames = struct (directory string, fileSearchMode FileSearchMode)`
+### `Filenames = struct (directory string, fileSearchMode FileSearchMode) :`
 
-A struct to pass to `get ... from` to get the names of the files in a directory.  
+A struct to pass to `get ... from` to get the names of the files in a directory.
 
-### `DirectoryNames = struct (directory string, fileSearchMode FileSearchMode)`
 
-A struct to pass to `get ... from` to get the names of the subdirectories of a directory.  
-## Commands 
+### `DirectoryNames = struct (directory string, fileSearchMode FileSearchMode) :`
 
-### `get(L ref) from (filenames Filenames)`
+A struct to pass to `get ... from` to get the names of the subdirectories of a
+directory.
 
-Populates the reference variable with filenames fitting the criteria in the `Filenames` struct.  
 
-### `get(L ref) from (directoryNames DirectoryNames)`
+## Commands
 
-Populates the reference variable with filenames fitting the criteria in the `Filenames` struct.  
+### `get(L ref) from (filenames Filenames) :`
 
-### `get(contents ref) from (file File)`
+Populates the reference variable with filenames fitting the criteria in the
+`Filenames` struct.
 
-Populates the reference variable with the contents of the file as a string.  
 
-### `get(x ref) from (file FileExists)`
+### `get(L ref) from (directoryNames DirectoryNames) :`
 
-Populates the reference variable with a `bool` saying whether the file exists.  
+Populates the reference variable with filenames fitting the criteria in the
+`Filenames` struct.
 
-### `put(s string) into (file File)`
 
-Writes the string to the given file, creating it if it doesn't exist and overwriting it if it already exists.  
+### `get(contents ref) from (file File) :`
 
-### `delete(file File)`
+Populates the reference variable with the contents of the file as a string.
 
-Deletes the given file.  
+
+### `get(x ref) from (file FileExists) :`
+
+Populates the reference variable with a `bool` saying whether the file exists.
+
+
+### `put(s string) into (file File) :`
+
+Writes the string to the given file, creating it if it doesn't exist and overwriting it
+if it already exists.
+
+
+### `delete(file File) :`
+
+Deletes the given file.
+
 
 ### `goDeleteFile(fileSystem FileSystem, fname string)`
 
 ### `goPutStringInFile(fileSystem FileSystem, output string, fname string)`
-## Functions 
+
+## Functions
 
 ### `goFileExists(fileSystem FileSystem, fname string)`
 

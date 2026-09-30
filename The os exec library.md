@@ -1,27 +1,24 @@
-## Overview 
 
-The `exec` library supplies access to OS commands.  
+## Types
 
-## Modules 
+### `Os = clone snippet :`
 
-### ` ("os/exec")`
+A snippet for containing fragments of OS commands and values to inject into them.
 
-### ` ("github.com/google/shlex")`
-## Types 
 
-### `Os = clone snippet`
+## Commands
 
-A snippet for containing fragments of OS commands and values to inject into them.  
-## Commands 
+### `get(x ref) from (command Os) :`
 
-### `get(x ref) from (command Os)`
+Populates the reference variable with the result of executing the command.
 
-Populates the reference variable with the result of executing the command.  
 
-### `post to (command Os)`
+### `post to (command Os) :`
 
-Executes the command.  
-## Functions 
+Executes the command.
+
+
+## Functions
 
 ### `string(command Os)`
 

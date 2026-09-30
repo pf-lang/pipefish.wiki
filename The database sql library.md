@@ -1,53 +1,66 @@
-## Overview 
 
-The `sql` library provides access to SQL databases.  
+## Types
 
-## Modules 
+### `SqlDriver = enum COCKROACHDB, FIREBIRD_SQL, MARIADB, MICROSOFT_SQL_SERVER, MYSQL, ORACLE, POSTGRESQL, SNOWFLAKE, SQLITE, TIDB :`
 
-### ` ("database/sql")`
-## Types 
+The available drivers for creating a SQL connection.
 
-### `SqlDriver = enum COCKROACHDB, FIREBIRD_SQL, MARIADB, MICROSOFT_SQL_SERVER, MYSQL, ORACLE, POSTGRESQL, SNOWFLAKE, SQLITE, TIDB`
 
-The available drivers for creating a SQL connection.  
+### `Varchar{i int} = clone string :`
 
-### `Varchar{i int} = clone string`
+A type templace corresponding to SQL's `VARCHAR(i)`, and automatically converted to and
+from it.
 
-A type templace corresponding to SQL's `VARCHAR(i)`, and automatically converted to and from it.  
 
-### `SqlDb = wrapper *DB`
+### `SqlDb = wrapper *DB :`
 
-A connection to a SQL database. This is a non-standard type, a wrapper around Golang's `*sql.DB` type, and does not implement `==`, `!=`, or serialization.  
-## Commands 
+A connection to a SQL database. This is a non-standard type, a wrapper around Golang's
+`*sql.DB` type, and does not implement `==`, `!=`, or serialization.
 
-### `get(x ref) as (t type) from (y SqlDb, query snippet)`
 
-Populates the reference variable with the result of the SQL query represented as a value of the given type.  
+## Commands
 
-### `get(x ref) like (t type) from (y SqlDb, query snippet)`
+### `get(x ref) as (t type) from (y SqlDb, query snippet) :`
 
-Populates the reference variable with the result of the SQL query represented as a value like that of the given type, e.g. if the type is `list{MyStructType}` then the value returned will be of type `list`, with its elements of type `StructType`.  
+Populates the reference variable with the result of the SQL query represented as a value
+of the given type.
 
-### `get(r ref) from (y SqlDb, query snippet)`
 
-Populates the reference variable with the result of the SQL query represented as a value of type `list` with elements of type `map`.  
+### `get(x ref) like (t type) from (y SqlDb, query snippet) :`
 
-### `ping(db SqlDb)`
+Populates the reference variable with the result of the SQL query represented as a value
+like that of the given type, e.g. if the type is `list{MyStructType}` then the value
+returned will be of type `list`, with its elements of type `StructType`.
 
-Pings the database to test the connection.  
 
-### `post to (sql SqlDb, command snippet)`
+### `get(r ref) from (y SqlDb, query snippet) :`
 
-Posts the given SQL command to the SQL database.  
-## Functions 
+Populates the reference variable with the result of the SQL query represented as a value
+of type `list` with elements of type `map`.
 
-### `SqlDb(driver SqlDriver, hostpath string, port int, hostname string, username string, password string) -> SqlDb / error`
 
-Returns a SQL connection.  
+### `ping(db SqlDb) :`
 
-### `SqlDb(driver SqlDriver)`
+Pings the database to test the connection.
 
-Supplies a transient in-memory version of the given database. Currently only works for `SQLITE`, until someone writes another one.  
+
+### `post to (sql SqlDb, command snippet) :`
+
+Posts the given SQL command to the SQL database.
+
+
+## Functions
+
+### `SqlDb(driver SqlDriver, hostpath string, port int, hostname string, username string, password string) -> SqlDb / error :`
+
+Returns a SQL connection.
+
+
+### `SqlDb(driver SqlDriver) :`
+
+Supplies a transient in-memory version of the given database. Currently only works for
+`SQLITE`, until someone writes another one.
+
 
 
 

@@ -1,40 +1,48 @@
-## Overview 
 
-The `json` library implements semantic processing of JSON as specified in RFC 8259.  
-
-## Modules 
+## Modules
 
 ### `strings ("/home/runner/work/pipefish/pipefish/source/initializer/libraries/strings.pf")`
-## Types 
 
-### `Json = clone snippet`
+## Types
 
-A type for containing fragments of Json together with values to be injected in it.  
-## Functions 
+### `Json = clone snippet :`
 
-### `string(J Json) -> string`
+A type for containing fragments of Json together with values to be injected in it.
 
-Converts the `Json` type to a `string` by injecting the values, performing sanitation as it does so.  
 
-### `decode(j string)`
+## Functions
 
-Default decoding of Json.  
+### `string(J Json) -> string :`
 
-### `decode(j string) as (T type)`
+Converts the `Json` type to a `string` by injecting the values, performing sanitation
+as it does so.
 
-Decodes Json to type `T`.  
 
-### `decode(j string) like (T type)`
+### `decode(j string) :`
 
-Decodes Json like type `T`: i.e. if `T` is list{MyStructType}, then the result will be of type `list` with elements of type `MyStructType`.  
+Default decoding of Json.
 
-### `encode(x any?) -> string`
 
-Encodes the given value as Json.  
+### `decode(j string) as (T type) :`
 
-### `prettyEncode(x any)`
+Decodes Json to type `T`.
 
-Encodes the given value as Json with indentation.  
+
+### `decode(j string) like (T type) :`
+
+Decodes Json like type `T`: i.e. if `T` is list{MyStructType}, then the result will be
+of type `list` with elements of type `MyStructType`.
+
+
+### `encode(x any?) -> string :`
+
+Encodes the given value as Json.
+
+
+### `prettyEncode(x any) :`
+
+Encodes the given value as Json with indentation.
+
 
 
 

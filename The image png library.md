@@ -1,103 +1,110 @@
-## Overview 
 
-Package `png` supplies a .png encoder and decoder. 
+## Types
 
-The PNG specification is at https://www.w3.org/TR/PNG/. The `image` library supplies an `Image` type and some basic functions to handle it. The `color` package implements types for representing colors in the usual color models.  
+### `Image = clone list :`
 
-## Modules 
+Contains a bitmap, a clone of `list` in which the elements are the columns of the
+bitmap, i.e. lists with elements of type `Color`.
 
-### ` ("image/png")`
 
-### ` ("image/color")`
+### `PngFile = struct (name string) :`
 
-### ` ("image")`
+Contains the name of the file to be read or written to.
 
-### ` ("os")`
 
-### ` ("fmt")`
-## Types 
+### `Config = struct (colorModel type, w int, h int) :`
 
-### `Image = clone list`
+The metadata for an `Image`.
 
-Contains a bitmap, a clone of `list` in which the elements are the columns of the bitmap, i.e. lists with elements of type `Color`.  
 
-### `PngFile = struct (name string)`
+### `Cmyk = struct (c int, m int, y int, k int) :`
 
-Contains the name of the file to be read or written to.  
+Represents a fully opaque color in the CMYK color model, with 8 bit for each dimension.
 
-### `Config = struct (colorModel type, w int, h int)`
 
-The metadata for an `Image`.  
+### `Gray = struct (g int) :`
 
-### `Cmyk = struct (c int, m int, y int, k int)`
+Represents a shade of gray in 8-bit gray scale.
 
-Represents a fully opaque color in the CMYK color model, with 8 bit for each dimension.  
 
-### `Gray = struct (g int)`
+### `Rgba = struct (r int, g int, b int, a int) :`
 
-Represents a shade of gray in 8-bit gray scale.  
+Represents a color in the RGBA color model, with 8 bits for each dimension.
 
-### `Rgba = struct (r int, g int, b int, a int)`
 
-Represents a color in the RGBA color model, with 8 bits for each dimension.  
+### `Rgb = struct (r int, g int, b int) :`
 
-### `Rgb = struct (r int, g int, b int)`
+Like `Rgba`, but every color is fully opaque.
 
-Like `Rgba`, but every color is fully opaque.  
 
-### `Rgba_64 = struct (r int, g int, b int, a int)`
+### `Rgba_64 = struct (r int, g int, b int, a int) :`
 
-Represents a color in the RGBA color model, with 16 bits for each dimension.  
+Represents a color in the RGBA color model, with 16 bits for each dimension.
 
-### `Rgb_64 = struct (r int, g int, b int)`
 
-Like `Rgba_64`, but every color is fully opaque.  
+### `Rgb_64 = struct (r int, g int, b int) :`
 
-### `YCbCr = struct (y int, cb int, cr int)`
+Like `Rgba_64`, but every color is fully opaque.
 
-Representation of a fully opaque 24-bit Y'CbCr color, having 8 bits each for one luma and two chroma components.  
 
-### `Color = abstract Cmyk/Gray/Rgb/Rgba/Rgb_64/Rgba_64/YCbCr`
+### `YCbCr = struct (y int, cb int, cr int) :`
 
-The abstract type containing the various color types, `Rgb`, `Rgba`, `Cmyk`, etc.  
-## Commands 
+Representation of a fully opaque 24-bit Y'CbCr color, having 8 bits each for one luma and two chroma components.
 
-### `get(x ref) from (b PngFile)`
 
-Populates the reference variable with an `Image` loaded from the given file.  
+### `Color = abstract Cmyk/Gray/Rgb/Rgba/Rgb_64/Rgba_64/YCbCr :`
 
-### `post(I Image) to (b PngFile)`
+The abstract type containing the various color types, `Rgb`, `Rgba`, `Cmyk`, etc.
 
-Saves the `Image` to the given file as a .png file.  
-## Functions 
 
-### `newImage(w int, h int, fillColor Color)`
+## Commands
 
-Constructs a new image of the given dimensions and filled with the given color.  
+### `get(x ref) from (b PngFile) :`
 
-### `width(I Image) -> int`
+Populates the reference variable with an `Image` loaded from the given file.
 
-Returns the width of the image.  
 
-### `height(I Image) -> int`
+### `post(I Image) to (b PngFile) :`
 
-Returns the height of the image.  
+Saves the `Image` to the given file as a .png file.
 
-### `(I Image) with (args ... pair) -> Image`
 
-Overloads the standard `with` to perform validation.  
+## Functions
 
-### `model(I Image) -> type`
+### `newImage(w int, h int, fillColor Color) :`
 
-Returns the color model of the image, i.e. a type in the abstract type `Color`.  
+Constructs a new image of the given dimensions and filled with the given color.
 
-### `string(I Image)`
 
-Returns the metadata of the image as a string.  
+### `width(I Image) -> int :`
 
-### `swatch(c Color)`
+Returns the width of the image.
 
-Returns a string consisting of "█" with control codes so that it'll display the given color.  
+
+### `height(I Image) -> int :`
+
+Returns the height of the image.
+
+
+### `(I Image) with (args ... pair) -> Image :`
+
+Overloads the standard `with` to perform validation.
+
+
+### `model(I Image) -> type :`
+
+Returns the color model of the image, i.e. a type in the abstract type `Color`.
+
+
+### `string(I Image) :`
+
+Returns the metadata of the image as a string.
+
+
+### `swatch(c Color) :`
+
+Returns a string consisting of "█" with control codes so that it'll display the given color.
+
 
 
 

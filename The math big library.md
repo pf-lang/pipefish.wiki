@@ -1,418 +1,514 @@
-## Overview 
 
-The `big` library implements arbitrary-precision arithmetic (big numbers).  
+## Types
 
-## Modules 
+### `Float = wrapper *Float :`
 
-### ` ("math/big")`
+The big float type.
 
-### ` ("errors")`
-
-### ` ("strconv")`
-## Types 
-
-### `Float = wrapper *Float`
-
-The big float type.  
 
 ### `Int = wrapper *Int`
 
-### `Rat = wrapper *Rat`
+### `Rat = wrapper *Rat :`
 
-The big rational type.  
-## Functions 
+The big rational type.
 
-### `Float(x float) -> Float`
 
-Constructs a `Float` from a `float`.  
+## Functions
 
-### `Float(s string) -> Float / error`
+### `Float(x float) -> Float :`
 
-Constructs a `Float` from a `string`.  
+Constructs a `Float` from a `float`.
 
-### `Float(r Rat) -> Float`
 
-Constructs a `Float` from a `Rat`.  
+### `Float(s string) -> Float / error :`
 
-### `(x Float) + (y Float) -> Float`
+Constructs a `Float` from a `string`.
 
-Adds two `Float` values.  
 
-### `(x Float) - (y Float) -> Float`
+### `Float(r Rat) -> Float :`
 
-Subtracts one `Float` value from another.  
+Constructs a `Float` from a `Rat`.
 
-### `(x Float) * (y Float) -> Float`
 
-Multiplies two `Float` values.  
+### `(x Float) + (y Float) -> Float :`
 
-### `(x Float) / (y Float) -> Float`
+Adds two `Float` values.
 
-Divides one `Float` value by another.  
 
-### `-(x Float) -> Float`
+### `(x Float) - (y Float) -> Float :`
 
-Negates a `Float` value.  
+Subtracts one `Float` value from another.
 
-### `(x Float) < (y Float) -> bool`
 
-Compares two `Float` values, returning `true` if `x < y`.  
+### `(x Float) * (y Float) -> Float :`
 
-### `(x Float) <= (y Float) -> bool`
+Multiplies two `Float` values.
 
-Compares two `Float` values, returning `true` if `x <= y`.  
 
-### `(x Float) > (y Float) -> bool`
+### `(x Float) / (y Float) -> Float :`
 
-Compares two `Float` values, returning `true` if `x > y`.  
+Divides one `Float` value by another.
 
-### `(x Float) >= (y Float) -> bool`
 
-Compares two `Float` values, returning `true` if `x >= y`.  
+### `-(x Float) -> Float :`
 
-### `abs(x Float) -> Float`
+Negates a `Float` value.
 
-Returns the absolute value of a `Float`.  
 
-### `float(z Float) -> float`
+### `(x Float) < (y Float) -> bool :`
 
-Converts a `Float` to the built-in `float` type.  
+Compares two `Float` values, returning `true` if `x < y`.
 
-### `int(z Float) -> int`
 
-Converts a `Float` to the built-in `int` type.  
+### `(x Float) <= (y Float) -> bool :`
 
-### `isInf(z Float) -> bool`
+Compares two `Float` values, returning `true` if `x <= y`.
 
-Tests whether the given `Float` is an infinity.  
 
-### `isInt(z Float) -> bool`
+### `(x Float) > (y Float) -> bool :`
 
-Tests whether the given `Float` is an integer.  
+Compares two `Float` values, returning `true` if `x > y`.
 
-### `sign(z Float) -> int`
 
-`sign(z)` returns: 
+### `(x Float) >= (y Float) -> bool :`
 
+Compares two `Float` values, returning `true` if `x >= y`.
+
+
+### `abs(x Float) -> Float :`
+
+Returns the absolute value of a `Float`.
+
+
+### `float(z Float) -> float :`
+
+Converts a `Float` to the built-in `float` type.
+
+
+### `int(z Float) -> int :`
+
+Converts a `Float` to the built-in `int` type.
+
+
+### `isInf(z Float) -> bool :`
+
+Tests whether the given `Float` is an infinity.
+
+
+### `isInt(z Float) -> bool :`
+
+Tests whether the given `Float` is an integer.
+
+
+### `sign(z Float) -> int :`
+
+`sign(z)` returns:
 
 - `-1` if `z < 0`
 - `0` if `z == 0`
 - `1` if `z > 0`
- 
 
-### `sqrt(z Float) -> Float`
 
-Returns the square root of a `Float`.  
+### `sqrt(z Float) -> Float :`
 
-### `string(z Float)`
+Returns the square root of a `Float`.
 
-Overloads `string`.  
 
-### `text(z Float, format int, prec int) -> string`
+### `string(z Float) :`
 
-Converts the `Float` to a `string` of the given format and precision.  
+Overloads `string`.
 
-### `Int(i int) -> Int`
 
-Constructs an `Int` from an `int`.  
+### `text(z Float, format int, prec int) -> string :`
 
-### `Int(s string) -> Int / error`
+Converts the `Float` to a `string` of the given format and precision.
 
-Constructs an `Int` from a `string`.  
 
-### `Int(z Float) -> Int`
+### `Int(i int) -> Int :`
 
-Constructs an `Int` from a `Float`.  
+Constructs an `Int` from an `int`.
 
-### `(x Int) + (y Int) -> Int`
 
-Adds two `Int` values.  
+### `Int(s string) -> Int / error :`
 
-### `(x Int) - (y Int) -> Int`
+Constructs an `Int` from a `string`.
 
-Subtracts one `Int` value from another.  
 
-### `(x Int) * (y Int) -> Int`
+### `Int(z Float) -> Int :`
 
-Multiplies two `Int` values.  
+Constructs an `Int` from a `Float`.
 
-### `-(x Int) -> Int`
 
-Negates an `Int`.  
+### `(x Int) + (y Int) -> Int :`
 
-### `(x Int) / (y Int) -> Rat`
+Adds two `Int` values.
 
-`x / y` returns the `Rat` obtained by dividing `x` by `y`.  
 
-### `(x Int) div (y Int) -> Int`
+### `(x Int) - (y Int) -> Int :`
 
-`x div y` returns the `Int` obtained by dividing `x` by `y`.  
+Subtracts one `Int` value from another.
 
-### `(x Int) mod (y Int) -> Int`
 
-Returns the modulus of one `Int` by another.  
+### `(x Int) * (y Int) -> Int :`
 
-### `(x Int) ^ (y Int) -> Int`
+Multiplies two `Int` values.
 
-Returns the exponent of on `Int` by another.  
 
-### `(x Int) < (y Int) -> bool`
+### `-(x Int) -> Int :`
 
-Compares two `Int` values and returns `true` if `x < y`.  
+Negates an `Int`.
 
-### `(x Int) <= (y Int) -> bool`
 
-Compares two `Int` values and returns `true` if `x <= y`.  
+### `(x Int) / (y Int) -> Rat :`
 
-### `(x Int) > (y Int) -> bool`
+`x / y` returns the `Rat` obtained by dividing `x` by `y`.
 
-Compares two `Int` values and returns `true` if `x > y`.  
 
-### `(x Int) >= (y Int) -> bool`
+### `(x Int) div (y Int) -> Int :`
 
-Compares two `Int` values and returns `true` if `x >= y`.  
+`x div y` returns the `Int` obtained by dividing `x` by `y`.
 
-### `abs(x Int) -> Int`
 
-Returns the absolute value of an `Int`.  
+### `(x Int) mod (y Int) -> Int :`
 
-### `andInt(x Int, y Int) -> Int`
+Returns the modulus of one `Int` by another.
 
-Returns the result of a bitwise `and` operation on two `Int`s.  
 
-### `andNotInt(x Int, y Int) -> Int`
+### `(x Int) ^ (y Int) -> Int :`
 
-Returns the result of a bitwise `and not` operation on two `Int`s.  
+Returns the exponent of on `Int` by another.
 
-### `binomial(n int, k int) -> Int`
 
-Returns the binomial coefficient C(n, k).  
+### `(x Int) < (y Int) -> bool :`
 
-### `bit(z Int, i int) -> int`
+Compares two `Int` values and returns `true` if `x < y`.
 
-Returns the value of the `i`th bit of the `Int`, as `0` or `1`.  
 
-### `bitLen(z Int) -> int`
+### `(x Int) <= (y Int) -> bool :`
 
-Returns the length of the absolute value of x in bits. The bit length of 0 is 0.  
+Compares two `Int` values and returns `true` if `x <= y`.
 
-### `divMod(x any?, y any?) -> Int, Int`
 
-`divMod(x, y)` returns the quotient and modulus of `x` by `y`.  
+### `(x Int) > (y Int) -> bool :`
 
-### `exp(x Int, y Int, m Int) -> Int`
+Compares two `Int` values and returns `true` if `x > y`.
 
-Returns `x` to the power `y` mod `abs(m)`. If m == 0, z = x**y unless y <= 0, when z = 1. If m != 0, y < 0, and x and m are not relatively prime, z is unchanged and nil is returned. Modular exponentiation of inputs of a particular size is not a cryptographically constant-time operation.  
 
-### `float(z Int) -> float`
+### `(x Int) >= (y Int) -> bool :`
 
-Converts an `Int` to the built-in `float` type.  
+Compares two `Int` values and returns `true` if `x >= y`.
 
-### `fromString(s string, base int) -> Int / error`
 
-Converts a string in the given base to an `Int`, returning an error if the string isn't well-formed.  
+### `abs(x Int) -> Int :`
 
-### `gcd(a Int, b Int) -> Int`
+Returns the absolute value of an `Int`.
 
-Returns the greatest common denominator of two `Int`s.  
 
-### `int(z Int) -> int`
+### `andInt(x Int, y Int) -> Int :`
 
-Converts an `Int` to the built-in `int` type.  
+Returns the result of a bitwise `and` operation on two `Int`s.
 
-### `isSmallInt(z Int) -> bool`
 
-Returns `true` if the given `Int` will fit into a built-in (64-bit) `int`.  
+### `andNotInt(x Int, y Int) -> Int :`
 
-### `lsh(x Int, n int) -> Int`
+Returns the result of a bitwise `and not` operation on two `Int`s.
 
-Returns the result of a bitwise left shift of `x` by `n` bits.  
 
-### `modInverse(g Int, n Int) -> Int`
+### `binomial(n int, k int) -> Int :`
 
-Returns the inverse of `g` mod `n`.  
+Returns the binomial coefficient C(n, k).
 
-### `modSqrt(x Int, p Int) -> Int`
 
-Returns a square root of `x` mod `p`.  
+### `bit(z Int, i int) -> int :`
 
-### `mulRange(a int, b int) -> Int`
+Returns the value of the `i`th bit of the `Int`, as `0` or `1`.
 
-Returns the result of multiplying the numbers in the range `a::b`.  
 
-### `notInt(x Int) -> Int`
+### `bitLen(z Int) -> int :`
 
-Resturns the result of performing a bitwise `not` on an `Int`.  
+Returns the length of the absolute value of x in bits. The bit length of 0 is 0.
 
-### `orInt(x Int, y Int) -> Int`
 
-Returns the result of a bitwise `or` operation on two `Int`s.  
+### `divMod(x any?, y any?) -> Int, Int :`
 
-### `probablyPrime(z Int, n int) -> bool`
+`divMod(x, y)` returns the quotient and modulus of `x` by `y`.
 
-`probablyPrime` reports whether `x` is probably prime, applying the Miller-Rabin test with `n` pseudorandomly chosen bases as well as a Baillie-PSW test. 
 
-If `x` is prime, ProbablyPrime returns true. If `x` is chosen randomly and not prime, `probablyPrime` probably returns false. The probability of returning true for a randomly chosen non-prime is at most ¼ⁿ. 
+### `exp(x Int, y Int, m Int) -> Int :`
 
-ProbablyPrime is 100% accurate for inputs less than 2⁶⁴. See Menezes et al., Handbook of Applied Cryptography, 1997, pp. 145-149, and FIPS 186-4 Appendix F for further discussion of the error probabilities. 
+Returns `x` to the power `y` mod `abs(m)`. If m == 0, z = x**y unless y <= 0, when z =
+1. If m != 0, y < 0, and x and m are not relatively prime, z is unchanged and nil is
+returned.
+Modular exponentiation of inputs of a particular size is not a cryptographically
+constant-time operation.
 
-ProbablyPrime is not suitable for judging primes that an adversary may have crafted to fool the test.  
 
-### `quo(x Int, y Int) -> Int`
+### `float(z Int) -> float :`
 
-Returns the quotient of `x` by `y` using truncated division.  
+Converts an `Int` to the built-in `float` type.
 
-### `quoRem(x Int, y Int) -> Int, Int`
 
-Returns the quotient and remainder of `x` by `y` using truncated division.  
+### `fromString(s string, base int) -> Int / error :`
 
-### `rem(x Int, y Int) -> Int`
+Converts a string in the given base to an `Int`, returning an error if the string isn't
+well-formed.
 
-Returns the remainder when dividing `x` by `y` using truncated division.  
 
-### `rsh(x Int, n int) -> Int`
+### `gcd(a Int, b Int) -> Int :`
 
-Returns the result of a bitwise left shift of `x` by `n` bits.  
+Returns the greatest common denominator of two `Int`s.
 
-### `sign(z Int) -> int`
 
-`sign(z)` returns: 
+### `int(z Int) -> int :`
 
+Converts an `Int` to the built-in `int` type.
+
+
+### `isSmallInt(z Int) -> bool :`
+
+Returns `true` if the given `Int` will fit into a built-in (64-bit) `int`.
+
+
+### `lsh(x Int, n int) -> Int :`
+
+Returns the result of a bitwise left shift of `x` by `n` bits.
+
+
+### `modInverse(g Int, n Int) -> Int :`
+
+Returns the inverse of `g` mod `n`.
+
+
+### `modSqrt(x Int, p Int) -> Int :`
+
+Returns a square root of `x` mod `p`.
+
+
+### `mulRange(a int, b int) -> Int :`
+
+Returns the result of multiplying the numbers in the range `a::b`.
+
+
+### `notInt(x Int) -> Int :`
+
+Resturns the result of performing a bitwise `not` on an `Int`.
+
+
+### `orInt(x Int, y Int) -> Int :`
+
+Returns the result of a bitwise `or` operation on two `Int`s.
+
+
+### `probablyPrime(z Int, n int) -> bool :`
+
+`probablyPrime` reports whether `x` is probably prime, applying the Miller-Rabin test with
+`n` pseudorandomly chosen bases as well as a Baillie-PSW test.
+
+If `x` is prime, ProbablyPrime returns true. If `x` is chosen randomly and not prime,
+`probablyPrime` probably returns false. The probability of returning true for a randomly
+chosen non-prime is at most ¼ⁿ.
+
+ProbablyPrime is 100% accurate for inputs less than 2⁶⁴. See Menezes et al., Handbook of
+Applied Cryptography, 1997, pp. 145-149, and FIPS 186-4 Appendix F for further
+discussion of the error probabilities.
+
+ProbablyPrime is not suitable for judging primes that an adversary may have crafted to
+fool the test.
+
+
+### `quo(x Int, y Int) -> Int :`
+
+Returns the quotient of `x` by `y` using truncated division.
+
+
+### `quoRem(x Int, y Int) -> Int, Int :`
+
+Returns the quotient and remainder of `x` by `y` using truncated division.
+
+
+### `rem(x Int, y Int) -> Int :`
+
+Returns the remainder when dividing `x` by `y` using truncated division.
+
+
+### `rsh(x Int, n int) -> Int :`
+
+Returns the result of a bitwise left shift of `x` by `n` bits.
+
+
+### `sign(z Int) -> int :`
+
+`sign(z)` returns:
 
 - `-1` if `z < 0`
 - `0` if `z == 0`
 - `1` if `z > 0`
- 
 
-### `sqrt(x Int) -> Int`
 
-Returns ⌊√x⌋, the largest integer such that z² ≤ x.  
+### `sqrt(x Int) -> Int :`
 
-### `string(z Int) -> string`
+Returns ⌊√x⌋, the largest integer such that z² ≤ x.
 
-Overloads `string`.  
 
-### `text(z Int, base int) -> string`
+### `string(z Int) -> string :`
 
-`text` returns the string representation of x in the given base. Base must be between 2 and 62, inclusive. The result uses the lower-case letters 'a' to 'z' for digit values 10 to 35, and the upper-case letters 'A' to 'Z' for digit values 36 to 61. No prefix (such as "0x") is added to the string.  
+Overloads `string`.
 
-### `trailingZeroBits(z Int) -> int`
 
-Returns the number of consecutive least significant zero bits of |x|.  
+### `text(z Int, base int) -> string :`
 
-### `xorInt(x Int, y Int) -> Int`
+`text` returns the string representation of x in the given base. Base must be between 2
+and 62, inclusive. The result uses the lower-case letters 'a' to 'z' for digit values 10
+to 35, and the upper-case letters 'A' to 'Z' for digit values 36 to 61. No prefix (such
+as "0x") is added to the string.
 
-Returns the result of a bitwise `xor` operation on two `Int`s.  
 
-### `Rat(i int, j int) -> Rat`
+### `trailingZeroBits(z Int) -> int :`
 
-Constructs a `Rat` from two `int`s.  
+Returns the number of consecutive least significant zero bits of |x|.
 
-### `Rat(z Float) -> Rat`
 
-Constructs a `Rat` from a `Float`.  
+### `xorInt(x Int, y Int) -> Int :`
 
-### `Rat(s string) -> Rat / error`
+Returns the result of a bitwise `xor` operation on two `Int`s.
 
-Constructs a `Rat` from a `string`.  
 
-### `Rat(x float) -> Rat`
+### `Rat(i int, j int) -> Rat :`
 
-Converts the built-in `float` type to a `Rat`.  
+Constructs a `Rat` from two `int`s.
 
-### `Rat(x Int, y Int)`
 
-Converts two `Int`s to the `Rat` which is their quotient.  
+### `Rat(z Float) -> Rat :`
 
-### `Rat(x Int)`
+Constructs a `Rat` from a `Float`.
 
-Converts an `Int` to its representation as a `Rat`.  
 
-### `Rat(x int)`
+### `Rat(s string) -> Rat / error :`
 
-Converts an `int` to its representation as a `Rat`.  
+Constructs a `Rat` from a `string`.
 
-### `(x Rat) + (y Rat) -> Rat`
 
-Adds two `Rat` values.  
+### `Rat(x float) -> Rat :`
 
-### `(x Rat) - (y Rat) -> Rat`
+Converts the built-in `float` type to a `Rat`.
 
-Subtracts one `Rat` value from another.  
 
-### `(x Rat) * (y Rat) -> Rat`
+### `Rat(x Int, y Int) :`
 
-Multiplies two `Rat` values.  
+Converts two `Int`s to the `Rat` which is their quotient.
 
-### `(x Rat) / (y Rat) -> Rat`
 
-Divides one `Rat` value by another.  
+### `Rat(x Int) :`
 
-### `-(x Rat) -> Rat`
+Converts an `Int` to its representation as a `Rat`.
 
-Negates a `Rat` value.  
 
-### `(x Rat) < (y Rat) -> bool`
+### `Rat(x int) :`
 
-Compares two `Rat` values and returns `true` if `x < y`.  
+Converts an `int` to its representation as a `Rat`.
 
-### `(x Rat) <= (y Rat) -> bool`
 
-Compares two `Rat` values and returns `true` if `x <= y`.  
+### `(x Rat) + (y Rat) -> Rat :`
 
-### `(x Rat) > (y Rat) -> bool`
+Adds two `Rat` values.
 
-Compares two `Rat` values and returns `true` if `x > y`.  
 
-### `(x Rat) >= (y Rat) -> bool`
+### `(x Rat) - (y Rat) -> Rat :`
 
-Compares two `Rat` values and returns `true` if `x >= y`.  
+Subtracts one `Rat` value from another.
 
-### `abs(z Rat)`
 
-Returns the abolute value of `z`.  
+### `(x Rat) * (y Rat) -> Rat :`
 
-### `denom(z Rat) -> Int`
+Multiplies two `Rat` values.
 
-Returns the denominator of `z`.  
 
-### `float(z Rat)`
+### `(x Rat) / (y Rat) -> Rat :`
 
-Converts a `Rat` to a built-in `float` value.  
+Divides one `Rat` value by another.
 
-### `floatString(z Rat, prec int) -> string`
 
-Returns a string representation of `x` in decimal form with `prec` digits of precision after the radix point. The last digit is rounded to nearest, with halves rounded away from zero.  
+### `-(x Rat) -> Rat :`
 
-### `inv(x Rat) -> Rat`
+Negates a `Rat` value.
 
-Returns the inverse of a `Rat`.  
 
-### `isInt(z Rat) -> bool`
+### `(x Rat) < (y Rat) -> bool :`
 
-Tests whether `z` represents an integer.  
+Compares two `Rat` values and returns `true` if `x < y`.
 
-### `num(z Rat) -> Int`
 
-Returns the numerator of a `Rat`.  
+### `(x Rat) <= (y Rat) -> bool :`
 
-### `ratString(z Rat) -> string`
+Compares two `Rat` values and returns `true` if `x <= y`.
 
-Returns a string representation of `z` in the form `"a/b"` if `b != 1`, and in the form `"a"` if `b == 1`.  
 
-### `sign(z Rat) -> int`
+### `(x Rat) > (y Rat) -> bool :`
 
-`sign(z)` returns: 
+Compares two `Rat` values and returns `true` if `x > y`.
 
+
+### `(x Rat) >= (y Rat) -> bool :`
+
+Compares two `Rat` values and returns `true` if `x >= y`.
+
+
+### `abs(z Rat) :`
+
+Returns the abolute value of `z`.
+
+
+### `denom(z Rat) -> Int :`
+
+Returns the denominator of `z`.
+
+
+### `float(z Rat) :`
+
+Converts a `Rat` to a built-in `float` value.
+
+
+### `floatString(z Rat, prec int) -> string :`
+
+Returns a string representation of `x` in decimal form with `prec` digits of precision
+after the radix point. The last digit is rounded to nearest, with halves rounded away
+from zero.
+
+
+### `inv(x Rat) -> Rat :`
+
+Returns the inverse of a `Rat`.
+
+
+### `isInt(z Rat) -> bool :`
+
+Tests whether `z` represents an integer.
+
+
+### `num(z Rat) -> Int :`
+
+Returns the numerator of a `Rat`.
+
+
+### `ratString(z Rat) -> string :`
+
+Returns a string representation of `z` in the form `"a/b"` if `b != 1`, and in the
+form `"a"` if `b == 1`.
+
+
+### `sign(z Rat) -> int :`
+
+`sign(z)` returns:
 
 - `-1` if `z < 0`
 - `0` if `z == 0`
 - `1` if `z > 0`
- 
 
-### `string(z Rat)`
 
-Returns a string representation of `z` in the form `"a/b"` (even if `b == 1`).  
+### `string(z Rat) :`
+
+Returns a string representation of `z` in the form `"a/b"` (even if `b == 1`).
+
 
 
 

@@ -1,164 +1,193 @@
-## Overview 
 
-The `cmplx` library provides basic constants and mathematical functions for complex numbers. Special case handling conforms to the C99 standard Annex G IEC 60559- compatible complex arithmetic.  
+## Types
 
-## Modules 
+### `Complex = wrapper complex128 :`
 
-### ` ("math/cmplx")`
+The complex number type.
 
-### ` ("math")`
 
-### ` ("strconv")`
-## Types 
+## Functions
 
-### `Complex = wrapper complex128`
+### `Complex(a float, b float) -> Complex :`
 
-The complex number type.  
-## Functions 
+Constructs a `Complex` value from two `float` values representing its real and imaginary
+parts.
 
-### `Complex(a float, b float) -> Complex`
 
-Constructs a `Complex` value from two `float` values representing its real and imaginary parts.  
+### `(x Complex) + (y Complex) -> Complex :`
 
-### `(x Complex) + (y Complex) -> Complex`
+Adds two `Complex` values.
 
-Adds two `Complex` values.  
 
-### `(x Complex) - (y Complex) -> Complex`
+### `(x Complex) - (y Complex) -> Complex :`
 
-Subtracts one `Complex` value from another.  
+Subtracts one `Complex` value from another.
 
-### `(x Complex) * (y Complex) -> Complex`
 
-Multiplies two `Complex` values.  
+### `(x Complex) * (y Complex) -> Complex :`
 
-### `(x Complex) / (y Complex) -> Complex`
+Multiplies two `Complex` values.
 
-Divides one `Complex` value by another.  
 
-### `(x Complex) ^ (y Complex) -> Complex`
+### `(x Complex) / (y Complex) -> Complex :`
 
-Exponentiates one `Complex` value by another.  
+Divides one `Complex` value by another.
 
-### `(x Complex) ^ (y float) -> Complex`
 
-Exponentiates a `Complex` value by a `float`.  
+### `(x Complex) ^ (y Complex) -> Complex :`
 
-### `abs(x Complex) -> float`
+Exponentiates one `Complex` value by another.
 
-Returns the modulus of `x`.  
 
-### `acos(x Complex) -> Complex`
+### `(x Complex) ^ (y float) -> Complex :`
 
-Returns the inverse cosine of `x`.  
+Exponentiates a `Complex` value by a `float`.
 
-### `acosh(x Complex) -> Complex`
 
-Returns the inverse hyperbolic cosine of `x`.  
+### `abs(x Complex) -> float :`
 
-### `asin(x Complex) -> Complex`
+Returns the modulus of `x`.
 
-Returns the inverse sine of `x`.  
 
-### `asinh(x Complex) -> Complex`
+### `acos(x Complex) -> Complex :`
 
-Returns the inverse hyperbolic sine of `x`.  
+Returns the inverse cosine of `x`.
 
-### `atan(x Complex) -> Complex`
 
-Returns the inverse tangent of `x`.  
+### `acosh(x Complex) -> Complex :`
 
-### `atanh(x Complex) -> Complex`
+Returns the inverse hyperbolic cosine of `x`.
 
-Returns the inverse hyperbolic tangent of `x`.  
 
-### `conj(x Complex) -> Complex`
+### `asin(x Complex) -> Complex :`
 
-Returns the complex conjugate of `x`.  
+Returns the inverse sine of `x`.
 
-### `cos(x Complex) -> Complex`
 
-Returns the cosine of `x`.  
+### `asinh(x Complex) -> Complex :`
 
-### `cosh(x Complex) -> Complex`
+Returns the inverse hyperbolic sine of `x`.
 
-Returns the hyberbolic cosine of `x`.  
 
-### `cot(x Complex) -> Complex`
+### `atan(x Complex) -> Complex :`
 
-Returns the cotangent of `x`.  
+Returns the inverse tangent of `x`.
 
-### `exp(x Complex) -> Complex`
 
-Returns the exponent of `x`.  
+### `atanh(x Complex) -> Complex :`
 
-### `imag(x Complex) -> float`
+Returns the inverse hyperbolic tangent of `x`.
 
-Returns the imaginary part of `x`.  
 
-### `inf -> Complex`
+### `conj(x Complex) -> Complex :`
 
-Returns infinity.  
+Returns the complex conjugate of `x`.
 
-### `isInf(x Complex) -> bool`
 
-Tests whether `x` is infinity.  
+### `cos(x Complex) -> Complex :`
 
-### `isNaN(x Complex) -> bool`
+Returns the cosine of `x`.
 
-Tests whether `x` is `naN`.  
 
-### `log(x Complex) -> Complex`
+### `cosh(x Complex) -> Complex :`
 
-Returns the natural logarithm of `x`.  
+Returns the hyberbolic cosine of `x`.
 
-### `log_10(x Complex) -> Complex`
 
-Returns the logarithm to the base 10 of `x`.  
+### `cot(x Complex) -> Complex :`
 
-### `naN -> Complex`
+Returns the cotangent of `x`.
 
-Returns `naN`  
 
-### `phase(x Complex) -> float`
+### `exp(x Complex) -> Complex :`
 
-Returns the phase of `x`.  
+Returns the exponent of `x`.
 
-### `polar(x Complex) -> float, float`
 
-Returns the polar co-ordinates of `x`.  
+### `imag(x Complex) -> float :`
 
-### `real(x Complex) -> float`
+Returns the imaginary part of `x`.
 
-Returns the real part of `x`.  
 
-### `rect(r float, θ float) -> Complex`
+### `inf -> Complex :`
 
-Converts polar co-ordinates into a `Complex` value.  
+Returns infinity.
 
-### `sin(x Complex) -> Complex`
 
-Returns the sine of `x`.  
+### `isInf(x Complex) -> bool :`
 
-### `sinh(x Complex) -> Complex`
+Tests whether `x` is infinity.
 
-Returns the hyberbolic since of `x`.  
 
-### `sqrt(x Complex) -> Complex`
+### `isNaN(x Complex) -> bool :`
 
-Returns a square root of `x`.  
+Tests whether `x` is `naN`.
 
-### `string(z Complex) -> string`
 
-Represents `z` as a string.  
+### `log(x Complex) -> Complex :`
 
-### `tan(x Complex) -> Complex`
+Returns the natural logarithm of `x`.
 
-Returns the tangent of `x`.  
 
-### `tanh(x Complex) -> Complex`
+### `log_10(x Complex) -> Complex :`
 
-Returns the hyberbolic tangent of `x`.  
+Returns the logarithm to the base 10 of `x`.
+
+
+### `naN -> Complex :`
+
+Returns `naN`
+
+
+### `phase(x Complex) -> float :`
+
+Returns the phase of `x`.
+
+
+### `polar(x Complex) -> float, float :`
+
+Returns the polar co-ordinates of `x`.
+
+
+### `real(x Complex) -> float :`
+
+Returns the real part of `x`.
+
+
+### `rect(r float, θ float) -> Complex :`
+
+Converts polar co-ordinates into a `Complex` value.
+
+
+### `sin(x Complex) -> Complex :`
+
+Returns the sine of `x`.
+
+
+### `sinh(x Complex) -> Complex :`
+
+Returns the hyberbolic since of `x`.
+
+
+### `sqrt(x Complex) -> Complex :`
+
+Returns a square root of `x`.
+
+
+### `string(z Complex) -> string :`
+
+Represents `z` as a string.
+
+
+### `tan(x Complex) -> Complex :`
+
+Returns the tangent of `x`.
+
+
+### `tanh(x Complex) -> Complex :`
+
+Returns the hyberbolic tangent of `x`.
+
 
 
 

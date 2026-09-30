@@ -1,34 +1,35 @@
-## Overview 
 
-The `markdown` library implements functions to render markdown in the terminal using the terminal control codes. 
+## Types
 
-The markdown is "Pipefish-flavored", i.e. the colors red, yellow, green, cyan, blue, and purple can be produced by e.g. `<R>foo</>` for red.  
+### `MdFormat = struct (leftMargin string, width int) :`
 
-## Modules 
+Specifies a left margin as a string and a width as an int that includes the width of the
+margin.
 
-### ` ("github.com/tim-hardcastle/pipefish/source/text")`
-## Types 
 
-### `MdFormat = struct (leftMargin string, width int)`
+## Functions
 
-Specifies a left margin as a string and a width as an int that includes the width of the margin.  
-## Functions 
+### `render(fmt MdFormat, s string) -> string :`
 
-### `render(fmt MdFormat, s string) -> string`
+Renders the string in the given format.
 
-Renders the string in the given format.  
 
-### `render(fmt MdFormat, S snippet) -> string`
+### `render(fmt MdFormat, S snippet) -> string :`
 
-Converts a snippet to a string by applying the `string` function to each of its elements and concatenates them, then renders the resulting string in the given format.  
+Converts a snippet to a string by applying the `string` function to each of its elements
+and concatenates them, then renders the resulting string in the given format.
 
-### `render(s string) -> string`
 
-Renders the string in a default format with no left margin and a width of 92.  
+### `render(s string) -> string :`
 
-### `render(S snippet) -> string`
+Renders the string in a default format with no left margin and a width of 92.
 
-Converts a snippet to a string by applying the `string` function to each of its elements and concatenates them, then renders the resulting string in the given format.  
+
+### `render(S snippet) -> string :`
+
+Converts a snippet to a string by applying the `string` function to each of its elements
+and concatenates them, then renders the resulting string in the given format.
+
 
 
 

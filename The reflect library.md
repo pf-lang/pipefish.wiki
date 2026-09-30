@@ -1,76 +1,98 @@
-## Overview 
 
-The `reflect` library allows you to find the properties of types, and so all the functions of the `reflect` library take as their arguments things of the built-in type `type`.  
+## Functions
 
-## Functions 
+### `contains(t type, subtype type) -> bool :`
 
-### `contains(t type, subtype type) -> bool`
+Tests whether the second type is a subtype of the first.
 
-Tests whether the second type is a subtype of the first.  
 
-### `elements(t type) -> list`
+### `elements(t type) -> list :`
 
-Returns a list of the elements of an enum type; returns an error if the type is not concrete or not an enum.  
+Returns a list of the elements of an enum type; returns an error if the type is not
+concrete or not an enum.
 
-### `isAbstract(t type) -> bool`
 
-Tests whether the type is abstract, i.e. if it is the union of more than one (or of zero) concrete types.  
+### `isAbstract(t type) -> bool :`
 
-### `isBuiltin(t type) -> bool`
+Tests whether the type is abstract, i.e. if it is the union of more than one (or of
+zero) concrete types.
 
-Tests whether the given type is built-in.  
 
-### `isClone(t type) -> bool`
+### `isBuiltin(t type) -> bool :`
 
-Tests whether the given type is a clone.  
+Tests whether the given type is built-in.
 
-### `isConcrete(t type) -> bool`
 
-Tests whether the given type is concrete.  
+### `isClone(t type) -> bool :`
 
-### `isEmpty(t type) -> bool`
+Tests whether the given type is a clone.
 
-Tests whether the given type is `empty`, the abstract type formed from the union of no concrete types.  
 
-### `isEnum(t type) -> bool`
+### `isConcrete(t type) -> bool :`
 
-Tests whether the given type is an enum.  
+Tests whether the given type is concrete.
 
-### `isStruct(t type) -> bool`
 
-Tests whether the given type is a struct.  
+### `isEmpty(t type) -> bool :`
 
-### `fieldLabels(t type) -> list`
+Tests whether the given type is `empty`, the abstract type formed from the union of no
+concrete types.
 
-If the type is a struct, this returns a list of the labels of its fields, and an error otherwise.  
 
-### `fieldTypes(t type) -> list`
+### `isEnum(t type) -> bool :`
 
-If the type is a struct, this returns a list of the labels of its fields, and an error otherwise.  
+Tests whether the given type is an enum.
 
-### `name(t type) -> string`
 
-Returns the name of the type as a string.  
+### `isStruct(t type) -> bool :`
 
-### `operator(t type) -> string`
+Tests whether the given type is a struct.
 
-Returns the operator of the type; that is, its name if it isn't parameterized and the part before the parameters if it is.  
 
-### `parameterTypes(t type) -> list`
+### `fieldLabels(t type) -> list :`
 
-Returns the types of the type parameters (or an empty list if not parameterized) for clone or struct types, otherwise returns an error.  
+If the type is a struct, this returns a list of the labels of its fields, and an error
+otherwise.
 
-### `parameterValues(t type) -> list`
 
-Returns the values of the type parameters (or an empty list if not parameterized) for clone or struct types, otherwise returns an error.  
+### `fieldTypes(t type) -> list :`
 
-### `parent(t type) -> type`
+If the type is a struct, this returns a list of the labels of its fields, and an error
+otherwise.
 
-Returns the parent of the type if it's a clone, and an error otherwise.  
 
-### `subtypes(t type) -> set`
+### `name(t type) -> string :`
 
-Returns a set of all the concrete types that are subtypes of the given type.  
+Returns the name of the type as a string.
+
+
+### `operator(t type) -> string :`
+
+Returns the operator of the type; that is, its name if it isn't parameterized and the
+part before the parameters if it is.
+
+
+### `parameterTypes(t type) -> list :`
+
+Returns the types of the type parameters (or an empty list if not parameterized) for
+clone or struct types, otherwise returns an error.
+
+
+### `parameterValues(t type) -> list :`
+
+Returns the values of the type parameters (or an empty list if not parameterized) for
+clone or struct types, otherwise returns an error.
+
+
+### `parent(t type) -> type :`
+
+Returns the parent of the type if it's a clone, and an error otherwise.
+
+
+### `subtypes(t type) -> set :`
+
+Returns a set of all the concrete types that are subtypes of the given type.
+
 
 
 

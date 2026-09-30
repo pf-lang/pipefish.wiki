@@ -1,17 +1,10 @@
-## Overview 
 
-The `sha_256` library implements the SHA256 hash algorithm as defined in FIPS 180-4.  
+## Functions
 
-## Modules 
+### `hash(s string) -> string :`
 
-### ` ("crypto/sha256")`
+Computes a SHA256 hash of the given string.
 
-### ` ("fmt")`
-## Functions 
-
-### `hash(s string) -> string`
-
-Computes a SHA256 hash of the given string.  
 
 
 

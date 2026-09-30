@@ -1,147 +1,185 @@
-## Overview 
 
-The `time` library implements a `Time` type, functions to handle it, and a getter to get the current time from the system clock.  
+## Types
 
-## Modules 
+### `Weekday = enum SUNDAY, MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY :`
 
-### ` ("time")`
-## Types 
+An enum containing the days of the week.
 
-### `Weekday = enum SUNDAY, MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY`
 
-An enum containing the days of the week.  
+### `Clock = struct  :`
 
-### `Clock = struct `
+A data structure to pass to `get ... from` to get the current time.
 
-A data structure to pass to `get ... from` to get the current time.  
 
-### `Time = struct (year int, month int, day int, hour int, minute int, second int, nanosecond int, location string)`
+### `Time = struct (year int, month int, day int, hour int, minute int, second int, nanosecond int, location string) :`
 
-A data structure representing a time.  
-## Commands 
+A data structure representing a time.
 
-### `get(x ref) from (c Clock)`
 
-Populates the reference variable with a `Time` representing the current time.  
-## Functions 
+## Commands
 
-### `add(t Time, duration int) -> Time`
+### `get(x ref) from (c Clock) :`
 
-`add(t, duration)` returns the time `t + duration`, with the duration given in nanoseconds.  
+Populates the reference variable with a `Time` representing the current time.
 
-### `addDate(t Time, years int, months int, days int) -> Time`
 
-`addDate(t, years, months, days)` returns the time corresponding to adding the given number of years, months, and days to `t`.  
+## Functions
 
-### `after(t Time, u Time) -> bool`
+### `add(t Time, duration int) -> Time :`
 
-`after(t, u)` reports whether the time instant `t` is after `u`.  
+`add(t, duration)` returns the time `t + duration`, with the duration given in
+nanoseconds.
 
-### `before(t Time, u Time) -> bool`
 
-`before(t, u)` reports whether the time instant `t` is before `u`.  
+### `addDate(t Time, years int, months int, days int) -> Time :`
 
-### `compare(t Time, u Time) -> int`
+`addDate(t, years, months, days)` returns the time corresponding to adding the given
+number of years, months, and days to `t`.
 
-`compare(t, u)` compares two times. The result is: 
 
+### `after(t Time, u Time) -> bool :`
+
+`after(t, u)` reports whether the time instant `t` is after `u`.
+
+
+### `before(t Time, u Time) -> bool :`
+
+`before(t, u)` reports whether the time instant `t` is before `u`.
+
+
+### `compare(t Time, u Time) -> int :`
+
+`compare(t, u)` compares two times. The result is:
 
 - `-1` if `t` is before `u`
 - `0` if `t` is equal to `u`
 - `+1` if `t` is after `u`
- 
 
-### `equal(t Time, u Time) -> bool`
 
-`equal(t, u)` reports whether `t` and `u` represent the same time instant.  
+### `equal(t Time, u Time) -> bool :`
 
-### `format(t Time, layout string) -> string`
+`equal(t, u)` reports whether `t` and `u` represent the same time instant.
 
-`format(t, layout)` returns a textual representation of `t` formatted according to `layout`.  
 
-### `isDst(t Time) -> bool`
+### `format(t Time, layout string) -> string :`
 
-`isDst(t)` reports whether `t` is in daylight saving time.  
+`format(t, layout)` returns a textual representation of `t` formatted according to
+`layout`.
 
-### `ISOWeek(t Time) -> int, int`
 
-`ISOWeek(t)` returns the ISO 8601 year and week number in which `t` occurs.  
+### `isDst(t Time) -> bool :`
 
-### `isZero(t Time) -> bool`
+`isDst(t)` reports whether `t` is in daylight saving time.
 
-`isZero(t)` reports whether `t` represents the zero time instant.  
 
-### `local(t Time) -> Time`
+### `ISOWeek(t Time) -> int, int :`
 
-`local(t)` returns `t` with its location set to the local time zone.  
+`ISOWeek(t)` returns the ISO 8601 year and week number in which `t` occurs.
 
-### `parse(layout string, value string)`
 
-`parse(layout, value)` parses a formatted time string and returns a Time value.  
+### `isZero(t Time) -> bool :`
 
-### `parseDuration(s string)`
+`isZero(t)` reports whether `t` represents the zero time instant.
 
-`parseDuration(s)` parses a duration string.  
 
-### `round(t Time, duration int) -> Time`
+### `local(t Time) -> Time :`
 
-`round(t, duration)` returns the result of rounding `t` to the nearest multiple of `duration` since the zero time.  
+`local(t)` returns `t` with its location set to the local time zone.
 
-### `sub(t Time, u Time) -> int`
 
-`sub(t, u)` returns the duration `t - u`.  
+### `parse(layout string, value string) :`
 
-### `timeIn(t Time, location string)`
+`parse(layout, value)` parses a formatted time string and returns a Time
+value.
 
-`timeIn(t, location)` returns `t` represented in the given IANA time zone location.  
 
-### `timeToUnix(t Time) -> int`
+### `parseDuration(s string) :`
 
-`timeToUnix(t)` returns the Unix time, the number of seconds elapsed since January 1, 1970 UTC.  
+`parseDuration(s)` parses a duration string.
 
-### `timeToUnixMicro(t Time) -> int`
 
-`timeToUnixMicro(t)` returns the Unix time in microseconds.  
+### `round(t Time, duration int) -> Time :`
 
-### `timeToUnixMilli(t Time) -> int`
+`round(t, duration)` returns the result of rounding `t` to the nearest multiple of
+`duration` since the zero time.
 
-`timeToUnixMilli(t)` returns the Unix time in milliseconds.  
 
-### `timeToUnixNano(t Time) -> int`
+### `sub(t Time, u Time) -> int :`
 
-`timeToUnixNano(t)` returns the Unix time in nanoseconds.  
+`sub(t, u)` returns the duration `t - u`.
 
-### `truncate(t Time, duration int) -> Time`
 
-`truncate(t, duration)` returns the result of rounding `t` down to a multiple of `duration` since the zero time.  
+### `timeIn(t Time, location string) :`
 
-### `unixToTime(sec int, nsec int) -> Time`
+`timeIn(t, location)` returns `t` represented in the given IANA time zone
+location.
 
-`unixToTime(sec, usec)` returns the local Time corresponding to the given Unix time.  
 
-### `unixMicroToTime(usec int) -> Time`
+### `timeToUnix(t Time) -> int :`
 
-`unixMicroToTime(usec)` returns the local Time corresponding to the given Unix time expressed in microseconds.  
+`timeToUnix(t)` returns the Unix time, the number of seconds elapsed since
+January 1, 1970 UTC.
 
-### `unixMilliToTime(msec int) -> Time`
 
-`unixMilliToTime(msec)` returns the local Time corresponding to the given Unix time expressed in milliseconds.  
+### `timeToUnixMicro(t Time) -> int :`
 
-### `UTC(t Time) -> Time`
+`timeToUnixMicro(t)` returns the Unix time in microseconds.
 
-`UTC(t)` returns `t` with its location set to UTC.  
 
-### `weekday(t Time) -> Weekday`
+### `timeToUnixMilli(t Time) -> int :`
 
-`weekday(t)` returns the day of the week specified by `t`.  
+`timeToUnixMilli(t)` returns the Unix time in milliseconds.
 
-### `goWeekday(t Time) -> int`
 
-`goWeekday(t)` is an internal helper returning the weekday as an integer.  
+### `timeToUnixNano(t Time) -> int :`
 
-### `yearDay(t Time) -> int`
+`timeToUnixNano(t)` returns the Unix time in nanoseconds.
 
-`yearDay(t)` returns the day of the year specified by `t`, in the range 1 through 365 or 366 inclusive.  
+
+### `truncate(t Time, duration int) -> Time :`
+
+`truncate(t, duration)` returns the result of rounding `t` down to a
+multiple of `duration` since the zero time.
+
+
+### `unixToTime(sec int, nsec int) -> Time :`
+
+`unixToTime(sec, usec)` returns the local Time corresponding to the given
+Unix time.
+
+
+### `unixMicroToTime(usec int) -> Time :`
+
+`unixMicroToTime(usec)` returns the local Time corresponding to the given
+Unix time expressed in microseconds.
+
+
+### `unixMilliToTime(msec int) -> Time :`
+
+`unixMilliToTime(msec)` returns the local Time corresponding to the given
+Unix time expressed in milliseconds.
+
+
+### `UTC(t Time) -> Time :`
+
+`UTC(t)` returns `t` with its location set to UTC.
+
+
+### `weekday(t Time) -> Weekday :`
+
+`weekday(t)` returns the day of the week specified by `t`.
+
+
+### `goWeekday(t Time) -> int :`
+
+`goWeekday(t)` is an internal helper returning the weekday as an integer.
+
+
+### `yearDay(t Time) -> int :`
+
+`yearDay(t)` returns the day of the year specified by `t`, in the range
+1 through 365 or 366 inclusive.
+
 
 
 

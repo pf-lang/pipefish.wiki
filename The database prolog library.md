@@ -1,40 +1,51 @@
-## Types 
+
+## Types
 
 ### `Prolog = wrapper *Interpreter`
-## Commands 
 
-### `add(P Prolog, s string)`
+## Commands
 
-Adds a fact or a rule.  
+### `add(P Prolog, s string) :`
 
-### `add(P Prolog, S snippet)`
+Adds a fact or a rule.
 
-Ditto.  
-## Functions 
 
-### `Prolog -> Prolog`
+### `add(P Prolog, S snippet) :`
 
-Initializes an empty interpreter.  
+Ditto.
 
-### `Prolog(s string) -> Prolog`
 
-Initializes the interpreter from a string.  
+## Functions
 
-### `Prolog(S snippet)`
+### `Prolog -> Prolog :`
 
-Initializes the interpreter from a snippet.  
+Initializes an empty interpreter.
 
-### `query(P Prolog, s string / snippet)`
 
-Returns the result of a query.  
+### `Prolog(s string) -> Prolog :`
 
-### `check(P Prolog, s string / snippet) -> bool / error`
+Initializes the interpreter from a string.
 
-Tests if solutions to a query exist.  
 
-### `count(P Prolog, s string / snippet) -> int / error`
+### `Prolog(S snippet) :`
 
-Counts the number of solutions to a query.  
+Initializes the interpreter from a snippet.
+
+
+### `query(P Prolog, s string / snippet) :`
+
+Returns the result of a query.
+
+
+### `check(P Prolog, s string / snippet) -> bool / error :`
+
+Tests if solutions to a query exist.
+
+
+### `count(P Prolog, s string / snippet) -> int / error :`
+
+Counts the number of solutions to a query.
+
 
 
 

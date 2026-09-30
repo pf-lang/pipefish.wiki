@@ -1,35 +1,30 @@
-## Overview 
 
-The `regexp` library implements regular expression search. 
+## Functions
 
-The syntax of the regular expressions accepted is the same general syntax used by Perl, Python, and other languages. More precisely, it is the syntax accepted by RE2 and described at https://golang.org/s/re2syntax, except for \C.  
+### `match(pattern string, text string) -> bool / error :`
 
-## Modules 
+Returns true if a match is found.
 
-### ` ("regexp")`
 
-### ` ("errors")`
-## Functions 
+### `find(pattern string, text string) -> string / error :`
 
-### `match(pattern string, text string) -> bool / error`
+Returns the first matching string.
 
-Returns true if a match is found.  
 
-### `find(pattern string, text string) -> string / error`
+### `findAllString(pattern string, text string, start int) -> list / error :`
 
-Returns the first matching string.  
+Returns a list of all the matching strings.
 
-### `findAllString(pattern string, text string, start int) -> list / error`
 
-Returns a list of all the matching strings.  
+### `findAllIndex(pattern string, text string, start int) :`
 
-### `findAllIndex(pattern string, text string, start int)`
+Returns a list of the indices of all the matching strings.
 
-Returns a list of the indices of all the matching strings.  
 
-### `replaceAll(pattern pair, text string) -> string / error`
+### `replaceAll(pattern pair, text string) -> string / error :`
 
-Finds `pattern[0]` in `text` and replaces it with `pattern[1]`.  
+Finds `pattern[0]` in `text` and replaces it with `pattern[1]`.
+
 
 
 

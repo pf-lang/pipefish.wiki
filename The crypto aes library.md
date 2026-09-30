@@ -1,37 +1,29 @@
-## Overview 
 
-The `aes` library implements AES encryption as defined in U.S. Federal Information Processing Standards Publication 197. 
+## Types
 
-The AES operations in this package are not implemented using constant-time algorithms. An exception is when running on systems with enabled hardware support for AES that makes these operations constant-time. Examples include amd64 systems using AES-NI extensions and s390x systems using Message-Security-Assist extensions. On such systems, when the result of NewCipher is passed to cipher.NewGCM, the GHASH operation used by GCM is also constant-time.  
+### `AesEncode = struct (key string, plaintext string) :`
 
-## Modules 
+Contains the data to pass to `get ... from`.
 
-### ` ("crypto/aes")`
+The `key` field must be the AES key, either 16, 24, or 32 characters to select AES-128,
+AES-192, or AES-256.
 
-### ` ("crypto/cipher")`
 
-### ` ("crypto/rand")`
+## Commands
 
-### ` ("encoding/base64")`
+### `get(ciphertext ref) from (a AesEncode) :`
 
-### ` ("io")`
-## Types 
+Sets the reference variable to the result of encoding the `plaintext`
+field of `a`.
 
-### `AesEncode = struct (key string, plaintext string)`
 
-Contains the data to pass to `get ... from`. 
+## Functions
 
-The `key` field must be the AES key, either 16, 24, or 32 characters to select AES-128, AES-192, or AES-256.  
-## Commands 
+### `decode(key string, ciphertext string) -> string / error :`
 
-### `get(ciphertext ref) from (a AesEncode)`
+Decodes the ciphertext using the key supplied, returning the recovered plaintext if
+the decoding works and an error otherwise.
 
-Sets the reference variable to the result of encoding the `plaintext` field of `a`.  
-## Functions 
-
-### `decode(key string, ciphertext string) -> string / error`
-
-Decodes the ciphertext using the key supplied, returning the recovered plaintext if the decoding works and an error otherwise.  
 
 
 
